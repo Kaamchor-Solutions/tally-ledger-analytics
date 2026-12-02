@@ -161,3 +161,18 @@ def test_financial_months():
         [f"2026-{m:02d}" for m in range(1, 4)]
     assert financial_months(["2024-02-01"], 1) == [f"2024-{m:02d}" for m in range(1, 13)]
     assert len(financial_months(["2024-05-01", "2025-06-01"], 4)) == 24
+
+
+def test_party_ledgers_turn_a_creditor_account_into_expense(cfg):
+    from tally_ledger_analytics.analyze import build_records
+    from tally_ledger_analytics.contract import finish
+
+    creditor = finish([{"name": "Lumen Power Distribution", "opening": 0.0, "closing": None, "closing_side": None,
+                        "entries": [
+                            {"date": "2025-04-30", "side": "Dr", "party": "Electricity Charges", "vtype": "Journal",
+                             "vch": "J-1", "debit": 0.0, "credit": 52000.0},
+                            {"date": "2025-05-10", "side": "Cr", "party": "Bank", "vtype": "Payment", "vch": "PY-1",
+                             "debit": 52000.0, "credit": 0.0}]}])
+    cfg["party_ledgers"] = {"Lumen Power Distribution": "Electricity (supplier account)"}
+    (r,) = build_records(creditor, cfg)  # the payment is not an expense
+    assert (r["led"], r["party"], r["amt"]) == ("Electricity (supplier account)", "Lumen Power Distribution", 52000.0)
