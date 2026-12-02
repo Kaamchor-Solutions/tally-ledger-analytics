@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Kaamchor-Solutions/tally-ledger-analytics/schema/ledger-entries.schema.json",
+  "title": "Ledger entries",
+  "description": "The contract between the readers (PDF, CSV/Excel, Tally XML) and the analysis step: a list of ledgers, each with its opening and closing balance and its entries in book order.",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": ["name", "opening", "closing", "closing_side", "net", "entries"],
+    "properties": {
+      "name": {"type": "string", "minLength": 1, "description": "Ledger name as it appears in Tally."},
+      "opening": {"type": "number", "description": "Opening balance. Positive is a debit balance, negative a credit balance."},
+      "closing": {"type": ["number", "null"], "description": "Closing balance as printed (always positive), or null when the export shows none (a zero balance)."},
+      "closing_side": {"type": ["string", "null"], "enum": ["Dr", "Cr", null], "description": "Side of the closing balance."},
+      "net": {"type": "number", "description": "opening + sum(debit - credit). Readers compute it; the balance check compares it with the closing balance."},
+      "pages": {"type": "array", "items": {"type": "integer", "minimum": 1}, "description": "PDF pages the ledger was read from (PDF reader only)."},
+      "entries": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "required": ["date", "side", "party", "vtype", "vch", "debit", "credit"],
+          "properties": {
+            "date": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$", "description": "ISO date."},
+            "side": {"type": "string", "enum": ["Dr", "Cr"], "description": "The Dr/Cr marker Tally prints before the particulars: the side of the other account, so a debit in this ledger is marked Cr."},
+            "party": {"type": "string", "description": "The other account (Tally's Particulars). \"(no name)\" when the export shows none."},
+            "vtype": {"type": "string", "description": "Voucher type, e.g. Purchase, Journal, Payment, Debit Note."},
+            "vch": {"type": "string", "description": "Voucher number as printed. May be empty."},
+            "debit": {"type": "number", "minimum": 0},
+            "credit": {"type": "number", "minimum": 0},
+            "narration": {"type": "string"},
+            "page": {"type": "integer", "minimum": 1, "description": "PDF page (PDF reader only)."}
+          },
+          "additionalProperties": false
+        }
+      }
+    },
+    "additionalProperties": false
+  }
+}

@@ -1,0 +1,145 @@
+# tally-ledger-analytics configuration.
+#
+# `tla` reads ./config.yaml when no -c/--config is given. Every key is optional; what is
+# left out falls back to the defaults in tally_ledger_analytics/config.py. This file is
+# set up for the synthetic sample in examples/ (an invented company); copy it and change
+# the names for your own books.
+
+meta:
+  organisation: Example Traders Pvt Ltd   # shown in the title and header
+  books: null                             # legal name of the books, when it differs
+  period: null                            # e.g. "1 April 2025 to 31 March 2026"; derived from the data when null
+  source: null                            # derived from the input file when null
+  currency: Rs
+  number_format: en-IN                    # en-IN: lakh/crore; anything else: thousands/millions
+  scope_note: >-
+    salaries, rent paid in cash, loan interest, sales and stock. The sample export holds
+    purchase and operating expense ledgers only, so this report cannot show profit.
+
+# The financial year is derived from the entry dates. Set the month it starts in
+# (4 = April, India; 1 = January).
+financial_year:
+  start_month: 4
+
+# Ledger groups. A ledger joins the first group with a `ledgers` entry that matches
+# its name exactly or as a glob, else the first group with a keyword found anywhere in
+# its name (case-insensitive), else `default_group`.
+groups:
+  - name: Goods for resale
+    keywords: [Purchases]
+  - name: Freight & packing
+    keywords: [Freight, Packing]
+  - name: Premises
+    keywords: [Rent, Repairs to Building]
+  - name: Power & fuel
+    keywords: [Electricity, Diesel, Generator]
+  - name: Equipment service & repair
+    keywords: [AMC, Forklift]
+  - name: Vehicles & travel
+    keywords: [Vehicle, Travel]
+  - name: Administration
+    keywords: [Printing, Professional, Office Expenses, Advertisement]
+  - name: Capital purchase
+    ledgers: ["Computer & Office Equipment"]
+default_group: Other expenses
+
+# Groups that are investment rather than running cost: shown apart, left out of spikes.
+capital_groups: [Capital purchase]
+
+# The group drawn as its own series in the month chart (default: the largest group).
+highlight_group: Goods for resale
+
+# Creditor (party) ledgers whose bills are the expense. Some books book a supplier's
+# bills only in the supplier's own ledger (credit side, Journal or Purchase vouchers).
+# Name such a ledger here with the expense label it should appear under; its payments
+# (debits) are ignored. The sample needs none.
+party_ledgers: {}
+#   "Lumen Power Distribution": "Electricity (from the supplier account)"
+party_ledger_bill_vtypes: [Journal, Purchase]
+
+# Party names that stand in for "no named party". "(no name)" is what the readers
+# write when the export shows no particulars.
+placeholder_parties: ["(no name)", "Cash", "Local Vendor"]
+
+# Generic rules to switch off, by name:
+# exact_duplicate, same_party_day_amount, unnamed_party, monthly_spike, year_end_spike,
+# reused_voucher, copied_narration (and the configurable types below).
+disabled_rules: []
+
+thresholds:
+  same_day_min_amount: 5000        # same party/day/amount on another voucher: from this amount
+  same_day_exclude_ledgers: []     # e.g. ledgers where equal fixed prices are normal
+  spike_ratio: 2.0                 # a month above this times the ledger's median month...
+  spike_min_excess: 50000          # ...and at least this much above it
+  spike_high_excess: 500000        # excess above which a spike is "check first"
+  spike_min_active_months: 6       # only ledgers with entries in this many months
+  year_end_ratio: 4.0              # last month above this times the average of the others...
+  year_end_min_amount: 50000       # ...and above this amount
+  placeholder_high_amount: 500000  # no-name totals above this are "check first"
+  reused_voucher_vtypes: [Purchase]
+  max_flag_entries: 200            # entries kept with each flag
+
+# Configurable rules. `ledger`, `contract` and `repair` take an exact ledger name or a
+# glob such as "Purchases*". Each rule may set `severity: high|medium|low`.
+rules:
+  # One party takes at least `min_share` of a ledger's total.
+  - type: vendor_concentration
+    ledger: Generator Diesel
+    min_share: 0.6
+
+  # A maintenance contract and a repair ledger for the same asset both carry cost.
+  - type: contract_repair_overlap
+    contract: AMC - Forklift
+    repair: Forklift Repairs
+    label: Forklift
+
+  # Returns (Debit Notes) are less than `max_ratio` of purchases.
+  - type: return_ratio
+    ledger: "Purchases*"
+    return_vtypes: [Debit Note]
+    max_ratio: 0.01
+
+  # Two bills from one party within `within_days` whose amounts differ by less than `tolerance`.
+  - type: near_identical_bills
+    ledger: "Professional Fees*"
+    within_days: 10
+    tolerance: 0.02
+    min_amount: 10000
+
+# Monthly numbers a reader can type into the "Add activity data" tab (kept in the
+# browser only). kind: money -> expenses as % of it; count -> expense per unit.
+activity:
+  inputs:
+    - {key: revenue, label: Revenue, kind: money}
+    - {key: orders, label: Orders dispatched, kind: count}
+
+ingest:
+  # Tally XML: with LEDGER masters in the file, keep only ledgers under these groups
+  # (sub-groups are followed through GROUP masters), plus include_ledgers and the
+  # party_ledgers above. Without masters, every ledger except exclude_ledgers is kept.
+  include_parents: [Direct Expenses, Indirect Expenses, Purchase Accounts, Fixed Assets]
+  include_ledgers: []
+  exclude_ledgers: []
+
+  # CSV / Excel: column names (case-insensitive; a list means "any of these").
+  csv:
+    columns:
+      ledger: [Ledger]
+      date: [Date]
+      party: [Particulars]
+      vtype: [Vch Type]
+      vch: [Vch No.]
+      debit: [Debit]
+      credit: [Credit]
+      narration: [Narration]
+    # ledger: "Freight Inward"      # for a single-ledger export with no Ledger column
+    # date_formats: ["%d-%b-%Y", "%d/%m/%Y"]
+    # delimiter: ","                # sniffed when not set
+    # sheet: "Sheet1"               # Excel only; the first sheet by default
+
+  # PDF: x-coordinates of Tally's "Ledger Account" print (points; A4 is 595 wide).
+  # Override only what differs; see DEFAULT_LAYOUT in tally_ledger_analytics/ingest/pdf.py.
+  pdf: {}
+  #   credit_x1: 520
+  #   normal: {marker_x: 102, party_x: 114, vtype_x: 234, vch_x: 340}
+  #   detailed: {marker_x: 88, party_x: 99, vtype_x: 305, vch_x: 400, narration_x: 145}

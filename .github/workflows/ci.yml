@@ -1,0 +1,30 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.11", "3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - run: python -m pip install -e ".[dev]"
+      - run: ruff check .
+      - run: pytest -q
+      - name: Core install works without the optional extras
+        run: |
+          python -m venv /tmp/core && /tmp/core/bin/pip install -q .
+          /tmp/core/bin/tla run examples/sample.csv -o /tmp/core/out.html
+          /tmp/core/bin/tla run examples/sample.xml -o /tmp/core/out2.html

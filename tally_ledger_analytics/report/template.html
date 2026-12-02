@@ -1,0 +1,388 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>__TITLE__</title>
+<style>
+:root{
+  color-scheme:light;
+  --bg:#f4f4f1;--surface:#fcfcfb;--surface2:#f0efec;--line:#dddcd6;
+  --text:#0b0b0b;--text2:#52514e;--muted:#7a7972;
+  --s1:#2a78d6;--s2:#eb6834;--seq0:#e6f0fc;
+  --crit:#d03b3b;--warn:#fab219;--ser:#ec835a;--good:#0ca30c;
+  --critbg:#fbeaea;--warnbg:#fdf3d9;--notebg:#eceff3;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  color-scheme:dark;
+  --bg:#111110;--surface:#1a1a19;--surface2:#242422;--line:#383835;
+  --text:#f0efec;--text2:#c3c2b7;--muted:#96958c;
+  --s1:#3987e5;--s2:#d95926;--seq0:#1b2a3d;
+  --critbg:#3a1c1c;--warnbg:#3a3014;--notebg:#25282c;
+}}
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --bg:#111110;--surface:#1a1a19;--surface2:#242422;--line:#383835;
+  --text:#f0efec;--text2:#c3c2b7;--muted:#96958c;
+  --s1:#3987e5;--s2:#d95926;--seq0:#1b2a3d;
+  --critbg:#3a1c1c;--warnbg:#3a3014;--notebg:#25282c;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header{background:var(--surface);border-bottom:1px solid var(--line);padding:16px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 16px}
+h1{font-size:21px;margin:0 0 2px}
+h2{font-size:18px;margin:26px 0 4px}
+h3{font-size:15px;margin:0 0 4px}
+.sub{color:var(--text2);font-size:13px}
+nav{position:sticky;top:0;z-index:5;background:var(--surface);border-bottom:1px solid var(--line);overflow-x:auto;white-space:nowrap}
+nav .wrap{display:flex;gap:2px}
+nav button{border:0;background:none;color:var(--text2);font:inherit;padding:11px 12px;cursor:pointer;border-bottom:3px solid transparent}
+nav button[aria-selected="true"]{color:var(--text);font-weight:600;border-bottom-color:var(--s1)}
+main{padding:8px 0 60px}
+section{display:none}section.on{display:block}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:14px;margin:10px 0}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(165px,1fr));gap:10px;margin:12px 0}
+.tile{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:12px}
+.tile b{display:block;font-size:22px;font-weight:650}
+.tile span{color:var(--text2);font-size:13px}
+.tile small{display:block;color:var(--muted);font-size:12px;margin-top:2px}
+.note{background:var(--notebg);border-radius:8px;padding:10px 12px;font-size:13.5px;color:var(--text2);margin:10px 0}
+.flag{border-left:5px solid var(--line)}
+.flag.high{border-left-color:var(--crit)}.flag.medium{border-left-color:var(--warn)}
+.flag h3{font-size:15.5px}
+.flag dl{margin:8px 0 0;display:grid;grid-template-columns:minmax(92px,auto) 1fr;gap:4px 10px;font-size:14px}
+.flag dt{color:var(--muted)}.flag dd{margin:0}
+.badge{display:inline-block;font-size:12px;font-weight:600;border-radius:10px;padding:1px 8px;margin-right:6px;vertical-align:1px}
+.badge.high{background:var(--critbg);color:var(--text)}.badge.high::before{content:"\25B2  "}
+.badge.medium{background:var(--warnbg);color:var(--text)}.badge.medium::before{content:"\25CF  "}
+.badge.low{background:var(--notebg);color:var(--text2)}
+.cat{color:var(--muted);font-size:12.5px}
+.amt{float:right;font-weight:650;margin-left:10px;white-space:nowrap}
+button.link,.chip{font:inherit;font-size:13px;border:1px solid var(--line);background:var(--surface);color:var(--text);border-radius:14px;padding:3px 11px;cursor:pointer;margin:6px 6px 0 0}
+.chip[aria-pressed="true"]{background:var(--text);color:var(--surface);border-color:var(--text)}
+.bars{display:grid;gap:7px;margin-top:8px}
+.bar{display:grid;grid-template-columns:minmax(120px,240px) 1fr 86px;gap:8px;align-items:center;font-size:13.5px;cursor:pointer;border-radius:4px;padding:1px 2px}
+.bar:hover,.bar.sel{background:var(--surface2)}
+.bar .t{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.bar .b{height:14px;background:var(--s1);border-radius:0 4px 4px 0;min-width:2px}
+.bar .v{text-align:right;font-variant-numeric:tabular-nums}
+svg{display:block;width:100%;height:auto;overflow:visible}
+svg text{fill:var(--text2);font-size:11px}
+.legend{font-size:13px;color:var(--text2);margin-top:6px}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin:0 5px 0 12px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th,td{padding:6px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{color:var(--text2);font-weight:600;white-space:nowrap;cursor:pointer;position:sticky;top:0;background:var(--surface)}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.heat td{padding:0;border:2px solid var(--surface);height:26px;min-width:38px;text-align:center;font-size:11px;position:relative}
+.heat td.l{padding:2px 8px 2px 0;text-align:left;font-size:13px;white-space:nowrap;max-width:230px;overflow:hidden;text-overflow:ellipsis;cursor:pointer}
+.heat th{font-size:11.5px;text-align:center;padding:4px 2px;cursor:default}
+.heat td.sp::after{content:"";position:absolute;right:3px;top:3px;width:7px;height:7px;border-radius:50%;background:var(--crit);border:1.5px solid var(--surface)}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+select,input{font:inherit;font-size:14px;padding:6px 8px;border:1px solid var(--line);border-radius:6px;background:var(--surface);color:var(--text);max-width:100%}
+input.num{width:100%;min-width:74px;text-align:right;padding:4px 6px}
+#tip{position:fixed;pointer-events:none;background:var(--text);color:var(--surface);font-size:12.5px;padding:6px 9px;border-radius:6px;display:none;z-index:9;max-width:260px}
+details summary{cursor:pointer;color:var(--s1);font-size:13.5px;margin-top:8px}
+ul.plain{margin:6px 0;padding-left:20px}ul.plain li{margin:4px 0}
+@media (max-width:640px){.bar{grid-template-columns:110px 1fr 70px}.amt{float:none;display:block;margin:2px 0 0}.flag dl{grid-template-columns:1fr}.flag dt{margin-top:6px}}
+@media print{nav{display:none}section{display:block!important;break-before:page}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <h1 id="h-title"></h1>
+  <div class="sub" id="h-sub"></div>
+</div></header>
+<nav><div class="wrap" role="tablist" id="tabs"></div></nav>
+<main class="wrap">
+
+<section id="summary">
+  <div class="tiles" id="tiles"></div>
+  <div class="note" id="scope"></div>
+  <h2>Check these first</h2>
+  <div class="sub">Each item is a question, not a conclusion. The books show a pattern; the bills and registers show the reason.</div>
+  <div id="top-flags"></div>
+  <button class="link" data-go="flags">See all flags</button>
+  <h2>What the year shows</h2>
+  <div class="card"><ul class="plain" id="story"></ul></div>
+</section>
+
+<section id="money">
+  <h2>Where the money goes</h2>
+  <div class="sub">Select a group to see its ledgers. Select a ledger to see its entries.</div>
+  <div class="card"><div class="bars" id="group-bars"></div></div>
+  <div class="card"><h3 id="led-title"></h3><div class="bars" id="led-bars"></div></div>
+</section>
+
+<section id="months">
+  <h2>Month by month</h2>
+  <div class="card">
+    <h3>Running expenses for each month</h3>
+    <div class="sub" id="month-sub"></div>
+    <div id="month-chart"></div>
+    <div class="legend"><i style="background:var(--s1);margin-left:0"></i><span id="lg-1"></span><i style="background:var(--s2)"></i>All other running expenses</div>
+  </div>
+  <div class="card">
+    <h3>Each ledger compared with its own months</h3>
+    <div class="sub" id="heat-sub"></div>
+    <div class="scroll"><table class="heat" id="heat"></table></div>
+  </div>
+</section>
+
+<section id="vendors">
+  <h2>Parties</h2>
+  <div class="sub">Who receives the money. Select a party to see its entries.</div>
+  <div class="filters"><input id="v-search" placeholder="Find a party" aria-label="Find a party">
+    <label class="sub"><input type="checkbox" id="v-nohl"> <span id="v-nohl-label"></span></label></div>
+  <div class="card scroll"><table id="v-table"></table></div>
+</section>
+
+<section id="flags">
+  <h2>All flags</h2>
+  <div class="sub">"Amount" is the value to examine, not a proven loss.</div>
+  <div id="flag-chips"></div>
+  <div id="flag-list"></div>
+</section>
+
+<section id="entries">
+  <h2>Entries</h2>
+  <div class="filters">
+    <select id="e-led" aria-label="Ledger"></select>
+    <select id="e-month" aria-label="Month"></select>
+    <input id="e-search" placeholder="Party or voucher" aria-label="Party or voucher">
+    <input id="e-min" type="number" placeholder="Minimum amount" aria-label="Minimum amount" style="width:150px">
+    <button class="link" id="e-clear" style="margin:0">Clear filters</button>
+  </div>
+  <div class="sub" id="e-count"></div>
+  <div class="card scroll"><table id="e-table"></table></div>
+</section>
+
+<section id="volume">
+  <h2>Add activity data</h2>
+  <div class="note">The ledger export has no revenue or volume data. Type the monthly numbers here to see cost against activity. The numbers stay in this browser only.</div>
+  <div class="card scroll"><table id="vol-table"></table></div>
+  <div class="card"><h3>What to look for</h3><ul class="plain">
+    <li>A cost line that grows faster than revenue or volume in the same months needs a reason.</li>
+    <li>The cost for each unit of activity should be stable from month to month. A month where it jumps is a month to examine.</li></ul></div>
+</section>
+
+<section id="method">
+  <h2>Method and limits</h2>
+  <div class="card"><ul class="plain" id="method-list"></ul></div>
+</section>
+</main>
+<div id="tip"></div>
+
+<script>
+const D = /*__DATA__*/null;
+const $ = s => document.querySelector(s), el = (t, a = {}, h = "") => { const e = document.createElement(t); for (const k in a) e.setAttribute(k, a[k]); e.innerHTML = h; return e; };
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const CUR = D.meta.currency, IN = D.meta.number_format === "en-IN", LOC = IN ? "en-IN" : "en-GB";
+const inr = x => (x < 0 ? "-" : "") + CUR + " " + Math.round(Math.abs(x)).toLocaleString(LOC);
+const short = x => { const a = Math.abs(x), s = x < 0 ? "-" : "";
+  if (IN) return a >= 1e7 ? s + CUR + " " + (a / 1e7).toFixed(2) + " crore" : a >= 1e5 ? s + CUR + " " + (a / 1e5).toFixed(1) + " lakh" : inr(x);
+  return a >= 1e6 ? s + CUR + " " + (a / 1e6).toFixed(2) + "M" : a >= 1e4 ? s + CUR + " " + (a / 1e3).toFixed(0) + "K" : inr(x); };
+const axis = v => IN ? (v >= 1e7 ? (v / 1e7).toFixed(1) + "Cr" : (v / 1e5).toFixed(v % 1e5 ? 1 : 0) + "L") : (v >= 1e6 ? (v / 1e6).toFixed(1) + "M" : (v / 1e3).toFixed(0) + "K");
+const MN = D.months.map(m => new Date(m + "-01T00:00:00").toLocaleString("en-GB", { month: "short" }) + " " + m.slice(2, 4));
+const NM = D.months.length, TH = D.thresholds;
+const SEV = { high: "Check first", medium: "Check", low: "Note" };
+const CAPS = new Set(D.capital_groups), HL = D.highlight_group, PH = new Set(D.placeholders);
+const recs = D.recs.map((r, i) => ({ i, led: r[0], date: r[1], party: D.parties[r[2]], amt: r[3], vch: r[4], vtype: r[5], page: r[6] }));
+const running = D.ledgers.filter(l => !CAPS.has(l.group));
+const fmtDate = d => { const [y, m, dd] = d.split("-"); return +dd + " " + MN[D.months.indexOf(y + "-" + m)]; };
+const median = a => { const s = [...a].sort((x, y) => x - y), h = s.length >> 1; return s.length % 2 ? s[h] : (s[h - 1] + s[h]) / 2; };
+const PAGE = D.meta.has_pages;
+
+/* tooltip */
+const tip = $("#tip");
+document.addEventListener("mousemove", e => {
+  const t = e.target.closest("[data-tip]");
+  if (!t) { tip.style.display = "none"; return; }
+  tip.innerHTML = t.dataset.tip; tip.style.display = "block";
+  tip.style.left = Math.min(e.clientX + 12, innerWidth - tip.offsetWidth - 8) + "px";
+  tip.style.top = Math.max(8, e.clientY - tip.offsetHeight - 10) + "px";
+});
+
+/* tabs */
+const TABS = [["summary", "Summary"], ["money", "Where money goes"], ["months", "Month by month"], ["vendors", "Parties"], ["flags", "Flags"], ["entries", "Entries"], ["volume", "Add activity data"], ["method", "Method"]];
+function go(id) {
+  document.querySelectorAll("section").forEach(s => s.classList.toggle("on", s.id === id));
+  document.querySelectorAll("#tabs button").forEach(b => b.setAttribute("aria-selected", b.dataset.go === id));
+  scrollTo(0, 0);
+}
+TABS.forEach(([id, label]) => $("#tabs").append(el("button", { "data-go": id, role: "tab" }, label)));
+document.addEventListener("click", e => { const b = e.target.closest("[data-go]"); if (b) go(b.dataset.go); });
+
+/* header + summary */
+document.title = D.meta.organisation + " - Expense check " + D.meta.fy;
+$("#h-title").textContent = D.meta.organisation + " - Expense check";
+$("#h-sub").textContent = [D.meta.period, D.meta.books !== D.meta.organisation ? "Books of " + D.meta.books : "", D.meta.source].filter(Boolean).join(" · ");
+const gTotal = g => D.ledgers.filter(l => l.group === g).reduce((a, l) => a + l.total, 0);
+const hlT = HL ? gTotal(HL) : 0, nHigh = D.flags.filter(f => f.sev === "high").length;
+const bal = D.meta.balance_bad.length ? D.meta.balance_bad.length + " ledger(s) do not match their closing balance" : "All " + D.meta.ledgers_read + " ledgers agree with their closing balance";
+[[short(D.meta.running), "Running expenses in this report", short(D.meta.running / NM) + " for each month"],
+ HL && D.meta.running ? [Math.round(hlT / D.meta.running * 100) + "%", "Share of " + HL, short(hlT) + " in the period"] : null,
+ D.meta.capital ? [short(D.meta.capital), "Capital purchases", "Shown separately from running cost"] : null,
+ [nHigh + " of " + D.flags.length, "Flags to check first", "Open the Flags tab for all"],
+ [D.meta.entries.toLocaleString(LOC), "Entries read", bal]]
+  .filter(Boolean).forEach(([b, s, sm]) => $("#tiles").append(el("div", { class: "tile" }, `<b>${b}</b><span>${esc(s)}</span><small>${esc(sm)}</small>`)));
+$("#scope").innerHTML = "<b>What this report does not include:</b> " + esc(D.meta.scope_note || "");
+
+const pageTh = PAGE ? '<th class="n">PDF page</th>' : "", pageTd = r => PAGE ? `<td class="n">${r.page || ""}</td>` : "";
+function flagCard(f, open) {
+  const rs = f.rec.map(i => recs[i]);
+  const rows = rs.slice(0, 60).map(r => `<tr><td>${fmtDate(r.date)}</td><td>${esc(D.ledgers[r.led].name)}</td><td>${esc(r.party)}</td><td>${esc(r.vch)}</td><td class="n">${inr(r.amt)}</td>${pageTd(r)}</tr>`).join("");
+  const c = el("div", { class: "card flag " + f.sev, id: "flag-" + f.id });
+  c.innerHTML = `<span class="amt">${f.amount ? short(f.amount) : ""}</span><span class="badge ${f.sev}">${SEV[f.sev]}</span><span class="cat">${esc(f.cat)}</span>
+    <h3>${esc(f.title)}</h3>
+    <dl><dt>What we see</dt><dd>${esc(f.what)}</dd><dt>Why it matters</dt><dd>${esc(f.why)}</dd><dt>Ask</dt><dd><b>${esc(f.ask)}</b></dd></dl>
+    ${rs.length ? `<details ${open ? "open" : ""}><summary>Show ${rs.length} entr${rs.length > 1 ? "ies" : "y"}${rs.length > 60 ? " (first 60)" : ""}</summary><div class="scroll"><table><tr><th>Date</th><th>Ledger</th><th>Party</th><th>Voucher</th><th class="n">Amount</th>${pageTh}</tr>${rows}</table></div></details>` : ""}`;
+  return c;
+}
+D.flags.filter(f => f.sev === "high").forEach(f => $("#top-flags").append(flagCard(f)));
+if (!nHigh) $("#top-flags").append(el("div", { class: "note" }, "No flag is in the first-check level. See all flags for the rest."));
+D.story.forEach(t => $("#story").append(el("li", {}, esc(t))));
+const monthTot = D.months.map((_, i) => running.reduce((a, l) => a + l.monthly[i], 0));
+
+/* where money goes */
+let selGroup = null;
+function drawBars(host, items, onClick, selName) {
+  host.innerHTML = ""; const max = Math.max(...items.map(x => x.v), 1);
+  items.forEach(x => {
+    const b = el("div", { class: "bar" + (x.name === selName ? " sel" : ""), "data-tip": `<b>${esc(x.name)}</b><br>${inr(x.v)}<br>${(x.v / (D.meta.grand || 1) * 100).toFixed(1)}% of all entries${x.extra ? "<br>" + x.extra : ""}`, tabindex: 0 },
+      `<span class="t">${esc(x.name)}</span><span><span class="b" style="display:block;width:${Math.max(0, x.v) / max * 100}%"></span></span><span class="v">${short(x.v)}</span>`);
+    b.onclick = () => onClick(x); b.onkeydown = e => { if (e.key === "Enter") onClick(x); };
+    host.append(b);
+  });
+}
+function drawMoney() {
+  const groups = D.groups.map(g => ({ name: g, v: gTotal(g) })).filter(g => g.v).sort((a, b) => b.v - a.v);
+  selGroup = selGroup || (groups[0] || {}).name;
+  drawBars($("#group-bars"), groups, x => { selGroup = x.name; drawMoney(); }, selGroup);
+  $("#led-title").textContent = "Ledgers in: " + selGroup;
+  drawBars($("#led-bars"), D.ledgers.filter(l => l.group === selGroup).map(l => ({ name: l.name, v: l.total, extra: l.n + " entries" })), x => openEntries({ led: x.name }));
+}
+drawMoney();
+
+/* month chart: stacked columns, 2 series */
+(function () {
+  $("#month-sub").textContent = D.capital_groups.length ? D.capital_groups.join(", ") + " not included." : "";
+  $("#lg-1").textContent = HL || "";
+  const W = 760, H = 250, pl = 46, pb = 24, pt = 8, bw = (W - pl) / NM;
+  const hl = D.months.map((_, i) => running.filter(l => l.group === HL).reduce((a, l) => a + l.monthly[i], 0));
+  const top = Math.max(...monthTot, 1), mag = Math.pow(10, Math.floor(Math.log10(top))), step = [1, 2, 2.5, 5, 10].map(k => k * mag).find(s => top / s <= 5) || mag * 10;
+  const max = Math.ceil(top / step) * step, y = v => pt + (H - pt - pb) * (1 - Math.max(0, v) / max);
+  let s = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Running expenses for each month">`;
+  for (let t = 0; t <= max + 1e-6; t += step) s += `<line x1="${pl}" x2="${W}" y1="${y(t)}" y2="${y(t)}" stroke="var(--line)"/><text x="${pl - 6}" y="${y(t) + 4}" text-anchor="end">${t ? axis(t) : 0}</text>`;
+  D.months.forEach((m, i) => {
+    const x = pl + i * bw + bw * .22, w = bw * .56, o = monthTot[i] - hl[i];
+    const tipx = `<b>${MN[i]}</b><br>${esc(HL || "")}: ${short(hl[i])}<br>All other: ${short(o)}<br>Total: ${short(monthTot[i])}`;
+    s += `<g data-tip="${esc(tipx)}"><rect x="${pl + i * bw}" y="${pt}" width="${bw}" height="${H - pt - pb}" fill="transparent"/>
+      <rect x="${x}" y="${y(hl[i])}" width="${w}" height="${y(0) - y(hl[i])}" fill="var(--s1)"/>
+      <rect x="${x}" y="${y(monthTot[i])}" width="${w}" height="${Math.max(0, y(hl[i]) - y(monthTot[i]) - 2)}" fill="var(--s2)" rx="3"/>
+      <text x="${x + w / 2}" y="${y(monthTot[i]) - 5}" text-anchor="middle">${NM <= 12 ? axis(monthTot[i]) : ""}</text>
+      <text x="${x + w / 2}" y="${H - 7}" text-anchor="middle">${NM <= 12 ? MN[i].slice(0, 3) : MN[i].slice(0, 1)}</text></g>`;
+  });
+  $("#month-chart").innerHTML = s + "</svg>";
+})();
+
+/* heatmap */
+(function () {
+  $("#heat-sub").textContent = `A dark cell is a high month for that ledger. A red dot shows a month more than ${TH.spike_ratio} times the usual (median) month and at least ${short(TH.spike_min_excess)} above it. Numbers are in thousands.`;
+  let h = "<tr><th></th>" + MN.map(m => `<th>${m.slice(0, 3)}</th>`).join("") + '<th class="n">Year</th></tr>';
+  const floor = Math.max(...running.map(l => l.total), 0) * 0.01;
+  running.filter(l => l.total > floor).forEach(l => {
+    const mx = Math.max(...l.monthly, 1), md = median(l.monthly), act = l.monthly.filter(v => v > 0).length >= TH.spike_min_active_months;
+    h += `<tr><td class="l" data-led="${esc(l.name)}" title="${esc(l.name)}">${esc(l.name)}</td>` + l.monthly.map((v, i) => {
+      const p = Math.max(0, v) / mx, sp = act && md > 0 && v > TH.spike_ratio * md && v - md > TH.spike_min_excess;
+      return `<td class="${sp ? "sp" : ""}" data-led="${esc(l.name)}" data-m="${D.months[i]}" style="cursor:pointer;background:color-mix(in srgb,var(--s1) ${Math.round(p * 100)}%,var(--seq0));color:${p > .55 ? "#fff" : "var(--text)"}" data-tip="<b>${esc(esc(l.name))}</b><br>${MN[i]}: ${inr(v)}<br>Usual month: ${inr(md)}">${v ? Math.round(v / 1e3) : ""}</td>`;
+    }).join("") + `<td class="n" style="padding:0 0 0 8px;font-size:13px">${short(l.total).replace(CUR + " ", "")}</td></tr>`;
+  });
+  $("#heat").innerHTML = h;
+  $("#heat").onclick = e => { const t = e.target.closest("[data-led]"); if (t) openEntries({ led: t.dataset.led, month: t.dataset.m || "" }); };
+})();
+
+/* parties */
+$("#v-nohl-label").textContent = HL ? "Hide " + HL : "";
+if (!HL) $("#v-nohl").parentElement.style.display = "none";
+function drawVendors() {
+  const q = $("#v-search").value.toLowerCase(), noHl = $("#v-nohl").checked, m = new Map();
+  recs.forEach(r => { if (noHl && D.ledgers[r.led].group === HL) return; const v = m.get(r.party) || { name: r.party, v: 0, n: 0, leds: new Set() }; v.v += r.amt; v.n++; v.leds.add(r.led); m.set(r.party, v); });
+  const all = [...m.values()].sort((a, b) => b.v - a.v), max = Math.max(1, ...all.map(v => v.v));
+  const rows = all.filter(v => v.name.toLowerCase().includes(q)).slice(0, 150);
+  $("#v-table").innerHTML = '<tr><th>Party</th><th class="n">Total</th><th style="width:22%"></th><th class="n">Entries</th><th>Ledgers</th></tr>' + rows.map(v =>
+    `<tr style="cursor:pointer" data-v="${esc(v.name)}"><td>${esc(v.name)}${PH.has(v.name) ? ' <span class="badge medium">no party name</span>' : ""}</td><td class="n">${inr(v.v)}</td><td><span style="display:block;height:10px;border-radius:0 4px 4px 0;background:var(--s1);width:${Math.max(1, v.v / max * 100)}%"></span></td><td class="n">${v.n}</td><td class="sub">${[...v.leds].slice(0, 2).map(i => esc(D.ledgers[i].name)).join("; ")}${v.leds.size > 2 ? " +" + (v.leds.size - 2) : ""}</td></tr>`).join("");
+}
+$("#v-search").oninput = drawVendors; $("#v-nohl").onchange = drawVendors;
+$("#v-table").onclick = e => { const t = e.target.closest("[data-v]"); if (t) openEntries({ q: t.dataset.v }); };
+drawVendors();
+
+/* flags */
+let fSev = "", fCat = "";
+function drawFlags() {
+  const chips = $("#flag-chips"); chips.innerHTML = "";
+  const add = (label, on, fn) => { const c = el("button", { class: "chip", "aria-pressed": on }, esc(label)); c.onclick = fn; chips.append(c); };
+  add("All (" + D.flags.length + ")", !fSev && !fCat, () => { fSev = fCat = ""; drawFlags(); });
+  Object.keys(SEV).forEach(s => add(SEV[s] + " (" + D.flags.filter(f => f.sev === s).length + ")", fSev === s, () => { fSev = fSev === s ? "" : s; drawFlags(); }));
+  [...new Set(D.flags.map(f => f.cat))].forEach(c => add(c, fCat === c, () => { fCat = fCat === c ? "" : c; drawFlags(); }));
+  const list = $("#flag-list"); list.innerHTML = "";
+  D.flags.filter(f => (!fSev || f.sev === fSev) && (!fCat || f.cat === fCat)).forEach(f => list.append(flagCard(f)));
+}
+drawFlags();
+
+/* entries */
+let eSort = "date", eDir = 1;
+$("#e-led").innerHTML = '<option value="">All ledgers</option>' + D.ledgers.map(l => `<option>${esc(l.name)}</option>`).join("");
+$("#e-month").innerHTML = '<option value="">All months</option>' + D.months.map((m, i) => `<option value="${m}">${MN[i]}</option>`).join("");
+function drawEntries() {
+  const led = $("#e-led").value, li = D.ledgers.findIndex(l => l.name === led), mo = $("#e-month").value, q = $("#e-search").value.toLowerCase(), min = +$("#e-min").value || 0;
+  let rs = recs.filter(r => (!led || r.led === li) && (!mo || r.date.startsWith(mo)) && (!q || r.party.toLowerCase().includes(q) || r.vch.toLowerCase() === q) && (!min || r.amt >= min));
+  rs.sort((a, b) => (a[eSort] > b[eSort] ? 1 : a[eSort] < b[eSort] ? -1 : 0) * eDir);
+  $("#e-count").textContent = rs.length.toLocaleString(LOC) + " entries, total " + inr(rs.reduce((a, r) => a + r.amt, 0)) + (rs.length > 300 ? ". The table shows the first 300." : ".");
+  const cols = [["date", "Date"], ["led", "Ledger"], ["party", "Party"], ["vtype", "Type"], ["vch", "Voucher"], ["amt", "Amount"]].concat(PAGE ? [["page", "PDF page"]] : []);
+  $("#e-table").innerHTML = "<tr>" + cols.map(([k, t]) => `<th data-k="${k}" class="${k === "amt" || k === "page" ? "n" : ""}">${t}${eSort === k ? (eDir > 0 ? " ▲" : " ▼") : ""}</th>`).join("") + "</tr>" +
+    rs.slice(0, 300).map(r => `<tr><td style="white-space:nowrap">${fmtDate(r.date)}</td><td>${esc(D.ledgers[r.led].name)}</td><td>${esc(r.party)}</td><td>${esc(r.vtype)}</td><td>${esc(r.vch)}</td><td class="n">${inr(r.amt)}</td>${pageTd(r)}</tr>`).join("");
+}
+$("#e-table").onclick = e => { const t = e.target.closest("th"); if (!t) return; const k = t.dataset.k; eDir = eSort === k ? -eDir : (k === "amt" ? -1 : 1); eSort = k; drawEntries(); };
+["e-led", "e-month", "e-search", "e-min"].forEach(id => $("#" + id).addEventListener("input", drawEntries));
+$("#e-clear").onclick = () => openEntries({});
+function openEntries({ led = "", month = "", q = "" }) { $("#e-led").value = led; $("#e-month").value = month; $("#e-search").value = q; $("#e-min").value = ""; drawEntries(); go("entries"); }
+drawEntries();
+
+/* activity data (kept in this browser only) */
+(function () {
+  const KEY = D.meta.storage_key, F = D.activity;
+  let st = {}; try { st = JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) { }
+  const sum = p => D.months.map((_, i) => D.ledgers.filter(p).reduce((a, l) => a + l.monthly[i], 0));
+  const hlM = HL ? sum(l => l.group === HL) : null;
+  const t = $("#vol-table");
+  function draw() {
+    const g = (k, i) => +((st[k] || [])[i]) || 0, pct = (a, b) => b ? (a / b * 100).toFixed(0) + "%" : "-", per = (a, b) => b ? inr(a / b) : "-";
+    const out = [];
+    if (HL) out.push([HL + " (from the ledgers)", i => short(hlM[i])]);
+    F.forEach(f => out.push(f.kind === "money" ? ["Running expenses as % of " + f.label.toLowerCase(), i => pct(monthTot[i], g(f.key, i))]
+      : ["Running expense for each unit of " + f.label.toLowerCase(), i => per(monthTot[i], g(f.key, i))]));
+    t.innerHTML = "<tr><th></th>" + MN.map(m => `<th class="n">${m}</th>`).join("") + "</tr>" +
+      F.map(f => `<tr><td style="white-space:nowrap">${esc(f.label)}</td>` + D.months.map((_, i) => `<td><input class="num" inputmode="numeric" data-k="${esc(f.key)}" data-i="${i}" value="${esc((st[f.key] || [])[i] || "")}" aria-label="${esc(f.label)} ${MN[i]}"></td>`).join("") + "</tr>").join("") +
+      out.map(([label, f]) => `<tr><td style="white-space:nowrap"><b>${esc(label)}</b></td>` + D.months.map((_, i) => `<td class="n" data-out>${f(i)}</td>`).join("") + "</tr>").join("");
+  }
+  t.addEventListener("change", e => { const k = e.target.dataset.k; if (!k) return; (st[k] = st[k] || [])[+e.target.dataset.i] = e.target.value.replace(/[^\d.]/g, ""); try { localStorage.setItem(KEY, JSON.stringify(st)); } catch (err) { } draw(); });
+  draw();
+})();
+
+/* method */
+["Source: " + D.meta.source + ", " + D.meta.period + ". " + bal + ".",
+ "A flag is a pattern that needs an explanation. It is not proof of loss or of a wrong act. The bill, the contract or the register gives the answer.",
+ `A monthly spike is a month more than ${TH.spike_ratio} times the usual (median) month of the same ledger, and at least ${short(TH.spike_min_excess)} above it, in a ledger with entries in at least ${TH.spike_min_active_months} months.`,
+ `A year-end entry is a last month more than ${TH.year_end_ratio} times the average of the other months and above ${short(TH.year_end_min_amount)}.`,
+ "A duplicate is the same ledger, party, date, amount and voucher number entered more than once. Same party, day and amount on different vouchers is flagged separately, from " + short(TH.same_day_min_amount) + ".",
+ "Entries whose party is " + [...PH].map(p => '"' + p + '"').join(", ") + " are counted as having no named party.",
+ CAPS.size ? "Ledgers in " + [...CAPS].join(", ") + " are treated as capital purchases and kept apart from running expenses." : "",
+ "Thresholds and the configurable rules are set in config.yaml. Stronger checks need data the ledgers do not hold: sales, volumes, stock counts and registers."]
+  .filter(Boolean).forEach(t => $("#method-list").append(el("li", {}, esc(t))));
+go("summary");
+</script>
+</body>
+</html>

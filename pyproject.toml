@@ -1,0 +1,50 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "tally-ledger-analytics"
+version = "0.1.0"
+description = "Tally ledger exports (PDF, CSV/Excel, XML) in, a flagged expense-analytics dashboard out."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+authors = [{ name = "Kaamchor Solutions", email = "hello@bekaamchor.com" }]
+keywords = ["tally", "tally-prime", "ledger", "accounting", "expense-analysis", "audit", "dashboard"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Topic :: Office/Business :: Financial :: Accounting",
+]
+dependencies = ["pyyaml>=6"]
+
+[project.optional-dependencies]
+pdf = ["pymupdf>=1.24"]
+excel = ["openpyxl>=3.1"]
+schema = ["jsonschema>=4.18"]
+all = ["pymupdf>=1.24", "openpyxl>=3.1", "jsonschema>=4.18"]
+dev = ["pymupdf>=1.24", "openpyxl>=3.1", "jsonschema>=4.18", "pytest>=8", "ruff>=0.6"]
+
+[project.scripts]
+tla = "tally_ledger_analytics.cli:main"
+
+[project.urls]
+Homepage = "https://kaamchor-solutions.github.io/tally-ledger-analytics/"
+Source = "https://github.com/Kaamchor-Solutions/tally-ledger-analytics"
+
+[tool.hatch.build.targets.wheel]
+packages = ["tally_ledger_analytics"]
+
+[tool.hatch.build.targets.wheel.force-include]
+"schema/ledger-entries.schema.json" = "tally_ledger_analytics/ledger-entries.schema.json"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = ["ignore::DeprecationWarning"]
+
+[tool.ruff]
+line-length = 130
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "C4", "SIM"]
+ignore = ["E731", "SIM108"]

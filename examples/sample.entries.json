@@ -1,0 +1,4540 @@
+[
+ {
+  "name": "Purchases - Trading Goods",
+  "opening": 0.0,
+  "closing": 14678045.0,
+  "closing_side": "Dr",
+  "net": 14678045.0,
+  "entries": [
+   {
+    "date": "2025-04-02",
+    "side": "Cr",
+    "party": "Silverline Wholesale",
+    "vtype": "Purchase",
+    "vch": "P-0004",
+    "debit": 53520.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-04-02",
+    "side": "Cr",
+    "party": "Quayside Supply Co",
+    "vtype": "Purchase",
+    "vch": "P-0006",
+    "debit": 64320,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-04-03",
+    "side": "Cr",
+    "party": "Quayside Supply Co",
+    "vtype": "Purchase",
+    "vch": "P-0002",
+    "debit": 61895,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-04-03",
+    "side": "Cr",
+    "party": "Greenleaf Distributors",
+    "vtype": "Purchase",
+    "vch": "P-0005",
+    "debit": 25430.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-04-04",
+    "side": "Cr",
+    "party": "Northstar Agencies",
+    "vtype": "Purchase",
+    "vch": "P-0012",
+    "debit": 64790,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-04-05",
+    "side": "Cr",
+    "party": "Pinewood Traders",
+    "vtype": "Purchase",
+    "vch": "P-0001",
+    "debit": 71320,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-04-06",
+    "side": "Cr",
+    "party": "Quayside Supply Co",
+    "vtype": "Purchase",
+    "vch": "P-0022",
+    "debit": 46020,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-04-08",
+    "side": "Cr",
+    "party": "Bluebell Merchandise",
+    "vtype": "Purchase",
+    "vch": "P-0007",
+    "debit": 69395,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-04-08",
+    "side": "Cr",
+    "party": "Silverline Wholesale",
+    "vtype": "Purchase",
+    "vch": "P-0009",
+    "debit": 63600,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-04-10",
+    "side": "Cr",
+    "party": "Pinewood Traders",
+    "vtype": "Purchase",
+    "vch": "P-0010",
+    "debit": 29815,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-04-11",
+    "side": "Cr",
+    "party": "Bluebell Merchandise",
+    "vtype": "Purchase",
+    "vch": "P-0020",
+    "debit": 54765.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-04-12",
+    "side": "Cr",
+    "party": "Northstar Agencies",
+    "vtype": "Purchase",
+    "vch": "P-0003",
+    "debit": 22750,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-04-12",
+    "side": "Cr",
+    "party": "Silverline Wholesale",
+    "vtype": "Purchase",
+    "vch": "P-0013",
+    "debit": 62870,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-04-12",
+    "side": "Cr",
+    "party": "Copperfield Imports",
+    "vtype": "Purchase",
+    "vch": "P-0017",
+    "debit": 38350,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-04-16",
+    "side": "Cr",
+    "party": "Bluebell Merchandise",
+    "vtype": "Purchase",
+    "vch": "P-0015",
+    "debit": 61555.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-04-19",
+    "side": "Cr",
+    "party": "Northstar Agencies",
+    "vtype": "Purchase",
+    "vch": "P-0008",
+    "debit": 50495,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-04-19",
+    "side": "Cr",
+    "party": "Copperfield Imports",
+    "vtype": "Purchase",
+    "vch": "P-0011",
+    "debit": 63895,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-04-19",
+    "side": "Cr",
+    "party": "Silverline Wholesale",
+    "vtype": "Purchase",
+    "vch": "P-0014",
+    "debit": 68705,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-04-19",
+    "side": "Cr",
+    "party": "Copperfield Imports",
+    "vtype": "Purchase",
+    "vch": "P-0019",
+    "debit": 61020.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-04-20",
+    "side": "Cr",
+    "party": "Silverline Wholesale",
+    "vtype": "Purchase",
+    "vch": "P-0021",
+    "debit": 27670.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-04-23",
+    "side": "Cr",
+    "party": "Quayside Supply Co",
+    "vtype": "Purchase",
+    "vch": "P-0018",
+    "debit": 37995,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-04-25",
+    "side": "Cr",
+    "party": "Copperfield Imports",
+    "vtype": "Purchase",
+    "vch": "P-0016",
+    "debit": 56140.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-05-01",
+    "side": "Cr",
+    "party": "Pinewood Traders",
+    "vtype": "Purchase",
+    "vch": "P-0033",
+    "debit": 86080,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-05-04",
+    "side": "Cr",
+    "party": "Silverline Wholesale",
+    "vtype": "Purchase",
+    "vch": "P-0042",
+    "debit": 64430,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-05-04",
+    "side": "Cr",
+    "party": "Silverline Wholesale",
+    "vtype": "Purchase",
+    "vch": "P-0042",
+    "debit": 64430,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-05-05",
+    "side": "Cr",
+    "party": "Bluebell Merchandise",
+    "vtype": "Purchase",
+    "vch": "P-0026",
+    "debit": 38280.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-05-05",
+    "side": "Cr",
+    "party": "Quayside Supply Co",
+    "vtype": "Purchase",
+    "vch": "P-0029",
+    "debit": 53265.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-05-05",
+    "side": "Cr",
+    "party": "Greenleaf Distributors",
+    "vtype": "Purchase",
+    "vch": "P-0032",
+    "debit": 71945,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-05-05",
+    "side": "Cr",
+    "party": "Bluebell Merchandise",
+    "vtype": "Purchase",
+    "vch": "P-0036",
+    "debit": 88385,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-05-06",
+    "side": "Cr",
+    "party": "Pinewood Traders",
+    "vtype": "Purchase",
+    "vch": "P-0028",
+    "debit": 50900.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-05-06",
+    "side": "Cr",
+    "party": "Silverline Wholesale",
+    "vtype": "Purchase",
+    "vch": "P-0041",
+    "debit": 45855,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-05-07",
+    "side": "Cr",
+    "party": "Silverline Wholesale",
+    "vtype": "Purchase",
+    "vch": "P-0040",
+    "debit": 35100.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-05-08",
+    "side": "Cr",
+    "party": "Greenleaf Distributors",
+    "vtype": "Purchase",
+    "vch": "P-0031",
+    "debit": 24795,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-05-09",
+    "side": "Cr",
+    "party": "Copperfield Imports",
+    "vtype": "Purchase",
+    "vch": "P-0034",
+    "debit": 18335,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-05-13",
+    "side": "Cr",
+    "party": "Quayside Supply Co",
+    "vtype": "Purchase",
+    "vch": "P-0027",
+    "debit": 58670,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-05-13",
+    "side": "Cr",
+    "party": "Pinewood Traders",
+    "vtype": "Purchase",
+    "vch": "P-0038",
+    "debit": 50285,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-05-14",
+    "side": "Cr",
+    "party": "Northstar Agencies",
+    "vtype": "Purchase",
+    "vch": "P-0035",
+    "debit": 48245.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-05-15",
+    "side": "Cr",
+    "party": "Copperfield Imports",
+    "vtype": "Purchase",
+    "vch": "P-0024",
+    "debit": 31765,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-05-15",
+    "side": "Cr",
+    "party": "Quayside Supply Co",
+    "vtype": "Purchase",
+    "vch": "P-0037",
+    "debit": 81895.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-05-16",
+    "side": "Cr",
+    "party": "Silverline Wholesale",
+    "vtype": "Purchase",
+    "vch": "P-0025",
+    "debit": 35875.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-05-16",
+    "side": "Cr",
+    "party": "Bluebell Merchandise",
+    "vtype": "Purchase",
+    "vch": "P-0039",
+    "debit": 50800,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-05-18",
+    "side": "Cr",
+    "party": "Silverline Wholesale",
+    "vtype": "Purchase",
+    "vch": "P-0043",
+    "debit": 47785,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-05-23",
+    "side": "Cr",
+    "party": "Pinewood Traders",
+    "vtype": "Purchase",
+    "vch": "P-0030",
+    "debit": 47390.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-06-01",
+    "side": "Cr",
+    "party": "Quayside Supply Co",
+    "vtype": "Purchase",
+    "vch": "P-0054",
+    "debit": 40885.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-06-01",
+    "side": "Cr",
+    "party": "Greenleaf Distributors",
+    "vtype": "Purchase",
+    "vch": "P-0067",
+    "debit": 66395.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-06-03",
+    "side": "Cr",
+    "party": "Quayside Supply Co",
+    "vtype": "Purchase",
+    "vch": "P-0064",
+    "debit": 77130.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-06-06",
+    "side": "Cr",
+    "party": "Copperfield Imports",
+    "vtype": "Purchase",
+    "vch": "P-0048",
+    "debit": 81235,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-06-07",
+    "side": "Cr",
+    "party": "Pinewood Traders",
+    "vtype": "Purchase",
+    "vch": "P-0059",
+    "debit": 69120,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-06-08",
+    "side": "Cr",
+    "party": "Pinewood Traders",
+    "vtype": "Purchase",
+    "vch": "P-0058",
+    "debit": 34110.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-06-09",
+    "side": "Cr",
+    "party": "Greenleaf Distributors",
+    "vtype": "Purchase",
+    "vch": "P-0055",
+    "debit": 74730.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-06-12",
+    "side": "Cr",
+    "party": "Greenleaf Distributors",
+    "vtype": "Purchase",
+    "vch": "P-0045",
+    "debit": 74530,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-06-12",
+    "side": "Cr",
+    "party": "Silverline Wholesale",
+    "vtype": "Purchase",
+    "vch": "P-0057",
+    "debit": 36060,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-06-15",
+    "side": "Cr",
+    "party": "Quayside Supply Co",
+    "vtype": "Purchase",
+    "vch": "P-0056",
+    "debit": 94760.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-06-15",
+    "side": "Cr",
+    "party": "Pinewood Traders",
+    "vtype": "Purchase",
+    "vch": "P-0065",
+    "debit": 78895,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-06-16",
+    "side": "Cr",
+    "party": "Bluebell Merchandise",
+    "vtype": "Purchase",
+    "vch": "P-0060",
+    "debit": 46180,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-06-16",
+    "side": "Cr",
+    "party": "Greenleaf Distributors",
+    "vtype": "Purchase",
+    "vch": "P-0063",
+    "debit": 53545.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-06-17",
+    "side": "Cr",
+    "party": "Pinewood Traders",
+    "vtype": "Purchase",
+    "vch": "P-0053",
+    "debit": 47125,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-06-18",
+    "side": "Cr",
+    "party": "Northstar Agencies",
+    "vtype": "Purchase",
+    "vch": "P-0049",
+    "debit": 81820.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-06-21",
+    "side": "Cr",
+    "party": "Greenleaf Distributors",
+    "vtype": "Purchase",
+    "vch": "P-0050",
+    "debit": 68235,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-06-23",
+    "side": "Cr",
+    "party": "Quayside Supply Co",
+    "vtype": "Purchase",
+    "vch": "P-0047",
+    "debit": 39390.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-06-24",
+    "side": "Cr",
+    "party": "Quayside Supply Co",
+    "vtype": "Purchase",
+    "vch": "P-0052",
+    "debit": 36570,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-06-24",
+    "side": "Cr",
+    "party": "Greenleaf Distributors",
+    "vtype": "Purchase",
+    "vch": "P-0066",
+    "debit": 31925,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-06-25",
+    "side": "Cr",
+    "party": "Northstar Agencies",
+    "vtype": "Purchase",
+    "vch": "P-0046",
+    "debit": 42415,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-06-26",
+    "side": "Cr",
+    "party": "Greenleaf Distributors",
+    "vtype": "Purchase",
+    "vch": "P-0051",
+    "debit": 85035.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-06-26",
+    "side": "Cr",
+    "party": "Bluebell Merchandise",
+    "vtype": "Purchase",
+    "vch": "P-0062",
+    "debit": 79450,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-06-26",
+    "side": "Cr",
+    "party": "Bluebell Merchandise",
+    "vtype": "Purchase",
+    "vch": "P-0068",
+    "debit": 29970.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-06-27",
+    "side": "Cr",
+    "party": "Bluebell Merchandise",
+    "vtype": "Purchase",
+    "vch": "P-0061",
+    "debit": 27820.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-07-05",
+    "side": "Cr",
+    "party": "Pinewood Traders",
+    "vtype": "Purchase",
+    "vch": "P-0075",
+    "debit": 68715,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-07-05",
+    "side": "Cr",
+    "party": "Pinewood Traders",
+    "vtype": "Purchase",
+    "vch": "P-0085",
+    "debit": 27960.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-07-05",
+    "side": "Cr",
+    "party": "Copperfield Imports",
+    "vtype": "Purchase",
+    "vch": "P-0090",
+    "debit": 90320,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-07-08",
+    "side": "Cr",
+    "party": "Greenleaf Distributors",
+    "vtype": "Purchase",
+    "vch": "P-0078",
+    "debit": 40685,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-07-14",
+    "side": "Cr",
+    "party": "Silverline Wholesale",
+    "vtype": "Purchase",
+    "vch": "P-0087",
+    "debit": 35420.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-07-15",
+    "side": "Cr",
+    "party": "Bluebell Merchandise",
+    "vtype": "Purchase",
+    "vch": "P-0070",
+    "debit": 65785.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-07-15",
+    "side": "Cr",
+    "party": "Copperfield Imports",
+    "vtype": "Purchase",
+    "vch": "P-0081",
+    "debit": 68175,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-07-15",
+    "side": "Cr",
+    "party": "Copperfield Imports",
+    "vtype": "Purchase",
+    "vch": "P-0086",
+    "debit": 23940,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-07-15",
+    "side": "Cr",
+    "party": "Greenleaf Distributors",
+    "vtype": "Purchase",
+    "vch": "P-0091",
+    "debit": 79165,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-07-17",
+    "side": "Cr",
+    "party": "Northstar Agencies",
+    "vtype": "Purchase",
+    "vch": "P-0072",
+    "debit": 19530.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-07-17",
+    "side": "Cr",
+    "party": "Greenleaf Distributors",
+    "vtype": "Purchase",
+    "vch": "P-0083",
+    "debit": 75275.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-07-18",
+    "side": "Cr",
+    "party": "Silverline Wholesale",
+    "vtype": "Purchase",
+    "vch": "P-0076",
+    "debit": 44700.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-07-18",
+    "side": "Cr",
+    "party": "Silverline Wholesale",
+    "vtype": "Purchase",
+    "vch": "P-0080",
+    "debit": 80255,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-07-18",
+    "side": "Cr",
+    "party": "Greenleaf Distributors",
+    "vtype": "Purchase",
+    "vch": "P-0084",
+    "debit": 86810.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-07-23",
+    "side": "Cr",
+    "party": "Copperfield Imports",
+    "vtype": "Purchase",
+    "vch": "P-0082",
+    "debit": 55055.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-07-23",
+    "side": "Cr",
+    "party": "Bluebell Merchandise",
+    "vtype": "Purchase",
+    "vch": "P-0089",
+    "debit": 72085.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-07-25",
+    "side": "Cr",
+    "party": "Greenleaf Distributors",
+    "vtype": "Purchase",
+    "vch": "P-0073",
+    "debit": 67850,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-07-25",
+    "side": "Cr",
+    "party": "Quayside Supply Co",
+    "vtype": "Purchase",
+    "vch": "P-0074",
+    "debit": 30270,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-07-25",
+    "side": "Cr",
+    "party": "Silverline Wholesale",
+    "vtype": "Purchase",
+    "vch": "P-0079",
+    "debit": 59590.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-07-26",
+    "side": "Cr",
+    "party": "Quayside Supply Co",
+    "vtype": "Purchase",
+    "vch": "P-0077",
+    "debit": 26690,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-07-26",
+    "side": "Cr",
+    "party": "Silverline Wholesale",
+    "vtype": "Purchase",
+    "vch": "P-0088",
+    "debit": 91480,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-07-27",
+    "side": "Cr",
+    "party": "Northstar Agencies",
+    "vtype": "Purchase",
+    "vch": "P-0071",
+    "debit": 28710,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-08-02",
+    "side": "Cr",
+    "party": "Quayside Supply Co",
+    "vtype": "Purchase",
+    "vch": "P-0099",
+    "debit": 74375,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-08-03",
+    "side": "Cr",
+    "party": "Copperfield Imports",
+    "vtype": "Purchase",
+    "vch": "P-0094",
+    "debit": 40275,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-08-03",
+    "side": "Cr",
+    "party": "Northstar Agencies",
+    "vtype": "Purchase",
+    "vch": "P-0102",
+    "debit": 88140,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-08-03",
+    "side": "Cr",
+    "party": "Copperfield Imports",
+    "vtype": "Purchase",
+    "vch": "P-0103",
+    "debit": 88675,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-08-04",
+    "side": "Cr",
+    "party": "Quayside Supply Co",
+    "vtype": "Purchase",
+    "vch": "P-0093",
+    "debit": 36720,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-08-06",
+    "side": "Cr",
+    "party": "Copperfield Imports",
+    "vtype": "Purchase",
+    "vch": "P-0107",
+    "debit": 22125,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-08-07",
+    "side": "Cr",
+    "party": "Copperfield Imports",
+    "vtype": "Purchase",
+    "vch": "P-0108",
+    "debit": 69500.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-08-09",
+    "side": "Cr",
+    "party": "Northstar Agencies",
+    "vtype": "Purchase",
+    "vch": "P-0105",
+    "debit": 28585,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-08-09",
+    "side": "Cr",
+    "party": "Copperfield Imports",
+    "vtype": "Purchase",
+    "vch": "P-0111",
+    "debit": 83835,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-08-09",
+    "side": "Cr",
+    "party": "Silverline Wholesale",
+    "vtype": "Purchase",
+    "vch": "P-0112",
+    "debit": 19255,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-08-13",
+    "side": "Cr",
+    "party": "Greenleaf Distributors",
+    "vtype": "Purchase",
+    "vch": "P-0097",
+    "debit": 61955.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-08-14",
+    "side": "Cr",
+    "party": "Silverline Wholesale",
+    "vtype": "Purchase",
+    "vch": "P-0100",
+    "debit": 40030,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-08-15",
+    "side": "Cr",
+    "party": "Silverline Wholesale",
+    "vtype": "Purchase",
+    "vch": "P-0104",
+    "debit": 45780.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-08-15",
+    "side": "Cr",
+    "party": "Northstar Agencies",
+    "vtype": "Purchase",
+    "vch": "P-0110",
+    "debit": 73060,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-08-17",
+    "side": "Cr",
+    "party": "Bluebell Merchandise",
+    "vtype": "Purchase",
+    "vch": "P-0106",
+    "debit": 37530,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-08-17",
+    "side": "Cr",
+    "party": "Quayside Supply Co",
+    "vtype": "Purchase",
+    "vch": "P-0109",
+    "debit": 34860.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-08-21",
+    "side": "Cr",
+    "party": "Silverline Wholesale",
+    "vtype": "Purchase",
+    "vch": "P-0101",
+    "debit": 83665.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-08-23",
+    "side": "Cr",
+    "party": "Copperfield Imports",
+    "vtype": "Purchase",
+    "vch": "P-0098",
+    "debit": 25325.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-08-25",
+    "side": "Cr",
+    "party": "Greenleaf Distributors",
+    "vtype": "Purchase",
+    "vch": "P-0095",
+    "debit": 40150,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-08-27",
+    "side": "Cr",
+    "party": "Pinewood Traders",
+    "vtype": "Purchase",
+    "vch": "P-0096",
+    "debit": 87595.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-09-02",
+    "side": "Cr",
+    "party": "Silverline Wholesale",
+    "vtype": "Purchase",
+    "vch": "P-0115",
+    "debit": 72495.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-09-02",
+    "side": "Cr",
+    "party": "Pinewood Traders",
+    "vtype": "Purchase",
+    "vch": "P-0118",
+    "debit": 33180,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-09-02",
+    "side": "Cr",
+    "party": "Quayside Supply Co",
+    "vtype": "Purchase",
+    "vch": "P-0133",
+    "debit": 86425.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-09-03",
+    "side": "Cr",
+    "party": "Copperfield Imports",
+    "vtype": "Purchase",
+    "vch": "P-0126",
+    "debit": 84930,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-09-03",
+    "side": "Cr",
+    "party": "Silverline Wholesale",
+    "vtype": "Purchase",
+    "vch": "P-0137",
+    "debit": 21425,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-09-05",
+    "side": "Cr",
+    "party": "Pinewood Traders",
+    "vtype": "Purchase",
+    "vch": "P-0127",
+    "debit": 66070,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-09-05",
+    "side": "Cr",
+    "party": "Copperfield Imports",
+    "vtype": "Purchase",
+    "vch": "P-0132",
+    "debit": 77320,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-09-07",
+    "side": "Cr",
+    "party": "Copperfield Imports",
+    "vtype": "Purchase",
+    "vch": "P-0122",
+    "debit": 32985,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-09-08",
+    "side": "Cr",
+    "party": "Silverline Wholesale",
+    "vtype": "Purchase",
+    "vch": "P-0121",
+    "debit": 90285.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-09-08",
+    "side": "Cr",
+    "party": "Northstar Agencies",
+    "vtype": "Purchase",
+    "vch": "P-0125",
+    "debit": 81585,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-09-09",
+    "side": "Cr",
+    "party": "Pinewood Traders",
+    "vtype": "Purchase",
+    "vch": "P-0119",
+    "debit": 18295.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-09-09",
+    "side": "Cr",
+    "party": "Northstar Agencies",
+    "vtype": "Purchase",
+    "vch": "P-0124",
+    "debit": 71740,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-09-11",
+    "side": "Cr",
+    "party": "Pinewood Traders",
+    "vtype": "Purchase",
+    "vch": "P-0123",
+    "debit": 24870.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-09-12",
+    "side": "Cr",
+    "party": "Copperfield Imports",
+    "vtype": "Purchase",
+    "vch": "P-0120",
+    "debit": 62815.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-09-13",
+    "side": "Cr",
+    "party": "Silverline Wholesale",
+    "vtype": "Purchase",
+    "vch": "P-0128",
+    "debit": 42545.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-09-17",
+    "side": "Cr",
+    "party": "Quayside Supply Co",
+    "vtype": "Purchase",
+    "vch": "P-0135",
+    "debit": 59315,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-09-20",
+    "side": "Cr",
+    "party": "Greenleaf Distributors",
+    "vtype": "Purchase",
+    "vch": "P-0117",
+    "debit": 74740.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-09-21",
+    "side": "Cr",
+    "party": "Greenleaf Distributors",
+    "vtype": "Purchase",
+    "vch": "P-0129",
+    "debit": 24920,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-09-21",
+    "side": "Cr",
+    "party": "Copperfield Imports",
+    "vtype": "Purchase",
+    "vch": "P-0138",
+    "debit": 26590.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-09-22",
+    "side": "Cr",
+    "party": "Bluebell Merchandise",
+    "vtype": "Purchase",
+    "vch": "P-0130",
+    "debit": 82225.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-09-24",
+    "side": "Cr",
+    "party": "Copperfield Imports",
+    "vtype": "Purchase",
+    "vch": "P-0114",
+    "debit": 53285,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-09-24",
+    "side": "Cr",
+    "party": "Bluebell Merchandise",
+    "vtype": "Purchase",
+    "vch": "P-0134",
+    "debit": 84535,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-09-25",
+    "side": "Cr",
+    "party": "Copperfield Imports",
+    "vtype": "Purchase",
+    "vch": "P-0131",
+    "debit": 77035.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-09-27",
+    "side": "Cr",
+    "party": "Bluebell Merchandise",
+    "vtype": "Purchase",
+    "vch": "P-0136",
+    "debit": 65845,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-09-28",
+    "side": "Cr",
+    "party": "Northstar Agencies",
+    "vtype": "Purchase",
+    "vch": "P-0116",
+    "debit": 72930.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-10-03",
+    "side": "Cr",
+    "party": "Northstar Agencies",
+    "vtype": "Purchase",
+    "vch": "P-0143",
+    "debit": 30075.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-10-03",
+    "side": "Cr",
+    "party": "Quayside Supply Co",
+    "vtype": "Purchase",
+    "vch": "P-0152",
+    "debit": 59500.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-10-03",
+    "side": "Cr",
+    "party": "Northstar Agencies",
+    "vtype": "Purchase",
+    "vch": "P-0154",
+    "debit": 25395,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-10-04",
+    "side": "Cr",
+    "party": "Bluebell Merchandise",
+    "vtype": "Purchase",
+    "vch": "P-0157",
+    "debit": 47915,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-10-04",
+    "side": "Cr",
+    "party": "Quayside Supply Co",
+    "vtype": "Purchase",
+    "vch": "P-0162",
+    "debit": 45140,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-10-05",
+    "side": "Cr",
+    "party": "Northstar Agencies",
+    "vtype": "Purchase",
+    "vch": "P-0156",
+    "debit": 85190.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-10-06",
+    "side": "Cr",
+    "party": "Silverline Wholesale",
+    "vtype": "Purchase",
+    "vch": "P-0159",
+    "debit": 58275.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-10-09",
+    "side": "Cr",
+    "party": "Bluebell Merchandise",
+    "vtype": "Purchase",
+    "vch": "P-0144",
+    "debit": 78880.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-10-09",
+    "side": "Cr",
+    "party": "Pinewood Traders",
+    "vtype": "Purchase",
+    "vch": "P-0153",
+    "debit": 35185,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-10-13",
+    "side": "Cr",
+    "party": "Copperfield Imports",
+    "vtype": "Purchase",
+    "vch": "P-0160",
+    "debit": 77570,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-10-14",
+    "side": "Cr",
+    "party": "Copperfield Imports",
+    "vtype": "Purchase",
+    "vch": "P-0161",
+    "debit": 48810.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-10-14",
+    "side": "Dr",
+    "party": "Greenleaf Distributors",
+    "vtype": "Debit Note",
+    "vch": "DN-0001",
+    "debit": 0.0,
+    "credit": 12600
+   },
+   {
+    "date": "2025-10-15",
+    "side": "Cr",
+    "party": "Pinewood Traders",
+    "vtype": "Purchase",
+    "vch": "P-0149",
+    "debit": 56200,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-10-16",
+    "side": "Cr",
+    "party": "Quayside Supply Co",
+    "vtype": "Purchase",
+    "vch": "P-0140",
+    "debit": 49335,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-10-16",
+    "side": "Cr",
+    "party": "Bluebell Merchandise",
+    "vtype": "Purchase",
+    "vch": "P-0141",
+    "debit": 41535,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-10-16",
+    "side": "Cr",
+    "party": "Silverline Wholesale",
+    "vtype": "Purchase",
+    "vch": "P-0146",
+    "debit": 57795.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-10-16",
+    "side": "Cr",
+    "party": "Silverline Wholesale",
+    "vtype": "Purchase",
+    "vch": "P-0151",
+    "debit": 41720.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-10-16",
+    "side": "Cr",
+    "party": "Pinewood Traders",
+    "vtype": "Purchase",
+    "vch": "P-0158",
+    "debit": 50280,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-10-18",
+    "side": "Cr",
+    "party": "Greenleaf Distributors",
+    "vtype": "Purchase",
+    "vch": "P-0150",
+    "debit": 43530,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-10-20",
+    "side": "Cr",
+    "party": "Bluebell Merchandise",
+    "vtype": "Purchase",
+    "vch": "P-0142",
+    "debit": 70655,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-10-20",
+    "side": "Cr",
+    "party": "Northstar Agencies",
+    "vtype": "Purchase",
+    "vch": "P-0145",
+    "debit": 28930,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-10-22",
+    "side": "Cr",
+    "party": "Silverline Wholesale",
+    "vtype": "Purchase",
+    "vch": "P-0147",
+    "debit": 74700,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-10-22",
+    "side": "Cr",
+    "party": "Pinewood Traders",
+    "vtype": "Purchase",
+    "vch": "P-0148",
+    "debit": 41825.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-10-24",
+    "side": "Cr",
+    "party": "Northstar Agencies",
+    "vtype": "Purchase",
+    "vch": "P-0155",
+    "debit": 39445.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-11-02",
+    "side": "Cr",
+    "party": "Bluebell Merchandise",
+    "vtype": "Purchase",
+    "vch": "P-0168",
+    "debit": 51655.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-11-03",
+    "side": "Cr",
+    "party": "Greenleaf Distributors",
+    "vtype": "Purchase",
+    "vch": "P-0176",
+    "debit": 59005.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-11-04",
+    "side": "Cr",
+    "party": "Greenleaf Distributors",
+    "vtype": "Purchase",
+    "vch": "P-0175",
+    "debit": 70690,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-11-06",
+    "side": "Cr",
+    "party": "Pinewood Traders",
+    "vtype": "Purchase",
+    "vch": "P-0171",
+    "debit": 51985.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-11-06",
+    "side": "Cr",
+    "party": "Copperfield Imports",
+    "vtype": "Purchase",
+    "vch": "P-0180",
+    "debit": 63535,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-11-10",
+    "side": "Cr",
+    "party": "Copperfield Imports",
+    "vtype": "Purchase",
+    "vch": "P-0172",
+    "debit": 38950.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-11-11",
+    "side": "Cr",
+    "party": "Greenleaf Distributors",
+    "vtype": "Purchase",
+    "vch": "P-0181",
+    "debit": 48170.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-11-13",
+    "side": "Cr",
+    "party": "Bluebell Merchandise",
+    "vtype": "Purchase",
+    "vch": "P-0173",
+    "debit": 37550.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-11-13",
+    "side": "Cr",
+    "party": "Copperfield Imports",
+    "vtype": "Purchase",
+    "vch": "P-0185",
+    "debit": 45705,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-11-14",
+    "side": "Cr",
+    "party": "Bluebell Merchandise",
+    "vtype": "Purchase",
+    "vch": "P-0184",
+    "debit": 60935,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-11-16",
+    "side": "Cr",
+    "party": "Silverline Wholesale",
+    "vtype": "Purchase",
+    "vch": "P-0170",
+    "debit": 92700,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-11-16",
+    "side": "Cr",
+    "party": "Northstar Agencies",
+    "vtype": "Purchase",
+    "vch": "P-0174",
+    "debit": 72790.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-11-16",
+    "side": "Cr",
+    "party": "Copperfield Imports",
+    "vtype": "Purchase",
+    "vch": "P-0186",
+    "debit": 65045.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-11-17",
+    "side": "Cr",
+    "party": "Copperfield Imports",
+    "vtype": "Purchase",
+    "vch": "P-0164",
+    "debit": 33550.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-11-18",
+    "side": "Cr",
+    "party": "Northstar Agencies",
+    "vtype": "Purchase",
+    "vch": "P-0167",
+    "debit": 34665,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-11-18",
+    "side": "Cr",
+    "party": "Northstar Agencies",
+    "vtype": "Purchase",
+    "vch": "P-0167",
+    "debit": 34665,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-11-18",
+    "side": "Cr",
+    "party": "Greenleaf Distributors",
+    "vtype": "Purchase",
+    "vch": "P-0177",
+    "debit": 55105.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-11-18",
+    "side": "Cr",
+    "party": "Greenleaf Distributors",
+    "vtype": "Purchase",
+    "vch": "P-0179",
+    "debit": 37995,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-11-20",
+    "side": "Cr",
+    "party": "Quayside Supply Co",
+    "vtype": "Purchase",
+    "vch": "P-0169",
+    "debit": 29350.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-11-24",
+    "side": "Cr",
+    "party": "Quayside Supply Co",
+    "vtype": "Purchase",
+    "vch": "P-0183",
+    "debit": 51815.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-11-25",
+    "side": "Cr",
+    "party": "Pinewood Traders",
+    "vtype": "Purchase",
+    "vch": "P-0178",
+    "debit": 53010,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-11-26",
+    "side": "Cr",
+    "party": "Pinewood Traders",
+    "vtype": "Purchase",
+    "vch": "P-0165",
+    "debit": 90435,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-11-26",
+    "side": "Cr",
+    "party": "Quayside Supply Co",
+    "vtype": "Purchase",
+    "vch": "P-0166",
+    "debit": 69680.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-11-26",
+    "side": "Cr",
+    "party": "Northstar Agencies",
+    "vtype": "Purchase",
+    "vch": "P-0182",
+    "debit": 34555,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-12-01",
+    "side": "Cr",
+    "party": "Quayside Supply Co",
+    "vtype": "Purchase",
+    "vch": "P-0192",
+    "debit": 28290,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-12-01",
+    "side": "Cr",
+    "party": "Northstar Agencies",
+    "vtype": "Purchase",
+    "vch": "P-0198",
+    "debit": 42700.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-12-01",
+    "side": "Cr",
+    "party": "Pinewood Traders",
+    "vtype": "Purchase",
+    "vch": "P-0201",
+    "debit": 75725.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-12-01",
+    "side": "Cr",
+    "party": "Quayside Supply Co",
+    "vtype": "Purchase",
+    "vch": "P-0208",
+    "debit": 41925,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-12-02",
+    "side": "Cr",
+    "party": "Silverline Wholesale",
+    "vtype": "Purchase",
+    "vch": "P-0202",
+    "debit": 33900.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-12-03",
+    "side": "Cr",
+    "party": "Northstar Agencies",
+    "vtype": "Purchase",
+    "vch": "P-0191",
+    "debit": 81640,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-12-03",
+    "side": "Cr",
+    "party": "Copperfield Imports",
+    "vtype": "Purchase",
+    "vch": "P-0196",
+    "debit": 60960,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-12-05",
+    "side": "Cr",
+    "party": "Greenleaf Distributors",
+    "vtype": "Purchase",
+    "vch": "P-0189",
+    "debit": 60790,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-12-05",
+    "side": "Cr",
+    "party": "Bluebell Merchandise",
+    "vtype": "Purchase",
+    "vch": "P-0194",
+    "debit": 38625.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-12-07",
+    "side": "Cr",
+    "party": "Pinewood Traders",
+    "vtype": "Purchase",
+    "vch": "P-0209",
+    "debit": 34415.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-12-08",
+    "side": "Cr",
+    "party": "Quayside Supply Co",
+    "vtype": "Purchase",
+    "vch": "P-0188",
+    "debit": 26930,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-12-09",
+    "side": "Cr",
+    "party": "Copperfield Imports",
+    "vtype": "Purchase",
+    "vch": "P-0199",
+    "debit": 70800,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-12-09",
+    "side": "Cr",
+    "party": "Greenleaf Distributors",
+    "vtype": "Purchase",
+    "vch": "P-0204",
+    "debit": 72665.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-12-12",
+    "side": "Cr",
+    "party": "Greenleaf Distributors",
+    "vtype": "Purchase",
+    "vch": "P-0205",
+    "debit": 58380,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-12-12",
+    "side": "Cr",
+    "party": "Bluebell Merchandise",
+    "vtype": "Purchase",
+    "vch": "P-0207",
+    "debit": 50465,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-12-13",
+    "side": "Cr",
+    "party": "Copperfield Imports",
+    "vtype": "Purchase",
+    "vch": "P-0197",
+    "debit": 36315,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-12-16",
+    "side": "Cr",
+    "party": "Northstar Agencies",
+    "vtype": "Purchase",
+    "vch": "P-0200",
+    "debit": 37230,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-12-19",
+    "side": "Cr",
+    "party": "Silverline Wholesale",
+    "vtype": "Purchase",
+    "vch": "P-0193",
+    "debit": 70875.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-12-19",
+    "side": "Cr",
+    "party": "Quayside Supply Co",
+    "vtype": "Purchase",
+    "vch": "P-0104",
+    "debit": 41250,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-12-22",
+    "side": "Cr",
+    "party": "Bluebell Merchandise",
+    "vtype": "Purchase",
+    "vch": "P-0203",
+    "debit": 52405,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-12-23",
+    "side": "Cr",
+    "party": "Quayside Supply Co",
+    "vtype": "Purchase",
+    "vch": "P-0195",
+    "debit": 27185,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-12-23",
+    "side": "Cr",
+    "party": "Copperfield Imports",
+    "vtype": "Purchase",
+    "vch": "P-0206",
+    "debit": 76845.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-12-25",
+    "side": "Cr",
+    "party": "Quayside Supply Co",
+    "vtype": "Purchase",
+    "vch": "P-0210",
+    "debit": 33885,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-12-27",
+    "side": "Cr",
+    "party": "Bluebell Merchandise",
+    "vtype": "Purchase",
+    "vch": "P-0190",
+    "debit": 75425.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-01-01",
+    "side": "Cr",
+    "party": "Bluebell Merchandise",
+    "vtype": "Purchase",
+    "vch": "P-0224",
+    "debit": 51650,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-01-02",
+    "side": "Cr",
+    "party": "Copperfield Imports",
+    "vtype": "Purchase",
+    "vch": "P-0214",
+    "debit": 72430.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-01-02",
+    "side": "Cr",
+    "party": "Bluebell Merchandise",
+    "vtype": "Purchase",
+    "vch": "P-0221",
+    "debit": 56785,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-01-02",
+    "side": "Cr",
+    "party": "Pinewood Traders",
+    "vtype": "Purchase",
+    "vch": "P-0226",
+    "debit": 20855.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-01-03",
+    "side": "Cr",
+    "party": "Quayside Supply Co",
+    "vtype": "Purchase",
+    "vch": "P-0227",
+    "debit": 93370,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-01-04",
+    "side": "Cr",
+    "party": "Northstar Agencies",
+    "vtype": "Purchase",
+    "vch": "P-0218",
+    "debit": 80160,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-01-06",
+    "side": "Cr",
+    "party": "Copperfield Imports",
+    "vtype": "Purchase",
+    "vch": "P-0212",
+    "debit": 33620,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-01-06",
+    "side": "Cr",
+    "party": "Silverline Wholesale",
+    "vtype": "Purchase",
+    "vch": "P-0216",
+    "debit": 18235,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-01-07",
+    "side": "Cr",
+    "party": "Copperfield Imports",
+    "vtype": "Purchase",
+    "vch": "P-0223",
+    "debit": 47835.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-01-09",
+    "side": "Cr",
+    "party": "Silverline Wholesale",
+    "vtype": "Purchase",
+    "vch": "P-0217",
+    "debit": 46790.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-01-09",
+    "side": "Cr",
+    "party": "Greenleaf Distributors",
+    "vtype": "Purchase",
+    "vch": "P-0228",
+    "debit": 79215,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-01-11",
+    "side": "Cr",
+    "party": "Northstar Agencies",
+    "vtype": "Purchase",
+    "vch": "P-0230",
+    "debit": 21570.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-01-12",
+    "side": "Cr",
+    "party": "Northstar Agencies",
+    "vtype": "Purchase",
+    "vch": "P-0222",
+    "debit": 93325.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-01-13",
+    "side": "Cr",
+    "party": "Copperfield Imports",
+    "vtype": "Purchase",
+    "vch": "P-0219",
+    "debit": 80970.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-01-20",
+    "side": "Cr",
+    "party": "Copperfield Imports",
+    "vtype": "Purchase",
+    "vch": "P-0229",
+    "debit": 47730.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-01-21",
+    "side": "Cr",
+    "party": "Northstar Agencies",
+    "vtype": "Purchase",
+    "vch": "P-0213",
+    "debit": 79135.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-01-22",
+    "side": "Dr",
+    "party": "Pinewood Traders",
+    "vtype": "Debit Note",
+    "vch": "DN-0002",
+    "debit": 0.0,
+    "credit": 9850
+   },
+   {
+    "date": "2026-01-24",
+    "side": "Cr",
+    "party": "Bluebell Merchandise",
+    "vtype": "Purchase",
+    "vch": "P-0231",
+    "debit": 74490.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-01-26",
+    "side": "Cr",
+    "party": "Bluebell Merchandise",
+    "vtype": "Purchase",
+    "vch": "P-0225",
+    "debit": 80805.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-01-27",
+    "side": "Cr",
+    "party": "Copperfield Imports",
+    "vtype": "Purchase",
+    "vch": "P-0215",
+    "debit": 45170.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-01-27",
+    "side": "Cr",
+    "party": "Quayside Supply Co",
+    "vtype": "Purchase",
+    "vch": "P-0220",
+    "debit": 53425,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-02-02",
+    "side": "Cr",
+    "party": "Silverline Wholesale",
+    "vtype": "Purchase",
+    "vch": "P-0251",
+    "debit": 18365.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-02-03",
+    "side": "Cr",
+    "party": "Copperfield Imports",
+    "vtype": "Purchase",
+    "vch": "P-0238",
+    "debit": 69165,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-02-05",
+    "side": "Cr",
+    "party": "Pinewood Traders",
+    "vtype": "Purchase",
+    "vch": "P-0241",
+    "debit": 55755,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-02-06",
+    "side": "Cr",
+    "party": "Pinewood Traders",
+    "vtype": "Purchase",
+    "vch": "P-0237",
+    "debit": 90370,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-02-07",
+    "side": "Cr",
+    "party": "Silverline Wholesale",
+    "vtype": "Purchase",
+    "vch": "P-0239",
+    "debit": 52490.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-02-08",
+    "side": "Cr",
+    "party": "Pinewood Traders",
+    "vtype": "Purchase",
+    "vch": "P-0235",
+    "debit": 23300,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-02-08",
+    "side": "Cr",
+    "party": "Greenleaf Distributors",
+    "vtype": "Purchase",
+    "vch": "P-0247",
+    "debit": 41045,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-02-08",
+    "side": "Cr",
+    "party": "Northstar Agencies",
+    "vtype": "Purchase",
+    "vch": "P-0249",
+    "debit": 61115,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-02-08",
+    "side": "Cr",
+    "party": "Silverline Wholesale",
+    "vtype": "Purchase",
+    "vch": "P-0254",
+    "debit": 22125,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-02-09",
+    "side": "Cr",
+    "party": "Northstar Agencies",
+    "vtype": "Purchase",
+    "vch": "P-0244",
+    "debit": 39925.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-02-09",
+    "side": "Cr",
+    "party": "Bluebell Merchandise",
+    "vtype": "Purchase",
+    "vch": "P-0245",
+    "debit": 39325,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-02-11",
+    "side": "Cr",
+    "party": "Silverline Wholesale",
+    "vtype": "Purchase",
+    "vch": "P-0248",
+    "debit": 50445.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-02-12",
+    "side": "Cr",
+    "party": "Quayside Supply Co",
+    "vtype": "Purchase",
+    "vch": "P-0233",
+    "debit": 82080,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-02-12",
+    "side": "Cr",
+    "party": "Silverline Wholesale",
+    "vtype": "Purchase",
+    "vch": "P-0253",
+    "debit": 89830.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-02-15",
+    "side": "Cr",
+    "party": "Greenleaf Distributors",
+    "vtype": "Purchase",
+    "vch": "P-0246",
+    "debit": 33215,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-02-16",
+    "side": "Cr",
+    "party": "Northstar Agencies",
+    "vtype": "Purchase",
+    "vch": "P-0236",
+    "debit": 62610.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-02-17",
+    "side": "Cr",
+    "party": "Greenleaf Distributors",
+    "vtype": "Purchase",
+    "vch": "P-0234",
+    "debit": 50085,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-02-20",
+    "side": "Cr",
+    "party": "Quayside Supply Co",
+    "vtype": "Purchase",
+    "vch": "P-0255",
+    "debit": 65775,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-02-21",
+    "side": "Cr",
+    "party": "Quayside Supply Co",
+    "vtype": "Purchase",
+    "vch": "P-0250",
+    "debit": 26235.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-02-23",
+    "side": "Cr",
+    "party": "Pinewood Traders",
+    "vtype": "Purchase",
+    "vch": "P-0240",
+    "debit": 32185,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-02-24",
+    "side": "Cr",
+    "party": "Northstar Agencies",
+    "vtype": "Purchase",
+    "vch": "P-0242",
+    "debit": 87385,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-02-25",
+    "side": "Cr",
+    "party": "Quayside Supply Co",
+    "vtype": "Purchase",
+    "vch": "P-0243",
+    "debit": 42075.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-02-27",
+    "side": "Cr",
+    "party": "Greenleaf Distributors",
+    "vtype": "Purchase",
+    "vch": "P-0252",
+    "debit": 86855.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-03-01",
+    "side": "Cr",
+    "party": "Silverline Wholesale",
+    "vtype": "Purchase",
+    "vch": "P-0270",
+    "debit": 63180,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-03-02",
+    "side": "Cr",
+    "party": "Quayside Supply Co",
+    "vtype": "Purchase",
+    "vch": "P-0258",
+    "debit": 58600.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-03-03",
+    "side": "Cr",
+    "party": "Pinewood Traders",
+    "vtype": "Purchase",
+    "vch": "P-0259",
+    "debit": 26305.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-03-03",
+    "side": "Cr",
+    "party": "Northstar Agencies",
+    "vtype": "Purchase",
+    "vch": "P-0272",
+    "debit": 68970.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-03-03",
+    "side": "Cr",
+    "party": "Silverline Wholesale",
+    "vtype": "Purchase",
+    "vch": "P-0275",
+    "debit": 49435.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-03-07",
+    "side": "Cr",
+    "party": "Silverline Wholesale",
+    "vtype": "Purchase",
+    "vch": "P-0266",
+    "debit": 53565,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-03-10",
+    "side": "Cr",
+    "party": "Greenleaf Distributors",
+    "vtype": "Purchase",
+    "vch": "P-0277",
+    "debit": 86590,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-03-12",
+    "side": "Cr",
+    "party": "Copperfield Imports",
+    "vtype": "Purchase",
+    "vch": "P-0274",
+    "debit": 31255,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-03-13",
+    "side": "Cr",
+    "party": "Northstar Agencies",
+    "vtype": "Purchase",
+    "vch": "P-0268",
+    "debit": 90320.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-03-14",
+    "side": "Cr",
+    "party": "Copperfield Imports",
+    "vtype": "Purchase",
+    "vch": "P-0262",
+    "debit": 72705.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-03-14",
+    "side": "Cr",
+    "party": "Silverline Wholesale",
+    "vtype": "Purchase",
+    "vch": "P-0263",
+    "debit": 43585.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-03-14",
+    "side": "Cr",
+    "party": "Pinewood Traders",
+    "vtype": "Purchase",
+    "vch": "P-0264",
+    "debit": 19490.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-03-14",
+    "side": "Cr",
+    "party": "Silverline Wholesale",
+    "vtype": "Purchase",
+    "vch": "P-0267",
+    "debit": 85200,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-03-15",
+    "side": "Cr",
+    "party": "Quayside Supply Co",
+    "vtype": "Purchase",
+    "vch": "P-0269",
+    "debit": 31315,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-03-20",
+    "side": "Cr",
+    "party": "Copperfield Imports",
+    "vtype": "Purchase",
+    "vch": "P-0257",
+    "debit": 24380,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-03-21",
+    "side": "Cr",
+    "party": "Greenleaf Distributors",
+    "vtype": "Purchase",
+    "vch": "P-0261",
+    "debit": 50585.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-03-21",
+    "side": "Cr",
+    "party": "Greenleaf Distributors",
+    "vtype": "Purchase",
+    "vch": "P-0265",
+    "debit": 50005.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-03-21",
+    "side": "Cr",
+    "party": "Quayside Supply Co",
+    "vtype": "Purchase",
+    "vch": "P-0271",
+    "debit": 92530.5,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-03-22",
+    "side": "Cr",
+    "party": "Northstar Agencies",
+    "vtype": "Purchase",
+    "vch": "P-0260",
+    "debit": 30660,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-03-24",
+    "side": "Cr",
+    "party": "Northstar Agencies",
+    "vtype": "Purchase",
+    "vch": "P-0273",
+    "debit": 32060,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-03-25",
+    "side": "Cr",
+    "party": "Quayside Supply Co",
+    "vtype": "Purchase",
+    "vch": "P-0276",
+    "debit": 82890,
+    "credit": 0.0
+   }
+  ]
+ },
+ {
+  "name": "Freight Inward",
+  "opening": 0.0,
+  "closing": 249700.0,
+  "closing_side": "Dr",
+  "net": 249700.0,
+  "entries": [
+   {
+    "date": "2025-04-02",
+    "side": "Cr",
+    "party": "Swiftline Carriers",
+    "vtype": "Purchase",
+    "vch": "F-0002",
+    "debit": 8250,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-04-16",
+    "side": "Cr",
+    "party": "Bluegate Logistics",
+    "vtype": "Purchase",
+    "vch": "F-0001",
+    "debit": 14350,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-05-03",
+    "side": "Cr",
+    "party": "Bluegate Logistics",
+    "vtype": "Purchase",
+    "vch": "F-0003",
+    "debit": 11650,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-05-20",
+    "side": "Cr",
+    "party": "Swiftline Carriers",
+    "vtype": "Purchase",
+    "vch": "F-0004",
+    "debit": 6400,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-06-05",
+    "side": "Cr",
+    "party": "Swiftline Carriers",
+    "vtype": "Purchase",
+    "vch": "F-0006",
+    "debit": 7500,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-06-22",
+    "side": "Cr",
+    "party": "Bluegate Logistics",
+    "vtype": "Purchase",
+    "vch": "F-0005",
+    "debit": 13450,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-07-06",
+    "side": "Cr",
+    "party": "Swiftline Carriers",
+    "vtype": "Purchase",
+    "vch": "F-0008",
+    "debit": 8250,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-07-13",
+    "side": "Cr",
+    "party": "Bluegate Logistics",
+    "vtype": "Purchase",
+    "vch": "F-0007",
+    "debit": 15200,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-08-18",
+    "side": "Cr",
+    "party": "Swiftline Carriers",
+    "vtype": "Purchase",
+    "vch": "F-0010",
+    "debit": 5200,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-08-24",
+    "side": "Cr",
+    "party": "Bluegate Logistics",
+    "vtype": "Purchase",
+    "vch": "F-0009",
+    "debit": 15450,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-09-18",
+    "side": "Cr",
+    "party": "Swiftline Carriers",
+    "vtype": "Purchase",
+    "vch": "F-0012",
+    "debit": 4300,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-09-27",
+    "side": "Cr",
+    "party": "Bluegate Logistics",
+    "vtype": "Purchase",
+    "vch": "F-0011",
+    "debit": 14750,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-10-11",
+    "side": "Cr",
+    "party": "Bluegate Logistics",
+    "vtype": "Purchase",
+    "vch": "F-0013",
+    "debit": 13300,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-10-27",
+    "side": "Cr",
+    "party": "Swiftline Carriers",
+    "vtype": "Purchase",
+    "vch": "F-0014",
+    "debit": 6500,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-11-05",
+    "side": "Cr",
+    "party": "Bluegate Logistics",
+    "vtype": "Purchase",
+    "vch": "F-0015",
+    "debit": 15400,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-11-17",
+    "side": "Cr",
+    "party": "Swiftline Carriers",
+    "vtype": "Purchase",
+    "vch": "F-0016",
+    "debit": 8000,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-12-09",
+    "side": "Cr",
+    "party": "Swiftline Carriers",
+    "vtype": "Purchase",
+    "vch": "F-0018",
+    "debit": 8850,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-12-15",
+    "side": "Cr",
+    "party": "Bluegate Logistics",
+    "vtype": "Purchase",
+    "vch": "F-0017",
+    "debit": 11800,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-01-01",
+    "side": "Cr",
+    "party": "Swiftline Carriers",
+    "vtype": "Purchase",
+    "vch": "F-0020",
+    "debit": 8600,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-01-09",
+    "side": "Cr",
+    "party": "Bluegate Logistics",
+    "vtype": "Purchase",
+    "vch": "F-0019",
+    "debit": 12800,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-02-03",
+    "side": "Cr",
+    "party": "Bluegate Logistics",
+    "vtype": "Purchase",
+    "vch": "F-0021",
+    "debit": 13750,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-02-17",
+    "side": "Cr",
+    "party": "Swiftline Carriers",
+    "vtype": "Purchase",
+    "vch": "F-0022",
+    "debit": 5100,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-03-02",
+    "side": "Cr",
+    "party": "Swiftline Carriers",
+    "vtype": "Purchase",
+    "vch": "F-0024",
+    "debit": 7850,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-03-16",
+    "side": "Cr",
+    "party": "Bluegate Logistics",
+    "vtype": "Purchase",
+    "vch": "F-0023",
+    "debit": 13000,
+    "credit": 0.0
+   }
+  ]
+ },
+ {
+  "name": "Packing Material",
+  "opening": 0.0,
+  "closing": 284660.0,
+  "closing_side": "Dr",
+  "net": 284660.0,
+  "entries": [
+   {
+    "date": "2025-04-02",
+    "side": "Cr",
+    "party": "Northwind Packaging",
+    "vtype": "Purchase",
+    "vch": "PK-0001",
+    "debit": 21820,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-04-23",
+    "side": "Cr",
+    "party": "Local Vendor",
+    "vtype": "Journal",
+    "vch": "J-0001",
+    "debit": 4430,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-05-03",
+    "side": "Cr",
+    "party": "Northwind Packaging",
+    "vtype": "Purchase",
+    "vch": "PK-0002",
+    "debit": 20490,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-05-19",
+    "side": "Cr",
+    "party": "Local Vendor",
+    "vtype": "Journal",
+    "vch": "J-0010",
+    "debit": 3270,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-06-09",
+    "side": "Cr",
+    "party": "Northwind Packaging",
+    "vtype": "Purchase",
+    "vch": "PK-0003",
+    "debit": 15340,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-06-15",
+    "side": "Cr",
+    "party": "Local Vendor",
+    "vtype": "Journal",
+    "vch": "J-0017",
+    "debit": 1570,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-07-14",
+    "side": "Cr",
+    "party": "Northwind Packaging",
+    "vtype": "Purchase",
+    "vch": "PK-0004",
+    "debit": 16290,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-07-17",
+    "side": "Cr",
+    "party": "Local Vendor",
+    "vtype": "Journal",
+    "vch": "J-0026",
+    "debit": 3700,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-08-09",
+    "side": "Cr",
+    "party": "Northwind Packaging",
+    "vtype": "Purchase",
+    "vch": "PK-0005",
+    "debit": 18860,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-08-18",
+    "side": "Cr",
+    "party": "Local Vendor",
+    "vtype": "Journal",
+    "vch": "J-0034",
+    "debit": 3780,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-09-11",
+    "side": "Cr",
+    "party": "Northwind Packaging",
+    "vtype": "Purchase",
+    "vch": "PK-0006",
+    "debit": 14190,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-09-17",
+    "side": "Cr",
+    "party": "Northwind Packaging",
+    "vtype": "Purchase",
+    "vch": "PK-0013",
+    "debit": 18500,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-09-17",
+    "side": "Cr",
+    "party": "Northwind Packaging",
+    "vtype": "Purchase",
+    "vch": "PK-0014",
+    "debit": 18500,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-09-25",
+    "side": "Cr",
+    "party": "Local Vendor",
+    "vtype": "Journal",
+    "vch": "J-0042",
+    "debit": 4220,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-10-02",
+    "side": "Cr",
+    "party": "Northwind Packaging",
+    "vtype": "Purchase",
+    "vch": "PK-0007",
+    "debit": 16000,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-10-26",
+    "side": "Cr",
+    "party": "Local Vendor",
+    "vtype": "Journal",
+    "vch": "J-0050",
+    "debit": 1560,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-11-13",
+    "side": "Cr",
+    "party": "Northwind Packaging",
+    "vtype": "Purchase",
+    "vch": "PK-0008",
+    "debit": 16210,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-11-16",
+    "side": "Cr",
+    "party": "Local Vendor",
+    "vtype": "Journal",
+    "vch": "J-0059",
+    "debit": 2880,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-12-05",
+    "side": "Cr",
+    "party": "Northwind Packaging",
+    "vtype": "Purchase",
+    "vch": "PK-0009",
+    "debit": 15110,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-12-24",
+    "side": "Cr",
+    "party": "Local Vendor",
+    "vtype": "Journal",
+    "vch": "J-0066",
+    "debit": 4030,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-01-13",
+    "side": "Cr",
+    "party": "Northwind Packaging",
+    "vtype": "Purchase",
+    "vch": "PK-0010",
+    "debit": 20090,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-01-27",
+    "side": "Cr",
+    "party": "Local Vendor",
+    "vtype": "Journal",
+    "vch": "J-0075",
+    "debit": 1830,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-02-08",
+    "side": "Cr",
+    "party": "Northwind Packaging",
+    "vtype": "Purchase",
+    "vch": "PK-0011",
+    "debit": 20170,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-02-19",
+    "side": "Cr",
+    "party": "Local Vendor",
+    "vtype": "Journal",
+    "vch": "J-0083",
+    "debit": 1530,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-03-11",
+    "side": "Cr",
+    "party": "Northwind Packaging",
+    "vtype": "Purchase",
+    "vch": "PK-0012",
+    "debit": 17970,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-03-16",
+    "side": "Cr",
+    "party": "Local Vendor",
+    "vtype": "Journal",
+    "vch": "J-0091",
+    "debit": 2320,
+    "credit": 0.0
+   }
+  ]
+ },
+ {
+  "name": "Warehouse Rent",
+  "opening": 0.0,
+  "closing": 1020000.0,
+  "closing_side": "Dr",
+  "net": 1020000.0,
+  "entries": [
+   {
+    "date": "2025-04-05",
+    "side": "Cr",
+    "party": "Harbourview Estates",
+    "vtype": "Journal",
+    "vch": "J-0002",
+    "debit": 85000,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-05-05",
+    "side": "Cr",
+    "party": "Harbourview Estates",
+    "vtype": "Journal",
+    "vch": "J-0011",
+    "debit": 85000,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-06-05",
+    "side": "Cr",
+    "party": "Harbourview Estates",
+    "vtype": "Journal",
+    "vch": "J-0018",
+    "debit": 85000,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-07-05",
+    "side": "Cr",
+    "party": "Harbourview Estates",
+    "vtype": "Journal",
+    "vch": "J-0027",
+    "debit": 85000,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-08-05",
+    "side": "Cr",
+    "party": "Harbourview Estates",
+    "vtype": "Journal",
+    "vch": "J-0035",
+    "debit": 85000,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-09-05",
+    "side": "Cr",
+    "party": "Harbourview Estates",
+    "vtype": "Journal",
+    "vch": "J-0043",
+    "debit": 85000,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-10-05",
+    "side": "Cr",
+    "party": "Harbourview Estates",
+    "vtype": "Journal",
+    "vch": "J-0051",
+    "debit": 85000,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-11-05",
+    "side": "Cr",
+    "party": "Harbourview Estates",
+    "vtype": "Journal",
+    "vch": "J-0060",
+    "debit": 85000,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-12-05",
+    "side": "Cr",
+    "party": "Harbourview Estates",
+    "vtype": "Journal",
+    "vch": "J-0067",
+    "debit": 85000,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-01-05",
+    "side": "Cr",
+    "party": "Harbourview Estates",
+    "vtype": "Journal",
+    "vch": "J-0076",
+    "debit": 85000,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-02-05",
+    "side": "Cr",
+    "party": "Harbourview Estates",
+    "vtype": "Journal",
+    "vch": "J-0084",
+    "debit": 85000,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-03-05",
+    "side": "Cr",
+    "party": "Harbourview Estates",
+    "vtype": "Journal",
+    "vch": "J-0092",
+    "debit": 85000,
+    "credit": 0.0
+   }
+  ]
+ },
+ {
+  "name": "Electricity Charges",
+  "opening": 0.0,
+  "closing": 779256.0,
+  "closing_side": "Dr",
+  "net": 779256.0,
+  "entries": [
+   {
+    "date": "2025-04-14",
+    "side": "Cr",
+    "party": "Lumen Power Distribution",
+    "vtype": "Journal",
+    "vch": "J-0003",
+    "debit": 59004,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-05-12",
+    "side": "Cr",
+    "party": "Lumen Power Distribution",
+    "vtype": "Journal",
+    "vch": "J-0012",
+    "debit": 79624,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-06-14",
+    "side": "Cr",
+    "party": "Lumen Power Distribution",
+    "vtype": "Journal",
+    "vch": "J-0019",
+    "debit": 86662,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-07-12",
+    "side": "Cr",
+    "party": "Lumen Power Distribution",
+    "vtype": "Journal",
+    "vch": "J-0028",
+    "debit": 80084,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-08-08",
+    "side": "Cr",
+    "party": "Lumen Power Distribution",
+    "vtype": "Journal",
+    "vch": "J-0036",
+    "debit": 83037,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-09-13",
+    "side": "Cr",
+    "party": "Lumen Power Distribution",
+    "vtype": "Journal",
+    "vch": "J-0044",
+    "debit": 53956,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-10-13",
+    "side": "Cr",
+    "party": "Lumen Power Distribution",
+    "vtype": "Journal",
+    "vch": "J-0052",
+    "debit": 54319,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-11-09",
+    "side": "Cr",
+    "party": "Lumen Power Distribution",
+    "vtype": "Journal",
+    "vch": "J-0061",
+    "debit": 55076,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-12-12",
+    "side": "Cr",
+    "party": "Lumen Power Distribution",
+    "vtype": "Journal",
+    "vch": "J-0068",
+    "debit": 53499,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-01-08",
+    "side": "Cr",
+    "party": "Lumen Power Distribution",
+    "vtype": "Journal",
+    "vch": "J-0077",
+    "debit": 58608,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-02-08",
+    "side": "Cr",
+    "party": "Lumen Power Distribution",
+    "vtype": "Journal",
+    "vch": "J-0085",
+    "debit": 57100,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-03-13",
+    "side": "Cr",
+    "party": "Lumen Power Distribution",
+    "vtype": "Journal",
+    "vch": "J-0093",
+    "debit": 58287,
+    "credit": 0.0
+   }
+  ]
+ },
+ {
+  "name": "Generator Diesel",
+  "opening": 0.0,
+  "closing": 744240.0,
+  "closing_side": "Dr",
+  "net": 744240.0,
+  "entries": [
+   {
+    "date": "2025-04-12",
+    "side": "Cr",
+    "party": "Sunrise Fuel Station",
+    "vtype": "Journal",
+    "vch": "J-0004",
+    "debit": 30000,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-04-24",
+    "side": "Cr",
+    "party": "Sunrise Fuel Station",
+    "vtype": "Journal",
+    "vch": "J-0005",
+    "debit": 30000,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-05-05",
+    "side": "Cr",
+    "party": "Sunrise Fuel Station",
+    "vtype": "Journal",
+    "vch": "J-0013",
+    "debit": 30000,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-05-17",
+    "side": "Cr",
+    "party": "Sunrise Fuel Station",
+    "vtype": "Journal",
+    "vch": "J-0014",
+    "debit": 30000,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-06-05",
+    "side": "Cr",
+    "party": "Sunrise Fuel Station",
+    "vtype": "Journal",
+    "vch": "J-0020",
+    "debit": 25000,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-06-22",
+    "side": "Cr",
+    "party": "Sunrise Fuel Station",
+    "vtype": "Journal",
+    "vch": "J-0021",
+    "debit": 30000,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-06-27",
+    "side": "Cr",
+    "party": "Crossroads Petroleum",
+    "vtype": "Journal",
+    "vch": "J-0022",
+    "debit": 13220,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-07-08",
+    "side": "Cr",
+    "party": "Sunrise Fuel Station",
+    "vtype": "Journal",
+    "vch": "J-0029",
+    "debit": 30000,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-07-15",
+    "side": "Cr",
+    "party": "Sunrise Fuel Station",
+    "vtype": "Journal",
+    "vch": "J-0030",
+    "debit": 30000,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-08-15",
+    "side": "Cr",
+    "party": "Sunrise Fuel Station",
+    "vtype": "Journal",
+    "vch": "J-0037",
+    "debit": 30000,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-08-22",
+    "side": "Cr",
+    "party": "Sunrise Fuel Station",
+    "vtype": "Journal",
+    "vch": "J-0038",
+    "debit": 30000,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-09-02",
+    "side": "Cr",
+    "party": "Sunrise Fuel Station",
+    "vtype": "Journal",
+    "vch": "J-0045",
+    "debit": 30000,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-09-10",
+    "side": "Cr",
+    "party": "Sunrise Fuel Station",
+    "vtype": "Journal",
+    "vch": "J-0046",
+    "debit": 25000,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-09-27",
+    "side": "Cr",
+    "party": "Crossroads Petroleum",
+    "vtype": "Journal",
+    "vch": "J-0047",
+    "debit": 12370,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-10-04",
+    "side": "Cr",
+    "party": "Sunrise Fuel Station",
+    "vtype": "Journal",
+    "vch": "J-0053",
+    "debit": 30000,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-10-13",
+    "side": "Cr",
+    "party": "Sunrise Fuel Station",
+    "vtype": "Journal",
+    "vch": "J-0054",
+    "debit": 30000,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-11-16",
+    "side": "Cr",
+    "party": "Sunrise Fuel Station",
+    "vtype": "Journal",
+    "vch": "J-0062",
+    "debit": 30000,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-11-22",
+    "side": "Cr",
+    "party": "Sunrise Fuel Station",
+    "vtype": "Journal",
+    "vch": "J-0063",
+    "debit": 30000,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-12-09",
+    "side": "Cr",
+    "party": "Sunrise Fuel Station",
+    "vtype": "Journal",
+    "vch": "J-0069",
+    "debit": 30000,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-12-17",
+    "side": "Cr",
+    "party": "Sunrise Fuel Station",
+    "vtype": "Journal",
+    "vch": "J-0070",
+    "debit": 25000,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-12-27",
+    "side": "Cr",
+    "party": "Crossroads Petroleum",
+    "vtype": "Journal",
+    "vch": "J-0071",
+    "debit": 13720,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-01-05",
+    "side": "Cr",
+    "party": "Sunrise Fuel Station",
+    "vtype": "Journal",
+    "vch": "J-0078",
+    "debit": 30000,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-01-17",
+    "side": "Cr",
+    "party": "Sunrise Fuel Station",
+    "vtype": "Journal",
+    "vch": "J-0079",
+    "debit": 30000,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-02-21",
+    "side": "Cr",
+    "party": "Sunrise Fuel Station",
+    "vtype": "Journal",
+    "vch": "J-0086",
+    "debit": 30000,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-02-24",
+    "side": "Cr",
+    "party": "Sunrise Fuel Station",
+    "vtype": "Journal",
+    "vch": "J-0087",
+    "debit": 25000,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-03-09",
+    "side": "Cr",
+    "party": "Sunrise Fuel Station",
+    "vtype": "Journal",
+    "vch": "J-0094",
+    "debit": 30000,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-03-21",
+    "side": "Cr",
+    "party": "Sunrise Fuel Station",
+    "vtype": "Journal",
+    "vch": "J-0095",
+    "debit": 25000,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-03-28",
+    "side": "Cr",
+    "party": "Crossroads Petroleum",
+    "vtype": "Journal",
+    "vch": "J-0096",
+    "debit": 9930,
+    "credit": 0.0
+   }
+  ]
+ },
+ {
+  "name": "AMC - Forklift",
+  "opening": 0.0,
+  "closing": 114000.0,
+  "closing_side": "Dr",
+  "net": 114000.0,
+  "entries": [
+   {
+    "date": "2025-04-10",
+    "side": "Cr",
+    "party": "Orbit Forklift Services",
+    "vtype": "Journal",
+    "vch": "J-0006",
+    "debit": 9500,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-05-10",
+    "side": "Cr",
+    "party": "Orbit Forklift Services",
+    "vtype": "Journal",
+    "vch": "J-0015",
+    "debit": 9500,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-06-10",
+    "side": "Cr",
+    "party": "Orbit Forklift Services",
+    "vtype": "Journal",
+    "vch": "J-0023",
+    "debit": 9500,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-07-10",
+    "side": "Cr",
+    "party": "Orbit Forklift Services",
+    "vtype": "Journal",
+    "vch": "J-0031",
+    "debit": 9500,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-08-10",
+    "side": "Cr",
+    "party": "Orbit Forklift Services",
+    "vtype": "Journal",
+    "vch": "J-0039",
+    "debit": 9500,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-09-10",
+    "side": "Cr",
+    "party": "Orbit Forklift Services",
+    "vtype": "Journal",
+    "vch": "J-0048",
+    "debit": 9500,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-10-10",
+    "side": "Cr",
+    "party": "Orbit Forklift Services",
+    "vtype": "Journal",
+    "vch": "J-0055",
+    "debit": 9500,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-11-10",
+    "side": "Cr",
+    "party": "Orbit Forklift Services",
+    "vtype": "Journal",
+    "vch": "J-0064",
+    "debit": 9500,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-12-10",
+    "side": "Cr",
+    "party": "Orbit Forklift Services",
+    "vtype": "Journal",
+    "vch": "J-0072",
+    "debit": 9500,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-01-10",
+    "side": "Cr",
+    "party": "Orbit Forklift Services",
+    "vtype": "Journal",
+    "vch": "J-0080",
+    "debit": 9500,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-02-10",
+    "side": "Cr",
+    "party": "Orbit Forklift Services",
+    "vtype": "Journal",
+    "vch": "J-0088",
+    "debit": 9500,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-03-10",
+    "side": "Cr",
+    "party": "Orbit Forklift Services",
+    "vtype": "Journal",
+    "vch": "J-0097",
+    "debit": 9500,
+    "credit": 0.0
+   }
+  ]
+ },
+ {
+  "name": "Forklift Repairs",
+  "opening": 0.0,
+  "closing": 168000.0,
+  "closing_side": "Dr",
+  "net": 168000.0,
+  "entries": [
+   {
+    "date": "2025-07-08",
+    "side": "Cr",
+    "party": "Orbit Forklift Services",
+    "vtype": "Journal",
+    "vch": "J-0103",
+    "debit": 42000,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-09-23",
+    "side": "Cr",
+    "party": "Orbit Forklift Services",
+    "vtype": "Journal",
+    "vch": "J-0104",
+    "debit": 42000,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-12-04",
+    "side": "Cr",
+    "party": "Orbit Forklift Services",
+    "vtype": "Journal",
+    "vch": "J-0105",
+    "debit": 42000,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-02-11",
+    "side": "Cr",
+    "party": "Orbit Forklift Services",
+    "vtype": "Journal",
+    "vch": "J-0106",
+    "debit": 42000,
+    "credit": 0.0
+   }
+  ]
+ },
+ {
+  "name": "Vehicle Running & Repairs",
+  "opening": 0.0,
+  "closing": 128700.0,
+  "closing_side": "Dr",
+  "net": 128700.0,
+  "entries": [
+   {
+    "date": "2025-04-19",
+    "side": "Cr",
+    "party": "Riverbend Motors",
+    "vtype": "Purchase",
+    "vch": "V-0001",
+    "debit": 10670,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-05-16",
+    "side": "Cr",
+    "party": "Riverbend Motors",
+    "vtype": "Purchase",
+    "vch": "V-0002",
+    "debit": 9190,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-06-28",
+    "side": "Cr",
+    "party": "Riverbend Motors",
+    "vtype": "Purchase",
+    "vch": "V-0003",
+    "debit": 8160,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-07-03",
+    "side": "Cr",
+    "party": "Riverbend Motors",
+    "vtype": "Purchase",
+    "vch": "V-0004",
+    "debit": 13390,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-08-17",
+    "side": "Cr",
+    "party": "Riverbend Motors",
+    "vtype": "Purchase",
+    "vch": "V-0005",
+    "debit": 9150,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-09-17",
+    "side": "Cr",
+    "party": "Riverbend Motors",
+    "vtype": "Purchase",
+    "vch": "V-0006",
+    "debit": 6670,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-10-28",
+    "side": "Cr",
+    "party": "Riverbend Motors",
+    "vtype": "Purchase",
+    "vch": "V-0007",
+    "debit": 12030,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-10-30",
+    "side": "Cr",
+    "party": "(no name)",
+    "vtype": "Journal",
+    "vch": "J-0109",
+    "debit": 7800,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-11-28",
+    "side": "Cr",
+    "party": "Riverbend Motors",
+    "vtype": "Purchase",
+    "vch": "V-0008",
+    "debit": 6220,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-12-13",
+    "side": "Cr",
+    "party": "Riverbend Motors",
+    "vtype": "Purchase",
+    "vch": "V-0009",
+    "debit": 6550,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-01-09",
+    "side": "Cr",
+    "party": "(no name)",
+    "vtype": "Journal",
+    "vch": "J-0110",
+    "debit": 12300,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-01-26",
+    "side": "Cr",
+    "party": "Riverbend Motors",
+    "vtype": "Purchase",
+    "vch": "V-0010",
+    "debit": 8570,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-02-02",
+    "side": "Cr",
+    "party": "Riverbend Motors",
+    "vtype": "Purchase",
+    "vch": "V-0011",
+    "debit": 9770,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-03-19",
+    "side": "Cr",
+    "party": "Riverbend Motors",
+    "vtype": "Purchase",
+    "vch": "V-0012",
+    "debit": 8230,
+    "credit": 0.0
+   }
+  ]
+ },
+ {
+  "name": "Printing & Stationery",
+  "opening": 0.0,
+  "closing": 307470.0,
+  "closing_side": "Dr",
+  "net": 307470.0,
+  "entries": [
+   {
+    "date": "2025-04-03",
+    "side": "Cr",
+    "party": "Maple Print House",
+    "vtype": "Purchase",
+    "vch": "PS-0001",
+    "debit": 7950,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-05-03",
+    "side": "Cr",
+    "party": "Maple Print House",
+    "vtype": "Purchase",
+    "vch": "PS-0002",
+    "debit": 8470,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-06-01",
+    "side": "Cr",
+    "party": "Maple Print House",
+    "vtype": "Purchase",
+    "vch": "PS-0003",
+    "debit": 9570,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-07-12",
+    "side": "Cr",
+    "party": "Maple Print House",
+    "vtype": "Purchase",
+    "vch": "PS-0004",
+    "debit": 7190,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-08-21",
+    "side": "Cr",
+    "party": "Maple Print House",
+    "vtype": "Purchase",
+    "vch": "PS-0013",
+    "debit": 196400,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-08-23",
+    "side": "Cr",
+    "party": "Maple Print House",
+    "vtype": "Purchase",
+    "vch": "PS-0005",
+    "debit": 9200,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-09-24",
+    "side": "Cr",
+    "party": "Maple Print House",
+    "vtype": "Purchase",
+    "vch": "PS-0006",
+    "debit": 11850,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-10-03",
+    "side": "Cr",
+    "party": "Maple Print House",
+    "vtype": "Purchase",
+    "vch": "PS-0007",
+    "debit": 10690,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-11-05",
+    "side": "Cr",
+    "party": "Maple Print House",
+    "vtype": "Purchase",
+    "vch": "PS-0008",
+    "debit": 7330,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-12-07",
+    "side": "Cr",
+    "party": "Maple Print House",
+    "vtype": "Purchase",
+    "vch": "PS-0009",
+    "debit": 7240,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-01-14",
+    "side": "Cr",
+    "party": "Maple Print House",
+    "vtype": "Purchase",
+    "vch": "PS-0010",
+    "debit": 12050,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-02-11",
+    "side": "Cr",
+    "party": "Maple Print House",
+    "vtype": "Purchase",
+    "vch": "PS-0011",
+    "debit": 8440,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-03-02",
+    "side": "Cr",
+    "party": "Maple Print House",
+    "vtype": "Purchase",
+    "vch": "PS-0012",
+    "debit": 11090,
+    "credit": 0.0
+   }
+  ]
+ },
+ {
+  "name": "Professional Fees - Audit",
+  "opening": 0.0,
+  "closing": 471500.0,
+  "closing_side": "Dr",
+  "net": 471500.0,
+  "entries": [
+   {
+    "date": "2025-04-16",
+    "side": "Cr",
+    "party": "Kestrel & Co Chartered Accountants",
+    "vtype": "Journal",
+    "vch": "J-0009",
+    "debit": 59000,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-07-21",
+    "side": "Cr",
+    "party": "Kestrel & Co Chartered Accountants",
+    "vtype": "Journal",
+    "vch": "J-0033",
+    "debit": 59000,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-10-13",
+    "side": "Cr",
+    "party": "Kestrel & Co Chartered Accountants",
+    "vtype": "Journal",
+    "vch": "J-0058",
+    "debit": 59000,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-01-15",
+    "side": "Cr",
+    "party": "Kestrel & Co Chartered Accountants",
+    "vtype": "Journal",
+    "vch": "J-0082",
+    "debit": 59000,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-02-10",
+    "side": "Cr",
+    "party": "Kestrel & Co Chartered Accountants",
+    "vtype": "Journal",
+    "vch": "J-0107",
+    "debit": 118000,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-02-14",
+    "side": "Cr",
+    "party": "Kestrel & Co Chartered Accountants",
+    "vtype": "Journal",
+    "vch": "J-0108",
+    "debit": 117500,
+    "credit": 0.0
+   }
+  ]
+ },
+ {
+  "name": "Office Expenses",
+  "opening": 0.0,
+  "closing": 121650.0,
+  "closing_side": "Dr",
+  "net": 121650.0,
+  "entries": [
+   {
+    "date": "2025-04-03",
+    "side": "Cr",
+    "party": "Cash",
+    "vtype": "Payment",
+    "vch": "PY-0001",
+    "debit": 1110,
+    "credit": 0.0,
+    "narration": "Being petty cash spent on office upkeep, voucher book 99"
+   },
+   {
+    "date": "2025-04-10",
+    "side": "Cr",
+    "party": "Cash",
+    "vtype": "Payment",
+    "vch": "PY-0002",
+    "debit": 3080,
+    "credit": 0.0,
+    "narration": "Being petty cash spent on office upkeep, voucher book 46"
+   },
+   {
+    "date": "2025-04-23",
+    "side": "Cr",
+    "party": "Harbor Office Supplies",
+    "vtype": "Purchase",
+    "vch": "P-0023",
+    "debit": 4970,
+    "credit": 0.0,
+    "narration": "Office consumables for the month of April 2025"
+   },
+   {
+    "date": "2025-05-01",
+    "side": "Cr",
+    "party": "Harbor Office Supplies",
+    "vtype": "Purchase",
+    "vch": "P-0044",
+    "debit": 4050,
+    "credit": 0.0,
+    "narration": "Office consumables for the month of May 2025"
+   },
+   {
+    "date": "2025-05-24",
+    "side": "Cr",
+    "party": "Cash",
+    "vtype": "Payment",
+    "vch": "PY-0003",
+    "debit": 2150,
+    "credit": 0.0,
+    "narration": "Being petty cash spent on office upkeep, voucher book 71"
+   },
+   {
+    "date": "2025-05-27",
+    "side": "Cr",
+    "party": "Cash",
+    "vtype": "Payment",
+    "vch": "PY-0004",
+    "debit": 1620,
+    "credit": 0.0,
+    "narration": "Being petty cash spent on office upkeep, voucher book 76"
+   },
+   {
+    "date": "2025-06-02",
+    "side": "Cr",
+    "party": "Harbor Office Supplies",
+    "vtype": "Purchase",
+    "vch": "P-0069",
+    "debit": 6780,
+    "credit": 0.0,
+    "narration": "Office consumables for the month of June 2025"
+   },
+   {
+    "date": "2025-06-18",
+    "side": "Cr",
+    "party": "Cash",
+    "vtype": "Payment",
+    "vch": "PY-0006",
+    "debit": 2940,
+    "credit": 0.0,
+    "narration": "Being petty cash spent on office upkeep, voucher book 26"
+   },
+   {
+    "date": "2025-06-25",
+    "side": "Cr",
+    "party": "Cash",
+    "vtype": "Payment",
+    "vch": "PY-0005",
+    "debit": 2460,
+    "credit": 0.0,
+    "narration": "Being petty cash spent on office upkeep, voucher book 43"
+   },
+   {
+    "date": "2025-07-13",
+    "side": "Cr",
+    "party": "Cash",
+    "vtype": "Payment",
+    "vch": "PY-0008",
+    "debit": 2490,
+    "credit": 0.0,
+    "narration": "Being petty cash spent on office upkeep, voucher book 76"
+   },
+   {
+    "date": "2025-07-15",
+    "side": "Cr",
+    "party": "Cash",
+    "vtype": "Payment",
+    "vch": "PY-0007",
+    "debit": 3050,
+    "credit": 0.0,
+    "narration": "Being petty cash spent on office upkeep, voucher book 12"
+   },
+   {
+    "date": "2025-07-20",
+    "side": "Cr",
+    "party": "Harbor Office Supplies",
+    "vtype": "Purchase",
+    "vch": "P-0092",
+    "debit": 4510,
+    "credit": 0.0,
+    "narration": "Office consumables for the month of July 2025"
+   },
+   {
+    "date": "2025-08-01",
+    "side": "Cr",
+    "party": "Harbor Office Supplies",
+    "vtype": "Purchase",
+    "vch": "P-0113",
+    "debit": 3360,
+    "credit": 0.0,
+    "narration": "Office consumables for the month of August 2025"
+   },
+   {
+    "date": "2025-08-12",
+    "side": "Cr",
+    "party": "Cash",
+    "vtype": "Payment",
+    "vch": "PY-0010",
+    "debit": 1070,
+    "credit": 0.0,
+    "narration": "Being petty cash spent on office upkeep, voucher book 26"
+   },
+   {
+    "date": "2025-08-24",
+    "side": "Cr",
+    "party": "Cash",
+    "vtype": "Payment",
+    "vch": "PY-0009",
+    "debit": 1510,
+    "credit": 0.0,
+    "narration": "Being petty cash spent on office upkeep, voucher book 61"
+   },
+   {
+    "date": "2025-09-24",
+    "side": "Cr",
+    "party": "Cash",
+    "vtype": "Payment",
+    "vch": "PY-0012",
+    "debit": 1850,
+    "credit": 0.0,
+    "narration": "Being petty cash spent on office upkeep, voucher book 39"
+   },
+   {
+    "date": "2025-09-24",
+    "side": "Cr",
+    "party": "Harbor Office Supplies",
+    "vtype": "Purchase",
+    "vch": "P-0139",
+    "debit": 6320,
+    "credit": 0.0,
+    "narration": "Office consumables for the month of September 2025"
+   },
+   {
+    "date": "2025-09-28",
+    "side": "Cr",
+    "party": "Cash",
+    "vtype": "Payment",
+    "vch": "PY-0011",
+    "debit": 2150,
+    "credit": 0.0,
+    "narration": "Being petty cash spent on office upkeep, voucher book 40"
+   },
+   {
+    "date": "2025-10-05",
+    "side": "Cr",
+    "party": "Harbor Office Supplies",
+    "vtype": "Purchase",
+    "vch": "P-0163",
+    "debit": 4270,
+    "credit": 0.0,
+    "narration": "Office consumables for the month of October 2025"
+   },
+   {
+    "date": "2025-10-09",
+    "side": "Cr",
+    "party": "Cash",
+    "vtype": "Payment",
+    "vch": "PY-0013",
+    "debit": 1320,
+    "credit": 0.0,
+    "narration": "Being petty cash spent on office upkeep, voucher book 16"
+   },
+   {
+    "date": "2025-10-27",
+    "side": "Cr",
+    "party": "Cash",
+    "vtype": "Payment",
+    "vch": "PY-0014",
+    "debit": 2260,
+    "credit": 0.0,
+    "narration": "Being petty cash spent on office upkeep, voucher book 91"
+   },
+   {
+    "date": "2025-11-03",
+    "side": "Cr",
+    "party": "Cash",
+    "vtype": "Payment",
+    "vch": "PY-0016",
+    "debit": 2800,
+    "credit": 0.0,
+    "narration": "Being petty cash spent on office upkeep, voucher book 77"
+   },
+   {
+    "date": "2025-11-18",
+    "side": "Cr",
+    "party": "Harbor Office Supplies",
+    "vtype": "Purchase",
+    "vch": "P-0279",
+    "debit": 6240,
+    "credit": 0.0,
+    "narration": "Being stationery and pantry items bought for the front office"
+   },
+   {
+    "date": "2025-11-19",
+    "side": "Cr",
+    "party": "Cash",
+    "vtype": "Payment",
+    "vch": "PY-0015",
+    "debit": 3300,
+    "credit": 0.0,
+    "narration": "Being petty cash spent on office upkeep, voucher book 10"
+   },
+   {
+    "date": "2025-11-26",
+    "side": "Cr",
+    "party": "Pinewood Traders",
+    "vtype": "Purchase",
+    "vch": "P-0280",
+    "debit": 5980,
+    "credit": 0.0,
+    "narration": "Being stationery and pantry items bought for the front office"
+   },
+   {
+    "date": "2025-11-28",
+    "side": "Cr",
+    "party": "Harbor Office Supplies",
+    "vtype": "Purchase",
+    "vch": "P-0187",
+    "debit": 5390,
+    "credit": 0.0,
+    "narration": "Office consumables for the month of November 2025"
+   },
+   {
+    "date": "2025-12-13",
+    "side": "Cr",
+    "party": "Cash",
+    "vtype": "Payment",
+    "vch": "PY-0018",
+    "debit": 3100,
+    "credit": 0.0,
+    "narration": "Being petty cash spent on office upkeep, voucher book 50"
+   },
+   {
+    "date": "2025-12-23",
+    "side": "Cr",
+    "party": "Cash",
+    "vtype": "Payment",
+    "vch": "PY-0017",
+    "debit": 1100,
+    "credit": 0.0,
+    "narration": "Being petty cash spent on office upkeep, voucher book 33"
+   },
+   {
+    "date": "2025-12-24",
+    "side": "Cr",
+    "party": "Harbor Office Supplies",
+    "vtype": "Purchase",
+    "vch": "P-0211",
+    "debit": 3570,
+    "credit": 0.0,
+    "narration": "Office consumables for the month of December 2025"
+   },
+   {
+    "date": "2026-01-06",
+    "side": "Cr",
+    "party": "Cash",
+    "vtype": "Payment",
+    "vch": "PY-0019",
+    "debit": 840,
+    "credit": 0.0,
+    "narration": "Being petty cash spent on office upkeep, voucher book 48"
+   },
+   {
+    "date": "2026-01-08",
+    "side": "Cr",
+    "party": "Harbor Office Supplies",
+    "vtype": "Purchase",
+    "vch": "P-0232",
+    "debit": 4670,
+    "credit": 0.0,
+    "narration": "Office consumables for the month of January 2026"
+   },
+   {
+    "date": "2026-01-27",
+    "side": "Cr",
+    "party": "Cash",
+    "vtype": "Payment",
+    "vch": "PY-0020",
+    "debit": 1570,
+    "credit": 0.0,
+    "narration": "Being petty cash spent on office upkeep, voucher book 87"
+   },
+   {
+    "date": "2026-02-20",
+    "side": "Cr",
+    "party": "Cash",
+    "vtype": "Payment",
+    "vch": "PY-0021",
+    "debit": 1840,
+    "credit": 0.0,
+    "narration": "Being petty cash spent on office upkeep, voucher book 11"
+   },
+   {
+    "date": "2026-02-22",
+    "side": "Cr",
+    "party": "Harbor Office Supplies",
+    "vtype": "Purchase",
+    "vch": "P-0256",
+    "debit": 4900,
+    "credit": 0.0,
+    "narration": "Office consumables for the month of February 2026"
+   },
+   {
+    "date": "2026-02-27",
+    "side": "Cr",
+    "party": "Cash",
+    "vtype": "Payment",
+    "vch": "PY-0022",
+    "debit": 2470,
+    "credit": 0.0,
+    "narration": "Being petty cash spent on office upkeep, voucher book 62"
+   },
+   {
+    "date": "2026-03-02",
+    "side": "Cr",
+    "party": "Harbor Office Supplies",
+    "vtype": "Purchase",
+    "vch": "P-0278",
+    "debit": 5870,
+    "credit": 0.0,
+    "narration": "Office consumables for the month of March 2026"
+   },
+   {
+    "date": "2026-03-05",
+    "side": "Cr",
+    "party": "Cash",
+    "vtype": "Payment",
+    "vch": "PY-0024",
+    "debit": 2060,
+    "credit": 0.0,
+    "narration": "Being petty cash spent on office upkeep, voucher book 34"
+   },
+   {
+    "date": "2026-03-13",
+    "side": "Cr",
+    "party": "Cash",
+    "vtype": "Payment",
+    "vch": "PY-0023",
+    "debit": 2630,
+    "credit": 0.0,
+    "narration": "Being petty cash spent on office upkeep, voucher book 25"
+   }
+  ]
+ },
+ {
+  "name": "Travelling Expenses",
+  "opening": 0.0,
+  "closing": 147130.0,
+  "closing_side": "Dr",
+  "net": 147130.0,
+  "entries": [
+   {
+    "date": "2025-04-09",
+    "side": "Cr",
+    "party": "Atlas Travel Desk",
+    "vtype": "Journal",
+    "vch": "J-0007",
+    "debit": 13850,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-05-04",
+    "side": "Cr",
+    "party": "Atlas Travel Desk",
+    "vtype": "Journal",
+    "vch": "J-0016",
+    "debit": 12500,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-06-07",
+    "side": "Cr",
+    "party": "Atlas Travel Desk",
+    "vtype": "Journal",
+    "vch": "J-0024",
+    "debit": 11990,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-07-11",
+    "side": "Cr",
+    "party": "Atlas Travel Desk",
+    "vtype": "Journal",
+    "vch": "J-0032",
+    "debit": 14670,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-08-08",
+    "side": "Cr",
+    "party": "Atlas Travel Desk",
+    "vtype": "Journal",
+    "vch": "J-0040",
+    "debit": 12500,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-09-09",
+    "side": "Cr",
+    "party": "Atlas Travel Desk",
+    "vtype": "Journal",
+    "vch": "J-0049",
+    "debit": 9760,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-10-14",
+    "side": "Cr",
+    "party": "Atlas Travel Desk",
+    "vtype": "Journal",
+    "vch": "J-0056",
+    "debit": 11810,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-11-14",
+    "side": "Cr",
+    "party": "Atlas Travel Desk",
+    "vtype": "Journal",
+    "vch": "J-0065",
+    "debit": 13840,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-12-20",
+    "side": "Cr",
+    "party": "Atlas Travel Desk",
+    "vtype": "Journal",
+    "vch": "J-0073",
+    "debit": 10450,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-01-05",
+    "side": "Cr",
+    "party": "Atlas Travel Desk",
+    "vtype": "Journal",
+    "vch": "J-0081",
+    "debit": 14080,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-02-02",
+    "side": "Cr",
+    "party": "Atlas Travel Desk",
+    "vtype": "Journal",
+    "vch": "J-0089",
+    "debit": 11080,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-03-17",
+    "side": "Cr",
+    "party": "Atlas Travel Desk",
+    "vtype": "Journal",
+    "vch": "J-0098",
+    "debit": 10600,
+    "credit": 0.0
+   }
+  ]
+ },
+ {
+  "name": "Advertisement & Publicity",
+  "opening": 0.0,
+  "closing": 142100.0,
+  "closing_side": "Dr",
+  "net": 142100.0,
+  "entries": [
+   {
+    "date": "2025-04-23",
+    "side": "Cr",
+    "party": "Brightsign Media",
+    "vtype": "Journal",
+    "vch": "J-0008",
+    "debit": 28500,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-06-17",
+    "side": "Cr",
+    "party": "Brightsign Media",
+    "vtype": "Journal",
+    "vch": "J-0025",
+    "debit": 23000,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-08-07",
+    "side": "Cr",
+    "party": "Brightsign Media",
+    "vtype": "Journal",
+    "vch": "J-0041",
+    "debit": 29000,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-10-28",
+    "side": "Cr",
+    "party": "Brightsign Media",
+    "vtype": "Journal",
+    "vch": "J-0057",
+    "debit": 20600,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-12-14",
+    "side": "Cr",
+    "party": "Brightsign Media",
+    "vtype": "Journal",
+    "vch": "J-0074",
+    "debit": 20600,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-02-09",
+    "side": "Cr",
+    "party": "Brightsign Media",
+    "vtype": "Journal",
+    "vch": "J-0090",
+    "debit": 20400,
+    "credit": 0.0
+   }
+  ]
+ },
+ {
+  "name": "Repairs to Building",
+  "opening": 0.0,
+  "closing": 396100.0,
+  "closing_side": "Dr",
+  "net": 396100.0,
+  "entries": [
+   {
+    "date": "2025-06-12",
+    "side": "Cr",
+    "party": "Local Vendor",
+    "vtype": "Journal",
+    "vch": "J-0099",
+    "debit": 18400,
+    "credit": 0.0
+   },
+   {
+    "date": "2025-11-03",
+    "side": "Cr",
+    "party": "Fernhill Builders",
+    "vtype": "Journal",
+    "vch": "J-0100",
+    "debit": 15200,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-03-27",
+    "side": "Cr",
+    "party": "Fernhill Builders",
+    "vtype": "Journal",
+    "vch": "J-0101",
+    "debit": 338000,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-03-30",
+    "side": "Cr",
+    "party": "Local Vendor",
+    "vtype": "Journal",
+    "vch": "J-0102",
+    "debit": 24500,
+    "credit": 0.0
+   }
+  ]
+ },
+ {
+  "name": "Computer & Office Equipment",
+  "opening": 0.0,
+  "closing": 380500.0,
+  "closing_side": "Dr",
+  "net": 380500.0,
+  "entries": [
+   {
+    "date": "2025-07-15",
+    "side": "Cr",
+    "party": "Crestline IT Services",
+    "vtype": "Purchase",
+    "vch": "P-0281",
+    "debit": 284000,
+    "credit": 0.0
+   },
+   {
+    "date": "2026-01-28",
+    "side": "Cr",
+    "party": "Crestline IT Services",
+    "vtype": "Purchase",
+    "vch": "P-0282",
+    "debit": 96500,
+    "credit": 0.0
+   }
+  ]
+ }
+]

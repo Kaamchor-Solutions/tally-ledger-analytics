@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+dist/
+build/
+site/
+# outputs of `tla run` next to an input (examples/dashboard.html is committed on purpose)
+*.dashboard.html
+*.entries.json
+!examples/sample.entries.json
+*.data.json

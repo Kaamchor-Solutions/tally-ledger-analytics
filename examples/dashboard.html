@@ -1,0 +1,388 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Example Traders Pvt Ltd - Expense check 2025-26</title>
+<style>
+:root{
+  color-scheme:light;
+  --bg:#f4f4f1;--surface:#fcfcfb;--surface2:#f0efec;--line:#dddcd6;
+  --text:#0b0b0b;--text2:#52514e;--muted:#7a7972;
+  --s1:#2a78d6;--s2:#eb6834;--seq0:#e6f0fc;
+  --crit:#d03b3b;--warn:#fab219;--ser:#ec835a;--good:#0ca30c;
+  --critbg:#fbeaea;--warnbg:#fdf3d9;--notebg:#eceff3;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  color-scheme:dark;
+  --bg:#111110;--surface:#1a1a19;--surface2:#242422;--line:#383835;
+  --text:#f0efec;--text2:#c3c2b7;--muted:#96958c;
+  --s1:#3987e5;--s2:#d95926;--seq0:#1b2a3d;
+  --critbg:#3a1c1c;--warnbg:#3a3014;--notebg:#25282c;
+}}
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --bg:#111110;--surface:#1a1a19;--surface2:#242422;--line:#383835;
+  --text:#f0efec;--text2:#c3c2b7;--muted:#96958c;
+  --s1:#3987e5;--s2:#d95926;--seq0:#1b2a3d;
+  --critbg:#3a1c1c;--warnbg:#3a3014;--notebg:#25282c;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header{background:var(--surface);border-bottom:1px solid var(--line);padding:16px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 16px}
+h1{font-size:21px;margin:0 0 2px}
+h2{font-size:18px;margin:26px 0 4px}
+h3{font-size:15px;margin:0 0 4px}
+.sub{color:var(--text2);font-size:13px}
+nav{position:sticky;top:0;z-index:5;background:var(--surface);border-bottom:1px solid var(--line);overflow-x:auto;white-space:nowrap}
+nav .wrap{display:flex;gap:2px}
+nav button{border:0;background:none;color:var(--text2);font:inherit;padding:11px 12px;cursor:pointer;border-bottom:3px solid transparent}
+nav button[aria-selected="true"]{color:var(--text);font-weight:600;border-bottom-color:var(--s1)}
+main{padding:8px 0 60px}
+section{display:none}section.on{display:block}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:14px;margin:10px 0}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(165px,1fr));gap:10px;margin:12px 0}
+.tile{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:12px}
+.tile b{display:block;font-size:22px;font-weight:650}
+.tile span{color:var(--text2);font-size:13px}
+.tile small{display:block;color:var(--muted);font-size:12px;margin-top:2px}
+.note{background:var(--notebg);border-radius:8px;padding:10px 12px;font-size:13.5px;color:var(--text2);margin:10px 0}
+.flag{border-left:5px solid var(--line)}
+.flag.high{border-left-color:var(--crit)}.flag.medium{border-left-color:var(--warn)}
+.flag h3{font-size:15.5px}
+.flag dl{margin:8px 0 0;display:grid;grid-template-columns:minmax(92px,auto) 1fr;gap:4px 10px;font-size:14px}
+.flag dt{color:var(--muted)}.flag dd{margin:0}
+.badge{display:inline-block;font-size:12px;font-weight:600;border-radius:10px;padding:1px 8px;margin-right:6px;vertical-align:1px}
+.badge.high{background:var(--critbg);color:var(--text)}.badge.high::before{content:"\25B2  "}
+.badge.medium{background:var(--warnbg);color:var(--text)}.badge.medium::before{content:"\25CF  "}
+.badge.low{background:var(--notebg);color:var(--text2)}
+.cat{color:var(--muted);font-size:12.5px}
+.amt{float:right;font-weight:650;margin-left:10px;white-space:nowrap}
+button.link,.chip{font:inherit;font-size:13px;border:1px solid var(--line);background:var(--surface);color:var(--text);border-radius:14px;padding:3px 11px;cursor:pointer;margin:6px 6px 0 0}
+.chip[aria-pressed="true"]{background:var(--text);color:var(--surface);border-color:var(--text)}
+.bars{display:grid;gap:7px;margin-top:8px}
+.bar{display:grid;grid-template-columns:minmax(120px,240px) 1fr 86px;gap:8px;align-items:center;font-size:13.5px;cursor:pointer;border-radius:4px;padding:1px 2px}
+.bar:hover,.bar.sel{background:var(--surface2)}
+.bar .t{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.bar .b{height:14px;background:var(--s1);border-radius:0 4px 4px 0;min-width:2px}
+.bar .v{text-align:right;font-variant-numeric:tabular-nums}
+svg{display:block;width:100%;height:auto;overflow:visible}
+svg text{fill:var(--text2);font-size:11px}
+.legend{font-size:13px;color:var(--text2);margin-top:6px}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin:0 5px 0 12px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th,td{padding:6px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{color:var(--text2);font-weight:600;white-space:nowrap;cursor:pointer;position:sticky;top:0;background:var(--surface)}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.heat td{padding:0;border:2px solid var(--surface);height:26px;min-width:38px;text-align:center;font-size:11px;position:relative}
+.heat td.l{padding:2px 8px 2px 0;text-align:left;font-size:13px;white-space:nowrap;max-width:230px;overflow:hidden;text-overflow:ellipsis;cursor:pointer}
+.heat th{font-size:11.5px;text-align:center;padding:4px 2px;cursor:default}
+.heat td.sp::after{content:"";position:absolute;right:3px;top:3px;width:7px;height:7px;border-radius:50%;background:var(--crit);border:1.5px solid var(--surface)}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+select,input{font:inherit;font-size:14px;padding:6px 8px;border:1px solid var(--line);border-radius:6px;background:var(--surface);color:var(--text);max-width:100%}
+input.num{width:100%;min-width:74px;text-align:right;padding:4px 6px}
+#tip{position:fixed;pointer-events:none;background:var(--text);color:var(--surface);font-size:12.5px;padding:6px 9px;border-radius:6px;display:none;z-index:9;max-width:260px}
+details summary{cursor:pointer;color:var(--s1);font-size:13.5px;margin-top:8px}
+ul.plain{margin:6px 0;padding-left:20px}ul.plain li{margin:4px 0}
+@media (max-width:640px){.bar{grid-template-columns:110px 1fr 70px}.amt{float:none;display:block;margin:2px 0 0}.flag dl{grid-template-columns:1fr}.flag dt{margin-top:6px}}
+@media print{nav{display:none}section{display:block!important;break-before:page}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <h1 id="h-title"></h1>
+  <div class="sub" id="h-sub"></div>
+</div></header>
+<nav><div class="wrap" role="tablist" id="tabs"></div></nav>
+<main class="wrap">
+
+<section id="summary">
+  <div class="tiles" id="tiles"></div>
+  <div class="note" id="scope"></div>
+  <h2>Check these first</h2>
+  <div class="sub">Each item is a question, not a conclusion. The books show a pattern; the bills and registers show the reason.</div>
+  <div id="top-flags"></div>
+  <button class="link" data-go="flags">See all flags</button>
+  <h2>What the year shows</h2>
+  <div class="card"><ul class="plain" id="story"></ul></div>
+</section>
+
+<section id="money">
+  <h2>Where the money goes</h2>
+  <div class="sub">Select a group to see its ledgers. Select a ledger to see its entries.</div>
+  <div class="card"><div class="bars" id="group-bars"></div></div>
+  <div class="card"><h3 id="led-title"></h3><div class="bars" id="led-bars"></div></div>
+</section>
+
+<section id="months">
+  <h2>Month by month</h2>
+  <div class="card">
+    <h3>Running expenses for each month</h3>
+    <div class="sub" id="month-sub"></div>
+    <div id="month-chart"></div>
+    <div class="legend"><i style="background:var(--s1);margin-left:0"></i><span id="lg-1"></span><i style="background:var(--s2)"></i>All other running expenses</div>
+  </div>
+  <div class="card">
+    <h3>Each ledger compared with its own months</h3>
+    <div class="sub" id="heat-sub"></div>
+    <div class="scroll"><table class="heat" id="heat"></table></div>
+  </div>
+</section>
+
+<section id="vendors">
+  <h2>Parties</h2>
+  <div class="sub">Who receives the money. Select a party to see its entries.</div>
+  <div class="filters"><input id="v-search" placeholder="Find a party" aria-label="Find a party">
+    <label class="sub"><input type="checkbox" id="v-nohl"> <span id="v-nohl-label"></span></label></div>
+  <div class="card scroll"><table id="v-table"></table></div>
+</section>
+
+<section id="flags">
+  <h2>All flags</h2>
+  <div class="sub">"Amount" is the value to examine, not a proven loss.</div>
+  <div id="flag-chips"></div>
+  <div id="flag-list"></div>
+</section>
+
+<section id="entries">
+  <h2>Entries</h2>
+  <div class="filters">
+    <select id="e-led" aria-label="Ledger"></select>
+    <select id="e-month" aria-label="Month"></select>
+    <input id="e-search" placeholder="Party or voucher" aria-label="Party or voucher">
+    <input id="e-min" type="number" placeholder="Minimum amount" aria-label="Minimum amount" style="width:150px">
+    <button class="link" id="e-clear" style="margin:0">Clear filters</button>
+  </div>
+  <div class="sub" id="e-count"></div>
+  <div class="card scroll"><table id="e-table"></table></div>
+</section>
+
+<section id="volume">
+  <h2>Add activity data</h2>
+  <div class="note">The ledger export has no revenue or volume data. Type the monthly numbers here to see cost against activity. The numbers stay in this browser only.</div>
+  <div class="card scroll"><table id="vol-table"></table></div>
+  <div class="card"><h3>What to look for</h3><ul class="plain">
+    <li>A cost line that grows faster than revenue or volume in the same months needs a reason.</li>
+    <li>The cost for each unit of activity should be stable from month to month. A month where it jumps is a month to examine.</li></ul></div>
+</section>
+
+<section id="method">
+  <h2>Method and limits</h2>
+  <div class="card"><ul class="plain" id="method-list"></ul></div>
+</section>
+</main>
+<div id="tip"></div>
+
+<script>
+const D = {"meta":{"organisation":"Example Traders Pvt Ltd","books":"Example Traders Pvt Ltd","period":"1 April 2025 to 31 March 2026","fy":"2025-26","source":"Tally ledger export (PDF), 16 ledgers","ledgers_read":16,"balance_ok":16,"balance_bad":[],"entries":484,"grand":20133051,"running":19752551,"capital":380500,"currency":"Rs","number_format":"en-IN","scope_note":"salaries, rent paid in cash, loan interest, sales and stock. The sample export holds purchase and operating expense ledgers only, so this report cannot show profit.","storage_key":"tla-volume-example-traders-pvt-ltd-2025-26","has_pages":true},"months":["2025-04","2025-05","2025-06","2025-07","2025-08","2025-09","2025-10","2025-11","2025-12","2026-01","2026-02","2026-03"],"groups":["Goods for resale","Freight & packing","Premises","Power & fuel","Equipment service & repair","Vehicles & travel","Administration","Capital purchase"],"capital_groups":["Capital purchase"],"highlight_group":"Goods for resale","placeholders":["(no name)","Cash","Local Vendor"],"thresholds":{"same_day_min_amount":5000,"spike_ratio":2.0,"spike_min_excess":50000,"spike_high_excess":500000,"spike_min_active_months":6,"year_end_ratio":4.0,"year_end_min_amount":50000,"placeholder_high_amount":500000,"max_flag_entries":200},"activity":[{"key":"revenue","label":"Revenue","kind":"money"},{"key":"orders","label":"Orders dispatched","kind":"count"}],"ledgers":[{"name":"Purchases - Trading Goods","group":"Goods for resale","total":14678045,"monthly":[1156318,1094514,1397336,1238470,1081438,1488391,1175290,1283546,1229630,1167721,1221760,1143630],"n":271},{"name":"Warehouse Rent","group":"Premises","total":1020000,"monthly":[85000,85000,85000,85000,85000,85000,85000,85000,85000,85000,85000,85000],"n":12},{"name":"Electricity Charges","group":"Power & fuel","total":779256,"monthly":[59004,79624,86662,80084,83037,53956,54319,55076,53499,58608,57100,58287],"n":12},{"name":"Generator Diesel","group":"Power & fuel","total":744240,"monthly":[60000,60000,68220,60000,60000,67370,60000,60000,68720,60000,55000,64930],"n":28},{"name":"Professional Fees - Audit","group":"Administration","total":471500,"monthly":[59000,0,0,59000,0,0,59000,0,0,59000,235500,0],"n":6},{"name":"Repairs to Building","group":"Premises","total":396100,"monthly":[0,0,18400,0,0,0,0,15200,0,0,0,362500],"n":4},{"name":"Computer & Office Equipment","group":"Capital purchase","total":380500,"monthly":[0,0,0,284000,0,0,0,0,0,96500,0,0],"n":2},{"name":"Printing & Stationery","group":"Administration","total":307470,"monthly":[7950,8470,9570,7190,205600,11850,10690,7330,7240,12050,8440,11090],"n":13},{"name":"Packing Material","group":"Freight & packing","total":284660,"monthly":[26250,23760,16910,19990,22640,55410,17560,19090,19140,21920,21700,20290],"n":26},{"name":"Freight Inward","group":"Freight & packing","total":249700,"monthly":[22600,18050,20950,23450,20650,19050,19800,23400,20650,21400,18850,20850],"n":24},{"name":"Forklift Repairs","group":"Equipment service & repair","total":168000,"monthly":[0,0,0,42000,0,42000,0,0,42000,0,42000,0],"n":4},{"name":"Travelling Expenses","group":"Vehicles & travel","total":147130,"monthly":[13850,12500,11990,14670,12500,9760,11810,13840,10450,14080,11080,10600],"n":12},{"name":"Advertisement & Publicity","group":"Administration","total":142100,"monthly":[28500,0,23000,0,29000,0,20600,0,20600,0,20400,0],"n":6},{"name":"Vehicle Running & Repairs","group":"Vehicles & travel","total":128700,"monthly":[10670,9190,8160,13390,9150,6670,19830,6220,6550,20870,9770,8230],"n":14},{"name":"Office Expenses","group":"Administration","total":121650,"monthly":[9160,7820,12180,10050,5940,10320,7850,23710,7770,7080,9210,10560],"n":38},{"name":"AMC - Forklift","group":"Equipment service & repair","total":114000,"monthly":[9500,9500,9500,9500,9500,9500,9500,9500,9500,9500,9500,9500],"n":12}],"parties":["(no name)","Atlas Travel Desk","Bluebell Merchandise","Bluegate Logistics","Brightsign Media","Cash","Copperfield Imports","Crestline IT Services","Crossroads Petroleum","Fernhill Builders","Greenleaf Distributors","Harbor Office Supplies","Harbourview Estates","Kestrel & Co Chartered Accountants","Local Vendor","Lumen Power Distribution","Maple Print House","Northstar Agencies","Northwind Packaging","Orbit Forklift Services","Pinewood Traders","Quayside Supply Co","Riverbend Motors","Silverline Wholesale","Sunrise Fuel Station","Swiftline Carriers"],"recs":[[15,"2025-04-10",19,9500.0,"J-0006","Journal",13],[15,"2025-05-10",19,9500.0,"J-0015","Journal",13],[15,"2025-06-10",19,9500.0,"J-0023","Journal",13],[15,"2025-07-10",19,9500.0,"J-0031","Journal",13],[15,"2025-08-10",19,9500.0,"J-0039","Journal",13],[15,"2025-09-10",19,9500.0,"J-0048","Journal",13],[15,"2025-10-10",19,9500.0,"J-0055","Journal",13],[15,"2025-11-10",19,9500.0,"J-0064","Journal",13],[15,"2025-12-10",19,9500.0,"J-0072","Journal",13],[15,"2026-01-10",19,9500.0,"J-0080","Journal",13],[15,"2026-02-10",19,9500.0,"J-0088","Journal",13],[15,"2026-03-10",19,9500.0,"J-0097","Journal",13],[12,"2025-04-23",4,28500.0,"J-0008","Journal",21],[12,"2025-06-17",4,23000.0,"J-0025","Journal",21],[12,"2025-08-07",4,29000.0,"J-0041","Journal",21],[12,"2025-10-28",4,20600.0,"J-0057","Journal",21],[12,"2025-12-14",4,20600.0,"J-0074","Journal",21],[12,"2026-02-09",4,20400.0,"J-0090","Journal",21],[6,"2025-07-15",7,284000.0,"P-0281","Purchase",23],[6,"2026-01-28",7,96500.0,"P-0282","Purchase",23],[2,"2025-04-14",15,59004.0,"J-0003","Journal",11],[2,"2025-05-12",15,79624.0,"J-0012","Journal",11],[2,"2025-06-14",15,86662.0,"J-0019","Journal",11],[2,"2025-07-12",15,80084.0,"J-0028","Journal",11],[2,"2025-08-08",15,83037.0,"J-0036","Journal",11],[2,"2025-09-13",15,53956.0,"J-0044","Journal",11],[2,"2025-10-13",15,54319.0,"J-0052","Journal",11],[2,"2025-11-09",15,55076.0,"J-0061","Journal",11],[2,"2025-12-12",15,53499.0,"J-0068","Journal",11],[2,"2026-01-08",15,58608.0,"J-0077","Journal",11],[2,"2026-02-08",15,57100.0,"J-0085","Journal",11],[2,"2026-03-13",15,58287.0,"J-0093","Journal",11],[10,"2025-07-08",19,42000.0,"J-0103","Journal",14],[10,"2025-09-23",19,42000.0,"J-0104","Journal",14],[10,"2025-12-04",19,42000.0,"J-0105","Journal",14],[10,"2026-02-11",19,42000.0,"J-0106","Journal",14],[9,"2025-04-02",25,8250.0,"F-0002","Purchase",8],[9,"2025-04-16",3,14350.0,"F-0001","Purchase",8],[9,"2025-05-03",3,11650.0,"F-0003","Purchase",8],[9,"2025-05-20",25,6400.0,"F-0004","Purchase",8],[9,"2025-06-05",25,7500.0,"F-0006","Purchase",8],[9,"2025-06-22",3,13450.0,"F-0005","Purchase",8],[9,"2025-07-06",25,8250.0,"F-0008","Purchase",8],[9,"2025-07-13",3,15200.0,"F-0007","Purchase",8],[9,"2025-08-18",25,5200.0,"F-0010","Purchase",8],[9,"2025-08-24",3,15450.0,"F-0009","Purchase",8],[9,"2025-09-18",25,4300.0,"F-0012","Purchase",8],[9,"2025-09-27",3,14750.0,"F-0011","Purchase",8],[9,"2025-10-11",3,13300.0,"F-0013","Purchase",8],[9,"2025-10-27",25,6500.0,"F-0014","Purchase",8],[9,"2025-11-05",3,15400.0,"F-0015","Purchase",8],[9,"2025-11-17",25,8000.0,"F-0016","Purchase",8],[9,"2025-12-09",25,8850.0,"F-0018","Purchase",8],[9,"2025-12-15",3,11800.0,"F-0017","Purchase",8],[9,"2026-01-01",25,8600.0,"F-0020","Purchase",8],[9,"2026-01-09",3,12800.0,"F-0019","Purchase",8],[9,"2026-02-03",3,13750.0,"F-0021","Purchase",8],[9,"2026-02-17",25,5100.0,"F-0022","Purchase",8],[9,"2026-03-02",25,7850.0,"F-0024","Purchase",8],[9,"2026-03-16",3,13000.0,"F-0023","Purchase",8],[3,"2025-04-12",24,30000.0,"J-0004","Journal",12],[3,"2025-04-24",24,30000.0,"J-0005","Journal",12],[3,"2025-05-05",24,30000.0,"J-0013","Journal",12],[3,"2025-05-17",24,30000.0,"J-0014","Journal",12],[3,"2025-06-05",24,25000.0,"J-0020","Journal",12],[3,"2025-06-22",24,30000.0,"J-0021","Journal",12],[3,"2025-06-27",8,13220.0,"J-0022","Journal",12],[3,"2025-07-08",24,30000.0,"J-0029","Journal",12],[3,"2025-07-15",24,30000.0,"J-0030","Journal",12],[3,"2025-08-15",24,30000.0,"J-0037","Journal",12],[3,"2025-08-22",24,30000.0,"J-0038","Journal",12],[3,"2025-09-02",24,30000.0,"J-0045","Journal",12],[3,"2025-09-10",24,25000.0,"J-0046","Journal",12],[3,"2025-09-27",8,12370.0,"J-0047","Journal",12],[3,"2025-10-04",24,30000.0,"J-0053","Journal",12],[3,"2025-10-13",24,30000.0,"J-0054","Journal",12],[3,"2025-11-16",24,30000.0,"J-0062","Journal",12],[3,"2025-11-22",24,30000.0,"J-0063","Journal",12],[3,"2025-12-09",24,30000.0,"J-0069","Journal",12],[3,"2025-12-17",24,25000.0,"J-0070","Journal",12],[3,"2025-12-27",8,13720.0,"J-0071","Journal",12],[3,"2026-01-05",24,30000.0,"J-0078","Journal",12],[3,"2026-01-17",24,30000.0,"J-0079","Journal",12],[3,"2026-02-21",24,30000.0,"J-0086","Journal",12],[3,"2026-02-24",24,25000.0,"J-0087","Journal",12],[3,"2026-03-09",24,30000.0,"J-0094","Journal",12],[3,"2026-03-21",24,25000.0,"J-0095","Journal",12],[3,"2026-03-28",8,9930.0,"J-0096","Journal",12],[14,"2025-04-03",5,1110.0,"PY-0001","Payment",18],[14,"2025-04-10",5,3080.0,"PY-0002","Payment",18],[14,"2025-04-23",11,4970.0,"P-0023","Purchase",18],[14,"2025-05-01",11,4050.0,"P-0044","Purchase",18],[14,"2025-05-24",5,2150.0,"PY-0003","Payment",18],[14,"2025-05-27",5,1620.0,"PY-0004","Payment",18],[14,"2025-06-02",11,6780.0,"P-0069","Purchase",18],[14,"2025-06-18",5,2940.0,"PY-0006","Payment",18],[14,"2025-06-25",5,2460.0,"PY-0005","Payment",18],[14,"2025-07-13",5,2490.0,"PY-0008","Payment",18],[14,"2025-07-15",5,3050.0,"PY-0007","Payment",18],[14,"2025-07-20",11,4510.0,"P-0092","Purchase",18],[14,"2025-08-01",11,3360.0,"P-0113","Purchase",18],[14,"2025-08-12",5,1070.0,"PY-0010","Payment",18],[14,"2025-08-24",5,1510.0,"PY-0009","Payment",18],[14,"2025-09-24",5,1850.0,"PY-0012","Payment",18],[14,"2025-09-24",11,6320.0,"P-0139","Purchase",18],[14,"2025-09-28",5,2150.0,"PY-0011","Payment",18],[14,"2025-10-05",11,4270.0,"P-0163","Purchase",18],[14,"2025-10-09",5,1320.0,"PY-0013","Payment",18],[14,"2025-10-27",5,2260.0,"PY-0014","Payment",19],[14,"2025-11-03",5,2800.0,"PY-0016","Payment",19],[14,"2025-11-18",11,6240.0,"P-0279","Purchase",19],[14,"2025-11-19",5,3300.0,"PY-0015","Payment",19],[14,"2025-11-26",20,5980.0,"P-0280","Purchase",19],[14,"2025-11-28",11,5390.0,"P-0187","Purchase",19],[14,"2025-12-13",5,3100.0,"PY-0018","Payment",19],[14,"2025-12-23",5,1100.0,"PY-0017","Payment",19],[14,"2025-12-24",11,3570.0,"P-0211","Purchase",19],[14,"2026-01-06",5,840.0,"PY-0019","Payment",19],[14,"2026-01-08",11,4670.0,"P-0232","Purchase",19],[14,"2026-01-27",5,1570.0,"PY-0020","Payment",19],[14,"2026-02-20",5,1840.0,"PY-0021","Payment",19],[14,"2026-02-22",11,4900.0,"P-0256","Purchase",19],[14,"2026-02-27",5,2470.0,"PY-0022","Payment",19],[14,"2026-03-02",11,5870.0,"P-0278","Purchase",19],[14,"2026-03-05",5,2060.0,"PY-0024","Payment",19],[14,"2026-03-13",5,2630.0,"PY-0023","Payment",19],[8,"2025-04-02",18,21820.0,"PK-0001","Purchase",9],[8,"2025-04-23",14,4430.0,"J-0001","Journal",9],[8,"2025-05-03",18,20490.0,"PK-0002","Purchase",9],[8,"2025-05-19",14,3270.0,"J-0010","Journal",9],[8,"2025-06-09",18,15340.0,"PK-0003","Purchase",9],[8,"2025-06-15",14,1570.0,"J-0017","Journal",9],[8,"2025-07-14",18,16290.0,"PK-0004","Purchase",9],[8,"2025-07-17",14,3700.0,"J-0026","Journal",9],[8,"2025-08-09",18,18860.0,"PK-0005","Purchase",9],[8,"2025-08-18",14,3780.0,"J-0034","Journal",9],[8,"2025-09-11",18,14190.0,"PK-0006","Purchase",9],[8,"2025-09-17",18,18500.0,"PK-0013","Purchase",9],[8,"2025-09-17",18,18500.0,"PK-0014","Purchase",9],[8,"2025-09-25",14,4220.0,"J-0042","Journal",9],[8,"2025-10-02",18,16000.0,"PK-0007","Purchase",9],[8,"2025-10-26",14,1560.0,"J-0050","Journal",9],[8,"2025-11-13",18,16210.0,"PK-0008","Purchase",9],[8,"2025-11-16",14,2880.0,"J-0059","Journal",9],[8,"2025-12-05",18,15110.0,"PK-0009","Purchase",9],[8,"2025-12-24",14,4030.0,"J-0066","Journal",9],[8,"2026-01-13",18,20090.0,"PK-0010","Purchase",9],[8,"2026-01-27",14,1830.0,"J-0075","Journal",9],[8,"2026-02-08",18,20170.0,"PK-0011","Purchase",9],[8,"2026-02-19",14,1530.0,"J-0083","Journal",9],[8,"2026-03-11",18,17970.0,"PK-0012","Purchase",9],[8,"2026-03-16",14,2320.0,"J-0091","Journal",9],[7,"2025-04-03",16,7950.0,"PS-0001","Purchase",16],[7,"2025-05-03",16,8470.0,"PS-0002","Purchase",16],[7,"2025-06-01",16,9570.0,"PS-0003","Purchase",16],[7,"2025-07-12",16,7190.0,"PS-0004","Purchase",16],[7,"2025-08-21",16,196400.0,"PS-0013","Purchase",16],[7,"2025-08-23",16,9200.0,"PS-0005","Purchase",16],[7,"2025-09-24",16,11850.0,"PS-0006","Purchase",16],[7,"2025-10-03",16,10690.0,"PS-0007","Purchase",16],[7,"2025-11-05",16,7330.0,"PS-0008","Purchase",16],[7,"2025-12-07",16,7240.0,"PS-0009","Purchase",16],[7,"2026-01-14",16,12050.0,"PS-0010","Purchase",16],[7,"2026-02-11",16,8440.0,"PS-0011","Purchase",16],[7,"2026-03-02",16,11090.0,"PS-0012","Purchase",16],[4,"2025-04-16",13,59000.0,"J-0009","Journal",17],[4,"2025-07-21",13,59000.0,"J-0033","Journal",17],[4,"2025-10-13",13,59000.0,"J-0058","Journal",17],[4,"2026-01-15",13,59000.0,"J-0082","Journal",17],[4,"2026-02-10",13,118000.0,"J-0107","Journal",17],[4,"2026-02-14",13,117500.0,"J-0108","Journal",17],[0,"2025-04-02",23,53520.5,"P-0004","Purchase",1],[0,"2025-04-02",21,64320.0,"P-0006","Purchase",1],[0,"2025-04-03",21,61895.0,"P-0002","Purchase",1],[0,"2025-04-03",10,25430.5,"P-0005","Purchase",1],[0,"2025-04-04",17,64790.0,"P-0012","Purchase",1],[0,"2025-04-05",20,71320.0,"P-0001","Purchase",1],[0,"2025-04-06",21,46020.0,"P-0022","Purchase",1],[0,"2025-04-08",2,69395.0,"P-0007","Purchase",1],[0,"2025-04-08",23,63600.0,"P-0009","Purchase",1],[0,"2025-04-10",20,29815.0,"P-0010","Purchase",1],[0,"2025-04-11",2,54765.5,"P-0020","Purchase",1],[0,"2025-04-12",17,22750.0,"P-0003","Purchase",1],[0,"2025-04-12",23,62870.0,"P-0013","Purchase",1],[0,"2025-04-12",6,38350.0,"P-0017","Purchase",1],[0,"2025-04-16",2,61555.5,"P-0015","Purchase",1],[0,"2025-04-19",17,50495.0,"P-0008","Purchase",1],[0,"2025-04-19",6,63895.0,"P-0011","Purchase",1],[0,"2025-04-19",23,68705.0,"P-0014","Purchase",1],[0,"2025-04-19",6,61020.5,"P-0019","Purchase",1],[0,"2025-04-20",23,27670.5,"P-0021","Purchase",1],[0,"2025-04-23",21,37995.0,"P-0018","Purchase",1],[0,"2025-04-25",6,56140.5,"P-0016","Purchase",1],[0,"2025-05-01",20,86080.0,"P-0033","Purchase",1],[0,"2025-05-04",23,64430.0,"P-0042","Purchase",1],[0,"2025-05-04",23,64430.0,"P-0042","Purchase",1],[0,"2025-05-05",2,38280.5,"P-0026","Purchase",1],[0,"2025-05-05",21,53265.5,"P-0029","Purchase",1],[0,"2025-05-05",10,71945.0,"P-0032","Purchase",1],[0,"2025-05-05",2,88385.0,"P-0036","Purchase",1],[0,"2025-05-06",20,50900.5,"P-0028","Purchase",1],[0,"2025-05-06",23,45855.0,"P-0041","Purchase",1],[0,"2025-05-07",23,35100.5,"P-0040","Purchase",1],[0,"2025-05-08",10,24795.0,"P-0031","Purchase",1],[0,"2025-05-09",6,18335.0,"P-0034","Purchase",1],[0,"2025-05-13",21,58670.0,"P-0027","Purchase",1],[0,"2025-05-13",20,50285.0,"P-0038","Purchase",1],[0,"2025-05-14",17,48245.5,"P-0035","Purchase",2],[0,"2025-05-15",6,31765.0,"P-0024","Purchase",2],[0,"2025-05-15",21,81895.5,"P-0037","Purchase",2],[0,"2025-05-16",23,35875.5,"P-0025","Purchase",2],[0,"2025-05-16",2,50800.0,"P-0039","Purchase",2],[0,"2025-05-18",23,47785.0,"P-0043","Purchase",2],[0,"2025-05-23",20,47390.5,"P-0030","Purchase",2],[0,"2025-06-01",21,40885.5,"P-0054","Purchase",2],[0,"2025-06-01",10,66395.5,"P-0067","Purchase",2],[0,"2025-06-03",21,77130.5,"P-0064","Purchase",2],[0,"2025-06-06",6,81235.0,"P-0048","Purchase",2],[0,"2025-06-07",20,69120.0,"P-0059","Purchase",2],[0,"2025-06-08",20,34110.5,"P-0058","Purchase",2],[0,"2025-06-09",10,74730.5,"P-0055","Purchase",2],[0,"2025-06-12",10,74530.0,"P-0045","Purchase",2],[0,"2025-06-12",23,36060.0,"P-0057","Purchase",2],[0,"2025-06-15",21,94760.5,"P-0056","Purchase",2],[0,"2025-06-15",20,78895.0,"P-0065","Purchase",2],[0,"2025-06-16",2,46180.0,"P-0060","Purchase",2],[0,"2025-06-16",10,53545.5,"P-0063","Purchase",2],[0,"2025-06-17",20,47125.0,"P-0053","Purchase",2],[0,"2025-06-18",17,81820.5,"P-0049","Purchase",2],[0,"2025-06-21",10,68235.0,"P-0050","Purchase",2],[0,"2025-06-23",21,39390.5,"P-0047","Purchase",2],[0,"2025-06-24",21,36570.0,"P-0052","Purchase",2],[0,"2025-06-24",10,31925.0,"P-0066","Purchase",2],[0,"2025-06-25",17,42415.0,"P-0046","Purchase",2],[0,"2025-06-26",10,85035.5,"P-0051","Purchase",2],[0,"2025-06-26",2,79450.0,"P-0062","Purchase",2],[0,"2025-06-26",2,29970.5,"P-0068","Purchase",2],[0,"2025-06-27",2,27820.5,"P-0061","Purchase",2],[0,"2025-07-05",20,68715.0,"P-0075","Purchase",2],[0,"2025-07-05",20,27960.5,"P-0085","Purchase",2],[0,"2025-07-05",6,90320.0,"P-0090","Purchase",2],[0,"2025-07-08",10,40685.0,"P-0078","Purchase",2],[0,"2025-07-14",23,35420.5,"P-0087","Purchase",2],[0,"2025-07-15",2,65785.5,"P-0070","Purchase",2],[0,"2025-07-15",6,68175.0,"P-0081","Purchase",2],[0,"2025-07-15",6,23940.0,"P-0086","Purchase",2],[0,"2025-07-15",10,79165.0,"P-0091","Purchase",2],[0,"2025-07-17",17,19530.5,"P-0072","Purchase",2],[0,"2025-07-17",10,75275.5,"P-0083","Purchase",3],[0,"2025-07-18",23,44700.5,"P-0076","Purchase",3],[0,"2025-07-18",23,80255.0,"P-0080","Purchase",3],[0,"2025-07-18",10,86810.5,"P-0084","Purchase",3],[0,"2025-07-23",6,55055.5,"P-0082","Purchase",3],[0,"2025-07-23",2,72085.5,"P-0089","Purchase",3],[0,"2025-07-25",10,67850.0,"P-0073","Purchase",3],[0,"2025-07-25",21,30270.0,"P-0074","Purchase",3],[0,"2025-07-25",23,59590.5,"P-0079","Purchase",3],[0,"2025-07-26",21,26690.0,"P-0077","Purchase",3],[0,"2025-07-26",23,91480.0,"P-0088","Purchase",3],[0,"2025-07-27",17,28710.0,"P-0071","Purchase",3],[0,"2025-08-02",21,74375.0,"P-0099","Purchase",3],[0,"2025-08-03",6,40275.0,"P-0094","Purchase",3],[0,"2025-08-03",17,88140.0,"P-0102","Purchase",3],[0,"2025-08-03",6,88675.0,"P-0103","Purchase",3],[0,"2025-08-04",21,36720.0,"P-0093","Purchase",3],[0,"2025-08-06",6,22125.0,"P-0107","Purchase",3],[0,"2025-08-07",6,69500.5,"P-0108","Purchase",3],[0,"2025-08-09",17,28585.0,"P-0105","Purchase",3],[0,"2025-08-09",6,83835.0,"P-0111","Purchase",3],[0,"2025-08-09",23,19255.0,"P-0112","Purchase",3],[0,"2025-08-13",10,61955.5,"P-0097","Purchase",3],[0,"2025-08-14",23,40030.0,"P-0100","Purchase",3],[0,"2025-08-15",23,45780.5,"P-0104","Purchase",3],[0,"2025-08-15",17,73060.0,"P-0110","Purchase",3],[0,"2025-08-17",2,37530.0,"P-0106","Purchase",3],[0,"2025-08-17",21,34860.5,"P-0109","Purchase",3],[0,"2025-08-21",23,83665.5,"P-0101","Purchase",3],[0,"2025-08-23",6,25325.5,"P-0098","Purchase",3],[0,"2025-08-25",10,40150.0,"P-0095","Purchase",3],[0,"2025-08-27",20,87595.5,"P-0096","Purchase",3],[0,"2025-09-02",23,72495.5,"P-0115","Purchase",3],[0,"2025-09-02",20,33180.0,"P-0118","Purchase",3],[0,"2025-09-02",21,86425.5,"P-0133","Purchase",3],[0,"2025-09-03",6,84930.0,"P-0126","Purchase",3],[0,"2025-09-03",23,21425.0,"P-0137","Purchase",3],[0,"2025-09-05",20,66070.0,"P-0127","Purchase",3],[0,"2025-09-05",6,77320.0,"P-0132","Purchase",3],[0,"2025-09-07",6,32985.0,"P-0122","Purchase",3],[0,"2025-09-08",23,90285.5,"P-0121","Purchase",3],[0,"2025-09-08",17,81585.0,"P-0125","Purchase",4],[0,"2025-09-09",20,18295.5,"P-0119","Purchase",4],[0,"2025-09-09",17,71740.0,"P-0124","Purchase",4],[0,"2025-09-11",20,24870.5,"P-0123","Purchase",4],[0,"2025-09-12",6,62815.5,"P-0120","Purchase",4],[0,"2025-09-13",23,42545.5,"P-0128","Purchase",4],[0,"2025-09-17",21,59315.0,"P-0135","Purchase",4],[0,"2025-09-20",10,74740.5,"P-0117","Purchase",4],[0,"2025-09-21",10,24920.0,"P-0129","Purchase",4],[0,"2025-09-21",6,26590.5,"P-0138","Purchase",4],[0,"2025-09-22",2,82225.5,"P-0130","Purchase",4],[0,"2025-09-24",6,53285.0,"P-0114","Purchase",4],[0,"2025-09-24",2,84535.0,"P-0134","Purchase",4],[0,"2025-09-25",6,77035.5,"P-0131","Purchase",4],[0,"2025-09-27",2,65845.0,"P-0136","Purchase",4],[0,"2025-09-28",17,72930.5,"P-0116","Purchase",4],[0,"2025-10-03",17,30075.5,"P-0143","Purchase",4],[0,"2025-10-03",21,59500.5,"P-0152","Purchase",4],[0,"2025-10-03",17,25395.0,"P-0154","Purchase",4],[0,"2025-10-04",2,47915.0,"P-0157","Purchase",4],[0,"2025-10-04",21,45140.0,"P-0162","Purchase",4],[0,"2025-10-05",17,85190.5,"P-0156","Purchase",4],[0,"2025-10-06",23,58275.5,"P-0159","Purchase",4],[0,"2025-10-09",2,78880.5,"P-0144","Purchase",4],[0,"2025-10-09",20,35185.0,"P-0153","Purchase",4],[0,"2025-10-13",6,77570.0,"P-0160","Purchase",4],[0,"2025-10-14",6,48810.5,"P-0161","Purchase",4],[0,"2025-10-14",10,-12600.0,"DN-0001","Debit Note",4],[0,"2025-10-15",20,56200.0,"P-0149","Purchase",4],[0,"2025-10-16",21,49335.0,"P-0140","Purchase",4],[0,"2025-10-16",2,41535.0,"P-0141","Purchase",4],[0,"2025-10-16",23,57795.5,"P-0146","Purchase",4],[0,"2025-10-16",23,41720.5,"P-0151","Purchase",4],[0,"2025-10-16",20,50280.0,"P-0158","Purchase",4],[0,"2025-10-18",10,43530.0,"P-0150","Purchase",4],[0,"2025-10-20",2,70655.0,"P-0142","Purchase",4],[0,"2025-10-20",17,28930.0,"P-0145","Purchase",4],[0,"2025-10-22",23,74700.0,"P-0147","Purchase",4],[0,"2025-10-22",20,41825.5,"P-0148","Purchase",4],[0,"2025-10-24",17,39445.5,"P-0155","Purchase",4],[0,"2025-11-02",2,51655.5,"P-0168","Purchase",4],[0,"2025-11-03",10,59005.5,"P-0176","Purchase",5],[0,"2025-11-04",10,70690.0,"P-0175","Purchase",5],[0,"2025-11-06",20,51985.5,"P-0171","Purchase",5],[0,"2025-11-06",6,63535.0,"P-0180","Purchase",5],[0,"2025-11-10",6,38950.5,"P-0172","Purchase",5],[0,"2025-11-11",10,48170.5,"P-0181","Purchase",5],[0,"2025-11-13",2,37550.5,"P-0173","Purchase",5],[0,"2025-11-13",6,45705.0,"P-0185","Purchase",5],[0,"2025-11-14",2,60935.0,"P-0184","Purchase",5],[0,"2025-11-16",23,92700.0,"P-0170","Purchase",5],[0,"2025-11-16",17,72790.5,"P-0174","Purchase",5],[0,"2025-11-16",6,65045.5,"P-0186","Purchase",5],[0,"2025-11-17",6,33550.5,"P-0164","Purchase",5],[0,"2025-11-18",17,34665.0,"P-0167","Purchase",5],[0,"2025-11-18",17,34665.0,"P-0167","Purchase",5],[0,"2025-11-18",10,55105.5,"P-0177","Purchase",5],[0,"2025-11-18",10,37995.0,"P-0179","Purchase",5],[0,"2025-11-20",21,29350.5,"P-0169","Purchase",5],[0,"2025-11-24",21,51815.5,"P-0183","Purchase",5],[0,"2025-11-25",20,53010.0,"P-0178","Purchase",5],[0,"2025-11-26",20,90435.0,"P-0165","Purchase",5],[0,"2025-11-26",21,69680.5,"P-0166","Purchase",5],[0,"2025-11-26",17,34555.0,"P-0182","Purchase",5],[0,"2025-12-01",21,28290.0,"P-0192","Purchase",5],[0,"2025-12-01",17,42700.5,"P-0198","Purchase",5],[0,"2025-12-01",20,75725.5,"P-0201","Purchase",5],[0,"2025-12-01",21,41925.0,"P-0208","Purchase",5],[0,"2025-12-02",23,33900.5,"P-0202","Purchase",5],[0,"2025-12-03",17,81640.0,"P-0191","Purchase",5],[0,"2025-12-03",6,60960.0,"P-0196","Purchase",5],[0,"2025-12-05",10,60790.0,"P-0189","Purchase",5],[0,"2025-12-05",2,38625.5,"P-0194","Purchase",5],[0,"2025-12-07",20,34415.5,"P-0209","Purchase",5],[0,"2025-12-08",21,26930.0,"P-0188","Purchase",5],[0,"2025-12-09",6,70800.0,"P-0199","Purchase",5],[0,"2025-12-09",10,72665.5,"P-0204","Purchase",5],[0,"2025-12-12",10,58380.0,"P-0205","Purchase",5],[0,"2025-12-12",2,50465.0,"P-0207","Purchase",5],[0,"2025-12-13",6,36315.0,"P-0197","Purchase",5],[0,"2025-12-16",17,37230.0,"P-0200","Purchase",5],[0,"2025-12-19",23,70875.5,"P-0193","Purchase",5],[0,"2025-12-19",21,41250.0,"P-0104","Purchase",6],[0,"2025-12-22",2,52405.0,"P-0203","Purchase",6],[0,"2025-12-23",21,27185.0,"P-0195","Purchase",6],[0,"2025-12-23",6,76845.5,"P-0206","Purchase",6],[0,"2025-12-25",21,33885.0,"P-0210","Purchase",6],[0,"2025-12-27",2,75425.5,"P-0190","Purchase",6],[0,"2026-01-01",2,51650.0,"P-0224","Purchase",6],[0,"2026-01-02",6,72430.5,"P-0214","Purchase",6],[0,"2026-01-02",2,56785.0,"P-0221","Purchase",6],[0,"2026-01-02",20,20855.5,"P-0226","Purchase",6],[0,"2026-01-03",21,93370.0,"P-0227","Purchase",6],[0,"2026-01-04",17,80160.0,"P-0218","Purchase",6],[0,"2026-01-06",6,33620.0,"P-0212","Purchase",6],[0,"2026-01-06",23,18235.0,"P-0216","Purchase",6],[0,"2026-01-07",6,47835.5,"P-0223","Purchase",6],[0,"2026-01-09",23,46790.5,"P-0217","Purchase",6],[0,"2026-01-09",10,79215.0,"P-0228","Purchase",6],[0,"2026-01-11",17,21570.5,"P-0230","Purchase",6],[0,"2026-01-12",17,93325.5,"P-0222","Purchase",6],[0,"2026-01-13",6,80970.5,"P-0219","Purchase",6],[0,"2026-01-20",6,47730.5,"P-0229","Purchase",6],[0,"2026-01-21",17,79135.5,"P-0213","Purchase",6],[0,"2026-01-22",20,-9850.0,"DN-0002","Debit Note",6],[0,"2026-01-24",2,74490.5,"P-0231","Purchase",6],[0,"2026-01-26",2,80805.5,"P-0225","Purchase",6],[0,"2026-01-27",6,45170.5,"P-0215","Purchase",6],[0,"2026-01-27",21,53425.0,"P-0220","Purchase",6],[0,"2026-02-02",23,18365.5,"P-0251","Purchase",6],[0,"2026-02-03",6,69165.0,"P-0238","Purchase",6],[0,"2026-02-05",20,55755.0,"P-0241","Purchase",6],[0,"2026-02-06",20,90370.0,"P-0237","Purchase",6],[0,"2026-02-07",23,52490.5,"P-0239","Purchase",6],[0,"2026-02-08",20,23300.0,"P-0235","Purchase",6],[0,"2026-02-08",10,41045.0,"P-0247","Purchase",6],[0,"2026-02-08",17,61115.0,"P-0249","Purchase",6],[0,"2026-02-08",23,22125.0,"P-0254","Purchase",6],[0,"2026-02-09",17,39925.5,"P-0244","Purchase",6],[0,"2026-02-09",2,39325.0,"P-0245","Purchase",6],[0,"2026-02-11",23,50445.5,"P-0248","Purchase",6],[0,"2026-02-12",21,82080.0,"P-0233","Purchase",6],[0,"2026-02-12",23,89830.5,"P-0253","Purchase",6],[0,"2026-02-15",10,33215.0,"P-0246","Purchase",7],[0,"2026-02-16",17,62610.5,"P-0236","Purchase",7],[0,"2026-02-17",10,50085.0,"P-0234","Purchase",7],[0,"2026-02-20",21,65775.0,"P-0255","Purchase",7],[0,"2026-02-21",21,26235.5,"P-0250","Purchase",7],[0,"2026-02-23",20,32185.0,"P-0240","Purchase",7],[0,"2026-02-24",17,87385.0,"P-0242","Purchase",7],[0,"2026-02-25",21,42075.5,"P-0243","Purchase",7],[0,"2026-02-27",10,86855.5,"P-0252","Purchase",7],[0,"2026-03-01",23,63180.0,"P-0270","Purchase",7],[0,"2026-03-02",21,58600.5,"P-0258","Purchase",7],[0,"2026-03-03",20,26305.5,"P-0259","Purchase",7],[0,"2026-03-03",17,68970.5,"P-0272","Purchase",7],[0,"2026-03-03",23,49435.5,"P-0275","Purchase",7],[0,"2026-03-07",23,53565.0,"P-0266","Purchase",7],[0,"2026-03-10",10,86590.0,"P-0277","Purchase",7],[0,"2026-03-12",6,31255.0,"P-0274","Purchase",7],[0,"2026-03-13",17,90320.5,"P-0268","Purchase",7],[0,"2026-03-14",6,72705.5,"P-0262","Purchase",7],[0,"2026-03-14",23,43585.5,"P-0263","Purchase",7],[0,"2026-03-14",20,19490.5,"P-0264","Purchase",7],[0,"2026-03-14",23,85200.0,"P-0267","Purchase",7],[0,"2026-03-15",21,31315.0,"P-0269","Purchase",7],[0,"2026-03-20",6,24380.0,"P-0257","Purchase",7],[0,"2026-03-21",10,50585.5,"P-0261","Purchase",7],[0,"2026-03-21",10,50005.5,"P-0265","Purchase",7],[0,"2026-03-21",21,92530.5,"P-0271","Purchase",7],[0,"2026-03-22",17,30660.0,"P-0260","Purchase",7],[0,"2026-03-24",17,32060.0,"P-0273","Purchase",7],[0,"2026-03-25",21,82890.0,"P-0276","Purchase",7],[5,"2025-06-12",14,18400.0,"J-0099","Journal",22],[5,"2025-11-03",9,15200.0,"J-0100","Journal",22],[5,"2026-03-27",9,338000.0,"J-0101","Journal",22],[5,"2026-03-30",14,24500.0,"J-0102","Journal",22],[11,"2025-04-09",1,13850.0,"J-0007","Journal",20],[11,"2025-05-04",1,12500.0,"J-0016","Journal",20],[11,"2025-06-07",1,11990.0,"J-0024","Journal",20],[11,"2025-07-11",1,14670.0,"J-0032","Journal",20],[11,"2025-08-08",1,12500.0,"J-0040","Journal",20],[11,"2025-09-09",1,9760.0,"J-0049","Journal",20],[11,"2025-10-14",1,11810.0,"J-0056","Journal",20],[11,"2025-11-14",1,13840.0,"J-0065","Journal",20],[11,"2025-12-20",1,10450.0,"J-0073","Journal",20],[11,"2026-01-05",1,14080.0,"J-0081","Journal",20],[11,"2026-02-02",1,11080.0,"J-0089","Journal",20],[11,"2026-03-17",1,10600.0,"J-0098","Journal",20],[13,"2025-04-19",22,10670.0,"V-0001","Purchase",15],[13,"2025-05-16",22,9190.0,"V-0002","Purchase",15],[13,"2025-06-28",22,8160.0,"V-0003","Purchase",15],[13,"2025-07-03",22,13390.0,"V-0004","Purchase",15],[13,"2025-08-17",22,9150.0,"V-0005","Purchase",15],[13,"2025-09-17",22,6670.0,"V-0006","Purchase",15],[13,"2025-10-28",22,12030.0,"V-0007","Purchase",15],[13,"2025-10-30",0,7800.0,"J-0109","Journal",15],[13,"2025-11-28",22,6220.0,"V-0008","Purchase",15],[13,"2025-12-13",22,6550.0,"V-0009","Purchase",15],[13,"2026-01-09",0,12300.0,"J-0110","Journal",15],[13,"2026-01-26",22,8570.0,"V-0010","Purchase",15],[13,"2026-02-02",22,9770.0,"V-0011","Purchase",15],[13,"2026-03-19",22,8230.0,"V-0012","Purchase",15],[1,"2025-04-05",12,85000.0,"J-0002","Journal",10],[1,"2025-05-05",12,85000.0,"J-0011","Journal",10],[1,"2025-06-05",12,85000.0,"J-0018","Journal",10],[1,"2025-07-05",12,85000.0,"J-0027","Journal",10],[1,"2025-08-05",12,85000.0,"J-0035","Journal",10],[1,"2025-09-05",12,85000.0,"J-0043","Journal",10],[1,"2025-10-05",12,85000.0,"J-0051","Journal",10],[1,"2025-11-05",12,85000.0,"J-0060","Journal",10],[1,"2025-12-05",12,85000.0,"J-0067","Journal",10],[1,"2026-01-05",12,85000.0,"J-0076","Journal",10],[1,"2026-02-05",12,85000.0,"J-0084","Journal",10],[1,"2026-03-05",12,85000.0,"J-0092","Journal",10]],"flags":[{"rule":"contract_repair_overlap","sev":"high","cat":"Pattern","title":"Forklift: contract and repair bills are both paid (Rs 2.8 lakh in total)","amount":168000,"what":"Contract: Rs 1.1 lakh in 12 entries. Repair: Rs 1.7 lakh in 4 bills. 4 repair bills have exactly the same value, Rs 42,000 from Orbit Forklift Services.","why":"A maintenance contract usually covers repair. Repair bills beside it, especially of equal value, can be a second contract rather than breakdowns.","ask":"Give the contract. What does it include? What is each repair bill for?","led":"Forklift Repairs","rec":[32,33,34,35,0,1,2,3,4,5,6,7,8,9,10,11],"n":16,"id":1},{"rule":"near_identical_bills","sev":"high","cat":"Duplicate entry","title":"Kestrel & Co Chartered Accountants: two almost equal bills 4 days apart (Rs 1,18,000 and Rs 1,17,500)","amount":117500,"what":"Kestrel & Co Chartered Accountants has bills of Rs 1,18,000 (10 February 2026) and Rs 1,17,500 (14 February 2026) in Professional Fees - Audit. Total from this party in the ledger: Rs 4.7 lakh.","why":"Two bills of almost the same value a few days apart can be the same work billed twice.","ask":"Give both invoices and the work each covers. What is the agreed fee?","led":"Professional Fees - Audit","rec":[169,170],"n":2,"id":2},{"rule":"exact_duplicate","sev":"high","cat":"Duplicate entry","title":"The same bill is entered more than once (2 cases)","amount":99095,"what":"2 bills appear more than once with the same party, date, amount and voucher number, in Purchases - Trading Goods. The extra entries add Rs 99,095.","why":"If the party was also paid more than once, this is a direct loss. If not, the expense is overstated.","ask":"For each case: show the one invoice. Was it paid once or more? Reverse the extra entry.","led":"Purchases - Trading Goods","rec":[194,195,343,344],"n":4,"id":3},{"rule":"vendor_concentration","sev":"medium","cat":"Concentration","title":"Generator Diesel: 93% goes to one party","amount":695000,"what":"Sunrise Fuel Station received Rs 7.0 lakh of Rs 7.4 lakh in Generator Diesel (24 entries; 2 named parties in all). Rs 30,000 appears 19 times; 24 of 24 entries are round thousands.","why":"One supplier with most of a ledger is not wrong by itself, but rates are then set without competition, and round sums can be payments on account rather than bills for a measured quantity.","ask":"When were quotations last taken? Give the rate contract and the quantity behind each bill.","led":"Generator Diesel","rec":[60,61,62,63,65,67,68,69,70,71,74,75,76,77,78,81,82,83,85,64,72,79,84,86],"n":24,"id":4},{"rule":"year_end_spike","sev":"medium","cat":"Year-end entry","title":"Repairs to Building: large entries in March 2026, the last month of the year","amount":362500,"what":"Rs 3,62,500 in March 2026. The average of the other months is Rs 3,055. Largest entry: Rs 3,38,000 to Fernhill Builders on 27 March 2026.","why":"Large entries at year end can be bills of the whole year booked late, or expenses added to reduce profit. Either way, month-by-month control was not possible.","ask":"Why was this not booked in the month of the bill? Show the bills.","led":"Repairs to Building","rec":[444,445],"n":2,"id":5},{"rule":"monthly_spike","sev":"medium","cat":"Monthly spike","title":"Printing & Stationery: August 2025 is far above the usual month","amount":196580,"what":"Rs 2,05,600 was booked in August 2025. The usual (median) month is Rs 9,020. The largest entry is Rs 1,96,400 to Maple Print House on 21 August 2025.","why":"A month far above the usual level needs a reason: a real one-time need, a late bill, or a wrong entry.","ask":"What was bought in August 2025 and who approved it? Show the bill for the largest entry.","led":"Printing & Stationery","rec":[156,157],"n":2,"month":"2025-08","id":6},{"rule":"unnamed_party","sev":"medium","cat":"Party not visible","title":"Rs 78,020 booked to \"Local Vendor\" with no named party (14 entries)","amount":78020,"what":"14 entries show \"Local Vendor\" where a supplier name should be. The largest ledgers: Repairs to Building (Rs 42,900); Packing Material (Rs 35,120).","why":"The books do not show who received this money, so rates and repeat payments cannot be checked.","ask":"Who approved these entries? Is there a named bill for each? Set an amount above which a named party is required.","led":null,"rec":[445,442,127,139,145,135,133,129,143,151,147,131,141,149],"n":14,"id":7},{"rule":"unnamed_party","sev":"medium","cat":"Party not visible","title":"Rs 50,770 booked to \"Cash\" with no named party (24 entries)","amount":50770,"what":"24 entries show \"Cash\" where a supplier name should be. The largest ledgers: Office Expenses (Rs 50,770).","why":"The books do not show who received this money, so rates and repeat payments cannot be checked.","ask":"Who approved these entries? Is there a named bill for each? Set an amount above which a named party is required.","led":null,"rec":[111,114,89,98,95,109,125,97,122,96,108,92,105,124,103,120,93,119,102,107,88,115,101,117],"n":24,"id":8},{"rule":"return_ratio","sev":"medium","cat":"Pattern","title":"Purchases - Trading Goods: returns are only 0.15% of purchases","amount":22450,"what":"Purchases are Rs 1.47 crore from 7 suppliers (269 bills). Returns are Rs 22,450 in 2 entries.","why":"A business of this size usually has damaged, expired or slow stock. Very low returns can mean such stock is not returned for credit, or that it leaves in another way.","ask":"Give the damage or expiry register and the stock count. What happens to stock that cannot be sold?","led":"Purchases - Trading Goods","rec":[316,393],"n":2,"id":9},{"rule":"unnamed_party","sev":"medium","cat":"Party not visible","title":"Rs 20,100 booked to \"(no name)\" with no named party (2 entries)","amount":20100,"what":"2 entries show \"(no name)\" where a supplier name should be. The largest ledgers: Vehicle Running & Repairs (Rs 20,100).","why":"The books do not show who received this money, so rates and repeat payments cannot be checked.","ask":"Who approved these entries? Is there a named bill for each? Set an amount above which a named party is required.","led":null,"rec":[468,465],"n":2,"id":10},{"rule":"same_party_day_amount","sev":"medium","cat":"Duplicate entry","title":"Same party, same day, same amount, different voucher (1 case)","amount":18500,"what":"1 group of entries share party, date and amount but carry different voucher numbers. The largest: 2 entries of Rs 18,500 to Northwind Packaging on 17 September 2025.","why":"They can be separate real bills, or one bill entered again under a new number.","ask":"Show the invoices with their own invoice numbers for each entry.","led":null,"rec":[137,138],"n":2,"id":11},{"rule":"reused_voucher","sev":"low","cat":"Data quality","title":"Purchases - Trading Goods: 1 voucher number used for different bills","amount":0,"what":"Voucher P-0104 appears on 2 bills: Silverline Wholesale Rs 45,780 on 15 August 2025; Quayside Supply Co Rs 41,250 on 19 December 2025.","why":"Voucher numbers should be unique. Repeats suggest numbers are typed by hand, so a bill can be entered twice without a warning.","ask":"Turn on automatic voucher numbering and the duplicate-invoice warning in Tally.","led":"Purchases - Trading Goods","rec":[272,371],"n":2,"id":12},{"rule":"copied_narration","sev":"low","cat":"Data quality","title":"The same narration is on entries of 2 different parties","amount":0,"what":"The text \"Being stationery and pantry items bought for the front office\" is on 2 entries for Harbor Office Supplies, Pinewood Traders.","why":"A copied narration suggests entries are made from an old entry, not from the bill.","ask":"Check each entry against its own bill.","led":"Office Expenses","rec":[110,112],"n":2,"id":13}],"story":["The largest group is Goods for resale: Rs 1.47 crore, 74% of running expenses. Next is Power & fuel (Rs 15.2 lakh).","The largest ledger is Purchases - Trading Goods: Rs 1.47 crore in 271 entries from 7 parties.","The highest month is September 2025 (Rs 18.6 lakh) and the lowest is May 2025 (Rs 14.1 lakh). The usual month is Rs 16.1 lakh.","22 named parties appear. The five largest receive Rs 1.12 crore, 57% of running expenses.","Entries with no named party add up to Rs 1.5 lakh (0.8% of running expenses).","Capital purchases of Rs 3.8 lakh are kept apart from running expenses."]};
+const $ = s => document.querySelector(s), el = (t, a = {}, h = "") => { const e = document.createElement(t); for (const k in a) e.setAttribute(k, a[k]); e.innerHTML = h; return e; };
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const CUR = D.meta.currency, IN = D.meta.number_format === "en-IN", LOC = IN ? "en-IN" : "en-GB";
+const inr = x => (x < 0 ? "-" : "") + CUR + " " + Math.round(Math.abs(x)).toLocaleString(LOC);
+const short = x => { const a = Math.abs(x), s = x < 0 ? "-" : "";
+  if (IN) return a >= 1e7 ? s + CUR + " " + (a / 1e7).toFixed(2) + " crore" : a >= 1e5 ? s + CUR + " " + (a / 1e5).toFixed(1) + " lakh" : inr(x);
+  return a >= 1e6 ? s + CUR + " " + (a / 1e6).toFixed(2) + "M" : a >= 1e4 ? s + CUR + " " + (a / 1e3).toFixed(0) + "K" : inr(x); };
+const axis = v => IN ? (v >= 1e7 ? (v / 1e7).toFixed(1) + "Cr" : (v / 1e5).toFixed(v % 1e5 ? 1 : 0) + "L") : (v >= 1e6 ? (v / 1e6).toFixed(1) + "M" : (v / 1e3).toFixed(0) + "K");
+const MN = D.months.map(m => new Date(m + "-01T00:00:00").toLocaleString("en-GB", { month: "short" }) + " " + m.slice(2, 4));
+const NM = D.months.length, TH = D.thresholds;
+const SEV = { high: "Check first", medium: "Check", low: "Note" };
+const CAPS = new Set(D.capital_groups), HL = D.highlight_group, PH = new Set(D.placeholders);
+const recs = D.recs.map((r, i) => ({ i, led: r[0], date: r[1], party: D.parties[r[2]], amt: r[3], vch: r[4], vtype: r[5], page: r[6] }));
+const running = D.ledgers.filter(l => !CAPS.has(l.group));
+const fmtDate = d => { const [y, m, dd] = d.split("-"); return +dd + " " + MN[D.months.indexOf(y + "-" + m)]; };
+const median = a => { const s = [...a].sort((x, y) => x - y), h = s.length >> 1; return s.length % 2 ? s[h] : (s[h - 1] + s[h]) / 2; };
+const PAGE = D.meta.has_pages;
+
+/* tooltip */
+const tip = $("#tip");
+document.addEventListener("mousemove", e => {
+  const t = e.target.closest("[data-tip]");
+  if (!t) { tip.style.display = "none"; return; }
+  tip.innerHTML = t.dataset.tip; tip.style.display = "block";
+  tip.style.left = Math.min(e.clientX + 12, innerWidth - tip.offsetWidth - 8) + "px";
+  tip.style.top = Math.max(8, e.clientY - tip.offsetHeight - 10) + "px";
+});
+
+/* tabs */
+const TABS = [["summary", "Summary"], ["money", "Where money goes"], ["months", "Month by month"], ["vendors", "Parties"], ["flags", "Flags"], ["entries", "Entries"], ["volume", "Add activity data"], ["method", "Method"]];
+function go(id) {
+  document.querySelectorAll("section").forEach(s => s.classList.toggle("on", s.id === id));
+  document.querySelectorAll("#tabs button").forEach(b => b.setAttribute("aria-selected", b.dataset.go === id));
+  scrollTo(0, 0);
+}
+TABS.forEach(([id, label]) => $("#tabs").append(el("button", { "data-go": id, role: "tab" }, label)));
+document.addEventListener("click", e => { const b = e.target.closest("[data-go]"); if (b) go(b.dataset.go); });
+
+/* header + summary */
+document.title = D.meta.organisation + " - Expense check " + D.meta.fy;
+$("#h-title").textContent = D.meta.organisation + " - Expense check";
+$("#h-sub").textContent = [D.meta.period, D.meta.books !== D.meta.organisation ? "Books of " + D.meta.books : "", D.meta.source].filter(Boolean).join(" · ");
+const gTotal = g => D.ledgers.filter(l => l.group === g).reduce((a, l) => a + l.total, 0);
+const hlT = HL ? gTotal(HL) : 0, nHigh = D.flags.filter(f => f.sev === "high").length;
+const bal = D.meta.balance_bad.length ? D.meta.balance_bad.length + " ledger(s) do not match their closing balance" : "All " + D.meta.ledgers_read + " ledgers agree with their closing balance";
+[[short(D.meta.running), "Running expenses in this report", short(D.meta.running / NM) + " for each month"],
+ HL && D.meta.running ? [Math.round(hlT / D.meta.running * 100) + "%", "Share of " + HL, short(hlT) + " in the period"] : null,
+ D.meta.capital ? [short(D.meta.capital), "Capital purchases", "Shown separately from running cost"] : null,
+ [nHigh + " of " + D.flags.length, "Flags to check first", "Open the Flags tab for all"],
+ [D.meta.entries.toLocaleString(LOC), "Entries read", bal]]
+  .filter(Boolean).forEach(([b, s, sm]) => $("#tiles").append(el("div", { class: "tile" }, `<b>${b}</b><span>${esc(s)}</span><small>${esc(sm)}</small>`)));
+$("#scope").innerHTML = "<b>What this report does not include:</b> " + esc(D.meta.scope_note || "");
+
+const pageTh = PAGE ? '<th class="n">PDF page</th>' : "", pageTd = r => PAGE ? `<td class="n">${r.page || ""}</td>` : "";
+function flagCard(f, open) {
+  const rs = f.rec.map(i => recs[i]);
+  const rows = rs.slice(0, 60).map(r => `<tr><td>${fmtDate(r.date)}</td><td>${esc(D.ledgers[r.led].name)}</td><td>${esc(r.party)}</td><td>${esc(r.vch)}</td><td class="n">${inr(r.amt)}</td>${pageTd(r)}</tr>`).join("");
+  const c = el("div", { class: "card flag " + f.sev, id: "flag-" + f.id });
+  c.innerHTML = `<span class="amt">${f.amount ? short(f.amount) : ""}</span><span class="badge ${f.sev}">${SEV[f.sev]}</span><span class="cat">${esc(f.cat)}</span>
+    <h3>${esc(f.title)}</h3>
+    <dl><dt>What we see</dt><dd>${esc(f.what)}</dd><dt>Why it matters</dt><dd>${esc(f.why)}</dd><dt>Ask</dt><dd><b>${esc(f.ask)}</b></dd></dl>
+    ${rs.length ? `<details ${open ? "open" : ""}><summary>Show ${rs.length} entr${rs.length > 1 ? "ies" : "y"}${rs.length > 60 ? " (first 60)" : ""}</summary><div class="scroll"><table><tr><th>Date</th><th>Ledger</th><th>Party</th><th>Voucher</th><th class="n">Amount</th>${pageTh}</tr>${rows}</table></div></details>` : ""}`;
+  return c;
+}
+D.flags.filter(f => f.sev === "high").forEach(f => $("#top-flags").append(flagCard(f)));
+if (!nHigh) $("#top-flags").append(el("div", { class: "note" }, "No flag is in the first-check level. See all flags for the rest."));
+D.story.forEach(t => $("#story").append(el("li", {}, esc(t))));
+const monthTot = D.months.map((_, i) => running.reduce((a, l) => a + l.monthly[i], 0));
+
+/* where money goes */
+let selGroup = null;
+function drawBars(host, items, onClick, selName) {
+  host.innerHTML = ""; const max = Math.max(...items.map(x => x.v), 1);
+  items.forEach(x => {
+    const b = el("div", { class: "bar" + (x.name === selName ? " sel" : ""), "data-tip": `<b>${esc(x.name)}</b><br>${inr(x.v)}<br>${(x.v / (D.meta.grand || 1) * 100).toFixed(1)}% of all entries${x.extra ? "<br>" + x.extra : ""}`, tabindex: 0 },
+      `<span class="t">${esc(x.name)}</span><span><span class="b" style="display:block;width:${Math.max(0, x.v) / max * 100}%"></span></span><span class="v">${short(x.v)}</span>`);
+    b.onclick = () => onClick(x); b.onkeydown = e => { if (e.key === "Enter") onClick(x); };
+    host.append(b);
+  });
+}
+function drawMoney() {
+  const groups = D.groups.map(g => ({ name: g, v: gTotal(g) })).filter(g => g.v).sort((a, b) => b.v - a.v);
+  selGroup = selGroup || (groups[0] || {}).name;
+  drawBars($("#group-bars"), groups, x => { selGroup = x.name; drawMoney(); }, selGroup);
+  $("#led-title").textContent = "Ledgers in: " + selGroup;
+  drawBars($("#led-bars"), D.ledgers.filter(l => l.group === selGroup).map(l => ({ name: l.name, v: l.total, extra: l.n + " entries" })), x => openEntries({ led: x.name }));
+}
+drawMoney();
+
+/* month chart: stacked columns, 2 series */
+(function () {
+  $("#month-sub").textContent = D.capital_groups.length ? D.capital_groups.join(", ") + " not included." : "";
+  $("#lg-1").textContent = HL || "";
+  const W = 760, H = 250, pl = 46, pb = 24, pt = 8, bw = (W - pl) / NM;
+  const hl = D.months.map((_, i) => running.filter(l => l.group === HL).reduce((a, l) => a + l.monthly[i], 0));
+  const top = Math.max(...monthTot, 1), mag = Math.pow(10, Math.floor(Math.log10(top))), step = [1, 2, 2.5, 5, 10].map(k => k * mag).find(s => top / s <= 5) || mag * 10;
+  const max = Math.ceil(top / step) * step, y = v => pt + (H - pt - pb) * (1 - Math.max(0, v) / max);
+  let s = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Running expenses for each month">`;
+  for (let t = 0; t <= max + 1e-6; t += step) s += `<line x1="${pl}" x2="${W}" y1="${y(t)}" y2="${y(t)}" stroke="var(--line)"/><text x="${pl - 6}" y="${y(t) + 4}" text-anchor="end">${t ? axis(t) : 0}</text>`;
+  D.months.forEach((m, i) => {
+    const x = pl + i * bw + bw * .22, w = bw * .56, o = monthTot[i] - hl[i];
+    const tipx = `<b>${MN[i]}</b><br>${esc(HL || "")}: ${short(hl[i])}<br>All other: ${short(o)}<br>Total: ${short(monthTot[i])}`;
+    s += `<g data-tip="${esc(tipx)}"><rect x="${pl + i * bw}" y="${pt}" width="${bw}" height="${H - pt - pb}" fill="transparent"/>
+      <rect x="${x}" y="${y(hl[i])}" width="${w}" height="${y(0) - y(hl[i])}" fill="var(--s1)"/>
+      <rect x="${x}" y="${y(monthTot[i])}" width="${w}" height="${Math.max(0, y(hl[i]) - y(monthTot[i]) - 2)}" fill="var(--s2)" rx="3"/>
+      <text x="${x + w / 2}" y="${y(monthTot[i]) - 5}" text-anchor="middle">${NM <= 12 ? axis(monthTot[i]) : ""}</text>
+      <text x="${x + w / 2}" y="${H - 7}" text-anchor="middle">${NM <= 12 ? MN[i].slice(0, 3) : MN[i].slice(0, 1)}</text></g>`;
+  });
+  $("#month-chart").innerHTML = s + "</svg>";
+})();
+
+/* heatmap */
+(function () {
+  $("#heat-sub").textContent = `A dark cell is a high month for that ledger. A red dot shows a month more than ${TH.spike_ratio} times the usual (median) month and at least ${short(TH.spike_min_excess)} above it. Numbers are in thousands.`;
+  let h = "<tr><th></th>" + MN.map(m => `<th>${m.slice(0, 3)}</th>`).join("") + '<th class="n">Year</th></tr>';
+  const floor = Math.max(...running.map(l => l.total), 0) * 0.01;
+  running.filter(l => l.total > floor).forEach(l => {
+    const mx = Math.max(...l.monthly, 1), md = median(l.monthly), act = l.monthly.filter(v => v > 0).length >= TH.spike_min_active_months;
+    h += `<tr><td class="l" data-led="${esc(l.name)}" title="${esc(l.name)}">${esc(l.name)}</td>` + l.monthly.map((v, i) => {
+      const p = Math.max(0, v) / mx, sp = act && md > 0 && v > TH.spike_ratio * md && v - md > TH.spike_min_excess;
+      return `<td class="${sp ? "sp" : ""}" data-led="${esc(l.name)}" data-m="${D.months[i]}" style="cursor:pointer;background:color-mix(in srgb,var(--s1) ${Math.round(p * 100)}%,var(--seq0));color:${p > .55 ? "#fff" : "var(--text)"}" data-tip="<b>${esc(esc(l.name))}</b><br>${MN[i]}: ${inr(v)}<br>Usual month: ${inr(md)}">${v ? Math.round(v / 1e3) : ""}</td>`;
+    }).join("") + `<td class="n" style="padding:0 0 0 8px;font-size:13px">${short(l.total).replace(CUR + " ", "")}</td></tr>`;
+  });
+  $("#heat").innerHTML = h;
+  $("#heat").onclick = e => { const t = e.target.closest("[data-led]"); if (t) openEntries({ led: t.dataset.led, month: t.dataset.m || "" }); };
+})();
+
+/* parties */
+$("#v-nohl-label").textContent = HL ? "Hide " + HL : "";
+if (!HL) $("#v-nohl").parentElement.style.display = "none";
+function drawVendors() {
+  const q = $("#v-search").value.toLowerCase(), noHl = $("#v-nohl").checked, m = new Map();
+  recs.forEach(r => { if (noHl && D.ledgers[r.led].group === HL) return; const v = m.get(r.party) || { name: r.party, v: 0, n: 0, leds: new Set() }; v.v += r.amt; v.n++; v.leds.add(r.led); m.set(r.party, v); });
+  const all = [...m.values()].sort((a, b) => b.v - a.v), max = Math.max(1, ...all.map(v => v.v));
+  const rows = all.filter(v => v.name.toLowerCase().includes(q)).slice(0, 150);
+  $("#v-table").innerHTML = '<tr><th>Party</th><th class="n">Total</th><th style="width:22%"></th><th class="n">Entries</th><th>Ledgers</th></tr>' + rows.map(v =>
+    `<tr style="cursor:pointer" data-v="${esc(v.name)}"><td>${esc(v.name)}${PH.has(v.name) ? ' <span class="badge medium">no party name</span>' : ""}</td><td class="n">${inr(v.v)}</td><td><span style="display:block;height:10px;border-radius:0 4px 4px 0;background:var(--s1);width:${Math.max(1, v.v / max * 100)}%"></span></td><td class="n">${v.n}</td><td class="sub">${[...v.leds].slice(0, 2).map(i => esc(D.ledgers[i].name)).join("; ")}${v.leds.size > 2 ? " +" + (v.leds.size - 2) : ""}</td></tr>`).join("");
+}
+$("#v-search").oninput = drawVendors; $("#v-nohl").onchange = drawVendors;
+$("#v-table").onclick = e => { const t = e.target.closest("[data-v]"); if (t) openEntries({ q: t.dataset.v }); };
+drawVendors();
+
+/* flags */
+let fSev = "", fCat = "";
+function drawFlags() {
+  const chips = $("#flag-chips"); chips.innerHTML = "";
+  const add = (label, on, fn) => { const c = el("button", { class: "chip", "aria-pressed": on }, esc(label)); c.onclick = fn; chips.append(c); };
+  add("All (" + D.flags.length + ")", !fSev && !fCat, () => { fSev = fCat = ""; drawFlags(); });
+  Object.keys(SEV).forEach(s => add(SEV[s] + " (" + D.flags.filter(f => f.sev === s).length + ")", fSev === s, () => { fSev = fSev === s ? "" : s; drawFlags(); }));
+  [...new Set(D.flags.map(f => f.cat))].forEach(c => add(c, fCat === c, () => { fCat = fCat === c ? "" : c; drawFlags(); }));
+  const list = $("#flag-list"); list.innerHTML = "";
+  D.flags.filter(f => (!fSev || f.sev === fSev) && (!fCat || f.cat === fCat)).forEach(f => list.append(flagCard(f)));
+}
+drawFlags();
+
+/* entries */
+let eSort = "date", eDir = 1;
+$("#e-led").innerHTML = '<option value="">All ledgers</option>' + D.ledgers.map(l => `<option>${esc(l.name)}</option>`).join("");
+$("#e-month").innerHTML = '<option value="">All months</option>' + D.months.map((m, i) => `<option value="${m}">${MN[i]}</option>`).join("");
+function drawEntries() {
+  const led = $("#e-led").value, li = D.ledgers.findIndex(l => l.name === led), mo = $("#e-month").value, q = $("#e-search").value.toLowerCase(), min = +$("#e-min").value || 0;
+  let rs = recs.filter(r => (!led || r.led === li) && (!mo || r.date.startsWith(mo)) && (!q || r.party.toLowerCase().includes(q) || r.vch.toLowerCase() === q) && (!min || r.amt >= min));
+  rs.sort((a, b) => (a[eSort] > b[eSort] ? 1 : a[eSort] < b[eSort] ? -1 : 0) * eDir);
+  $("#e-count").textContent = rs.length.toLocaleString(LOC) + " entries, total " + inr(rs.reduce((a, r) => a + r.amt, 0)) + (rs.length > 300 ? ". The table shows the first 300." : ".");
+  const cols = [["date", "Date"], ["led", "Ledger"], ["party", "Party"], ["vtype", "Type"], ["vch", "Voucher"], ["amt", "Amount"]].concat(PAGE ? [["page", "PDF page"]] : []);
+  $("#e-table").innerHTML = "<tr>" + cols.map(([k, t]) => `<th data-k="${k}" class="${k === "amt" || k === "page" ? "n" : ""}">${t}${eSort === k ? (eDir > 0 ? " ▲" : " ▼") : ""}</th>`).join("") + "</tr>" +
+    rs.slice(0, 300).map(r => `<tr><td style="white-space:nowrap">${fmtDate(r.date)}</td><td>${esc(D.ledgers[r.led].name)}</td><td>${esc(r.party)}</td><td>${esc(r.vtype)}</td><td>${esc(r.vch)}</td><td class="n">${inr(r.amt)}</td>${pageTd(r)}</tr>`).join("");
+}
+$("#e-table").onclick = e => { const t = e.target.closest("th"); if (!t) return; const k = t.dataset.k; eDir = eSort === k ? -eDir : (k === "amt" ? -1 : 1); eSort = k; drawEntries(); };
+["e-led", "e-month", "e-search", "e-min"].forEach(id => $("#" + id).addEventListener("input", drawEntries));
+$("#e-clear").onclick = () => openEntries({});
+function openEntries({ led = "", month = "", q = "" }) { $("#e-led").value = led; $("#e-month").value = month; $("#e-search").value = q; $("#e-min").value = ""; drawEntries(); go("entries"); }
+drawEntries();
+
+/* activity data (kept in this browser only) */
+(function () {
+  const KEY = D.meta.storage_key, F = D.activity;
+  let st = {}; try { st = JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) { }
+  const sum = p => D.months.map((_, i) => D.ledgers.filter(p).reduce((a, l) => a + l.monthly[i], 0));
+  const hlM = HL ? sum(l => l.group === HL) : null;
+  const t = $("#vol-table");
+  function draw() {
+    const g = (k, i) => +((st[k] || [])[i]) || 0, pct = (a, b) => b ? (a / b * 100).toFixed(0) + "%" : "-", per = (a, b) => b ? inr(a / b) : "-";
+    const out = [];
+    if (HL) out.push([HL + " (from the ledgers)", i => short(hlM[i])]);
+    F.forEach(f => out.push(f.kind === "money" ? ["Running expenses as % of " + f.label.toLowerCase(), i => pct(monthTot[i], g(f.key, i))]
+      : ["Running expense for each unit of " + f.label.toLowerCase(), i => per(monthTot[i], g(f.key, i))]));
+    t.innerHTML = "<tr><th></th>" + MN.map(m => `<th class="n">${m}</th>`).join("") + "</tr>" +
+      F.map(f => `<tr><td style="white-space:nowrap">${esc(f.label)}</td>` + D.months.map((_, i) => `<td><input class="num" inputmode="numeric" data-k="${esc(f.key)}" data-i="${i}" value="${esc((st[f.key] || [])[i] || "")}" aria-label="${esc(f.label)} ${MN[i]}"></td>`).join("") + "</tr>").join("") +
+      out.map(([label, f]) => `<tr><td style="white-space:nowrap"><b>${esc(label)}</b></td>` + D.months.map((_, i) => `<td class="n" data-out>${f(i)}</td>`).join("") + "</tr>").join("");
+  }
+  t.addEventListener("change", e => { const k = e.target.dataset.k; if (!k) return; (st[k] = st[k] || [])[+e.target.dataset.i] = e.target.value.replace(/[^\d.]/g, ""); try { localStorage.setItem(KEY, JSON.stringify(st)); } catch (err) { } draw(); });
+  draw();
+})();
+
+/* method */
+["Source: " + D.meta.source + ", " + D.meta.period + ". " + bal + ".",
+ "A flag is a pattern that needs an explanation. It is not proof of loss or of a wrong act. The bill, the contract or the register gives the answer.",
+ `A monthly spike is a month more than ${TH.spike_ratio} times the usual (median) month of the same ledger, and at least ${short(TH.spike_min_excess)} above it, in a ledger with entries in at least ${TH.spike_min_active_months} months.`,
+ `A year-end entry is a last month more than ${TH.year_end_ratio} times the average of the other months and above ${short(TH.year_end_min_amount)}.`,
+ "A duplicate is the same ledger, party, date, amount and voucher number entered more than once. Same party, day and amount on different vouchers is flagged separately, from " + short(TH.same_day_min_amount) + ".",
+ "Entries whose party is " + [...PH].map(p => '"' + p + '"').join(", ") + " are counted as having no named party.",
+ CAPS.size ? "Ledgers in " + [...CAPS].join(", ") + " are treated as capital purchases and kept apart from running expenses." : "",
+ "Thresholds and the configurable rules are set in config.yaml. Stronger checks need data the ledgers do not hold: sales, volumes, stock counts and registers."]
+  .filter(Boolean).forEach(t => $("#method-list").append(el("li", {}, esc(t))));
+go("summary");
+</script>
+</body>
+</html>
